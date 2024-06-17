@@ -46,13 +46,21 @@ The following is the outline of this document:
    <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
 
 ## Edit Wiki
-We provide two examples of editing the wiki pages: from the GitHub website and through `gollum`.
-   1. edit wiki from GitHub
-      - copy doc to wiki
-      - edit on web
-      - copy wiki to doc
-   1. edit wiki from doc
-      - just like how you commit/push the code
+We provide two examples of editing the wiki pages: from GitHub website and through `gollum`.
+1. **From GitHub website**
+   - **Copy wiki doc to wiki page**
+
+     This step is like the `git checkout new_contrbution_branch` but the GitHub wiki website version. 
+     * Click `Action` > `Workflows` > `Sync doc to wiki` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the specific branch version.
+
+      <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
+
+   - **Edit on GitHub wiki website**
+   - **Copy wiki to wiki doc**
+
+     This step is like the `git push` to your branch.
+1. **Through `gollum`**
+   - just like how you commit/push the code
 
 
 ## Contribute
