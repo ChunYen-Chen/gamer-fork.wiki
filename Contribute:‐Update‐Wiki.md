@@ -72,7 +72,7 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
    - **Copy wiki to wiki doc**
 
      This step is like the `git push` to your branch.
-     * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
+     * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
 
       <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
 
