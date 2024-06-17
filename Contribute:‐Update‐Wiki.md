@@ -76,7 +76,6 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
 
       <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
 
-
 ## Contribute
    1. file a PR
 
