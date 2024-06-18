@@ -3,14 +3,14 @@ We are glad you have something new to contribute to GAMER, and you would like to
 Before getting started, I recommend you have some basic knowledge of [repository, branch, fork](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories), [action](https://docs.github.com/en/actions), and [workflow](https://docs.github.com/en/actions/using-workflows).
 
 The following is the outline of this document:
-* [Setup]()
-* [Edit Wiki]()
-* [Contribute]()
-* [Reference]()
+* [Setup](#Setup)
+* [Edit Wiki](#Edit-Wiki)
+* [Contribute](#Contribute)
+* [Reference](#Reference)
 
 ## Setup
 1. **Check GAMER version**
-   * Please make sure your GAMER commit is later than commit `13409ab33b12d84780076b6a9beb07317ca145f1` (committed on 2024/06/10).
+   * Please make sure your current GAMER commit is later than commit `13409ab33b12d84780076b6a9beb07317ca145f1` (committed on 2024/06/10).
 
 1. **Create first page**
    * Click the Wiki page and create the first page
@@ -79,7 +79,7 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
      [[images/CopyWikiToNewBranch.png]]
 
 ## Contribute
-   1. File a PR to GAMER public version.
+   1. File a PR to the GAMER public version.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
