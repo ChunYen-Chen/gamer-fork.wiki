@@ -22,7 +22,7 @@ The following is the outline of this document:
    * Please check the `repo` and the `workflow` options.
    * You might want to set the `Expiration` to `No expiration`.
 
-   ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/5e19015d-5ebb-46b6-9a7c-eb3fff298527)
+   [[images/CreateToken.png]]
 
    * Remember to save the token since it will only be shown once!
 
