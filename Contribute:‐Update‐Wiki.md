@@ -46,7 +46,7 @@ The following is the outline of this document:
    [[images/InitializeWiki.png]]
 
 ## Edit Wiki
-We provide two examples of editing the wiki pages: from GitHub website and through `gollum`. In the following examples, I assume the new branch you would like to contribute is `new_contribution_branch`.
+We provide two examples of editing the wiki pages: from GitHub website and through `gollum`. In the following examples, we call the new branch you would like to contribute as `new_contribution_branch`.
 1. **From GitHub website**
    We treat the wiki page on GitHub as a local in this method, and we use the workflow to approach the `pull` and `push` behavior of the wiki.
    - **Copy wiki doc to wiki page**
