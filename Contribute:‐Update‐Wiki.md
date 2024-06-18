@@ -52,7 +52,7 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
    - **Copy wiki doc to wiki page**
 
      This step is like the `git checkout new_contribution_branch` but the GitHub wiki website version. 
-     * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the specific branch version.
+     * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the specific branch version.
 
       [[images/CopyDocFromNewBranch.png]]
 
@@ -60,24 +60,28 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
    - **Copy wiki to wiki doc**
 
      This step is like the `git push` to your branch.
-     * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
+     * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
 
       [[images/CopyWikiToNewBranch.png]]
 
 1. **Through `gollum`**
-   - **Install [gollum](https://github.com/gollum/gollum)
-   - clone wiki git
-   - edit by gollum
-   - push wiki git
+   - Install [gollum](https://github.com/gollum/gollum).
+   - Clone wiki git. You may find the wiki url at the bottom right of the Wiki page.
+   - Edit by gollum.
+     You may open your wiki repo by execute
+     ```
+     gollum /path/to/wiki
+     ```
+   - Push your changes to Wiki git
    - **Copy wiki to wiki doc**
 
      This step is like the `git push` to your branch.
      * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
 
-     <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
+     [[images/CopyWikiToNewBranch.png]]
 
 ## Contribute
-   1. file a PR
+   1. File a PR to GAMER public version.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
