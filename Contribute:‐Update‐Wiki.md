@@ -68,10 +68,8 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
    - Install [gollum](https://github.com/gollum/gollum).
    - Clone wiki git. You may find the wiki url at the bottom right of the Wiki page.
    - Edit by gollum.
-     You may open your wiki repo by execute
-     ```
-     gollum /path/to/wiki
-     ```
+     * `gollum /path/to/wiki`
+     * Open `http://localhost:4567` in your browser.
    - Push your changes to Wiki git
    - **Copy wiki to wiki doc**
 
