@@ -72,6 +72,9 @@ We provide two examples of editing the wiki pages: from the GitHub website and t
    - Install [gollum](https://github.com/gollum/gollum).
    - Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, Wiki is also updated to the `new_contribution_branch` branch version.
    - Clone your forked Wiki git. You may find the Wiki URL at the bottom right of the Wiki page.
+
+     [[images/WikiGitLocation.png]]
+
    - Edit by gollum.
      * `gollum /path/to/wiki`
      * Open `http://localhost:4567` in your browser.
