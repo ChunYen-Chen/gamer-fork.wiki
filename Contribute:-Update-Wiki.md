@@ -47,6 +47,8 @@ In the following document, the Wiki stands for the Wiki page on the GitHub websi
    * Click `New repository secrets`. Please replace `<your_email_address>` with your account email address at `Secret` and make sure the `Name` of the secret is `MY_EMAIL`.
       - NOTE: We will not know your address since it only exists in your repository. This step is only for recording your contribution by the action.
 
+   [[images/SetMail.png]]
+
 1. **Enable actions (workflows)**
    * Click `Actions` > click the green button.
    ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/9e58d4a8-3248-4ceb-81ff-276a6943149d)
