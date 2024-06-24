@@ -31,12 +31,12 @@ The followings are the outline of this document:
 
    * Remember to save the token since it will only be shown once!
 
-1. **Create a repository secret token**
-   * Go to `Setting` of the repository > `Security` > `Secrets and variables` > `Actions` > `Repository secrets`
+1. **Create the repository secret token**
+   * Go to `Setting` of your forked gamer repository > `Security` > `Secrets and variables` > `Actions` > `Repository secrets`
    
    [[images/CreateSecret.png]]
 
-   * Click `New repository secrets`, and then you will see the following. Please replace `<your personal access token>` with your token at `Secret` and make sure the `Name` of the token is `TOKEN_FOR_WIKI`. 
+   * Click `New repository secrets`, and then you will see the following. Please replace `<your personal access token>` with the token generated in the previous step at `Secret` and make sure the `Name` of the token is `TOKEN_FOR_WIKI`. 
 
    [[images/SetToken.png]]
 
