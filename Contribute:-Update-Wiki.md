@@ -9,6 +9,8 @@ The followings are the outline of this document:
 * [Reference](#Reference)
 
 ## Setup
+**_This setup only needs to be done once (the first time) !!!_**
+
 1. **Check GAMER version**
    * Please make sure you have the latest GAMER.
 
@@ -19,7 +21,9 @@ The followings are the outline of this document:
 
 1. **Create a token for the action bot**
    * Go to `Setting` of your account > `Developer setting` > `Personal access tokens` > `Generate new token`
+      - NOTE: We use the `Tokens(classic)` in this example.
    * Please check the `repo` and the `workflow` options.
+      - NOTE: You can set the `Note` of this token freely
    * You might want to set the `Expiration` to `No expiration`.
    * Click the green `Generate token` at the bottom.
 
