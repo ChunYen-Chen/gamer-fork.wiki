@@ -85,7 +85,7 @@ We provide two examples of editing the wiki pages: from the GitHub website and t
 
 ## Contribute
    1. File a PR to the GAMER public version.
-      NOTE: The contribution is made through the files in the doc (e.g. `doc/wiki/`), not through the Wiki page of the forked repository.
+      * NOTE: The contribution is made through the files in the doc (e.g. `doc/wiki/`), not through the Wiki page of the forked repository.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
