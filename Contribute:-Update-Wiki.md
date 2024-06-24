@@ -10,9 +10,9 @@ The followings are the outline of this document:
 
 ## Setup
 1. **Check GAMER version**
-   * Please make sure your current GAMER commit is later than commit `13409ab33b12d84780076b6a9beb07317ca145f1` (committed on 2024/06/10).
+   * Please make sure you have the latest GAMER.
 
-1. **Create first page**
+1. **Create the first page**
    * Click the Wiki page and create the first page
 
    [[images/CreateWiki.png]]
@@ -21,6 +21,7 @@ The followings are the outline of this document:
    * Go to `Setting` of your account > `Developer setting` > `Personal access tokens` > `Generate new token`
    * Please check the `repo` and the `workflow` options.
    * You might want to set the `Expiration` to `No expiration`.
+   * Click the green `Generate token` at the bottom.
 
    [[images/CreateToken.png]]
 
@@ -31,17 +32,16 @@ The followings are the outline of this document:
    
    [[images/CreateSecret.png]]
 
-   * Click `New repository secrets`, and then you will see the following. Please replace `<your personal access token>` to your token at `Secret` and make sure the `Name` of the token is `TOKEN_FOR_WIKI`. 
+   * Click `New repository secrets`, and then you will see the following. Please replace `<your personal access token>` with your token at `Secret` and make sure the `Name` of the token is `TOKEN_FOR_WIKI`. 
 
    [[images/SetToken.png]]
 
-1. **Enable actions**
-   * Enable workflows to run in the forked repository.
+1. **Enable actions (workflows)**
    * Click `Actions` > click the green button.
    ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/9e58d4a8-3248-4ceb-81ff-276a6943149d)
 
 1. **Initialize wiki**
-   * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `Branch: master` > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the master branch version.
+   * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `Branch: main` > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the master branch version.
 
    [[images/InitializeWiki.png]]
 
@@ -52,15 +52,15 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
    - **Copy wiki doc to wiki page**
 
      This step is like the `git checkout new_contribution_branch` but the GitHub wiki website version. 
-     * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to `new_contribution_branch` branch version.
+     * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the `new_contribution_branch` branch version.
 
       [[images/CopyDocFromNewBranch.png]]
 
    - **Edit on GitHub wiki website**
-   - **Copy wiki to wiki doc**
+   - **Copy wiki to doc**
 
      This step is like the `git push` to your branch.
-     * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in `new_contribution_branch` branch are updated to the latest wiki.
+     * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in the `new_contribution_branch` branch are updated to the latest wiki.
 
       [[images/CopyWikiToNewBranch.png]]
 
@@ -71,10 +71,10 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
      * `gollum /path/to/wiki`
      * Open `http://localhost:4567` in your browser.
    - Push your changes to Wiki git
-   - **Copy wiki to wiki doc**
+   - **Copy wiki to doc**
 
      This step is like the `git push` to your branch.
-     * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
+     * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
 
      [[images/CopyWikiToNewBranch.png]]
 
