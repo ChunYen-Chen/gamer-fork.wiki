@@ -45,12 +45,12 @@ The followings are the outline of this document:
    ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/9e58d4a8-3248-4ceb-81ff-276a6943149d)
 
 1. **Initialize wiki**
-   * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `Branch: main` > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the master branch version.
+   * Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `Branch: main` > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the `main` branch version.
 
    [[images/InitializeWiki.png]]
 
 ## Edit Wiki
-We provide two examples of editing the wiki pages: from GitHub website and through `gollum`. In the following examples, we call the new branch you would like to contribute as `new_contribution_branch`.
+We provide two examples of editing the wiki pages: from the GitHub website and through `gollum`. In the following examples, we call the new branch you would like to contribute as `new_contribution_branch`.
 1. **From GitHub website**
    We treat the wiki page on GitHub as a local in this method, and we use the workflow to approach the `pull` and `push` behavior of the wiki.
    - **Copy wiki doc to wiki page**
@@ -70,20 +70,22 @@ We provide two examples of editing the wiki pages: from GitHub website and throu
 
 1. **Through `gollum`**
    - Install [gollum](https://github.com/gollum/gollum).
-   - Clone wiki git. You may find the wiki url at the bottom right of the Wiki page.
+   - Click `Action` > `Workflows` > `Copy doc to wiki` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, Wiki is also updated to the `new_contribution_branch` branch version.
+   - Clone your forked Wiki git. You may find the Wiki URL at the bottom right of the Wiki page.
    - Edit by gollum.
      * `gollum /path/to/wiki`
      * Open `http://localhost:4567` in your browser.
-   - Push your changes to Wiki git
+   - Push your changes to the forked Wiki git
    - **Copy wiki to doc**
 
      This step is like the `git push` to your branch.
-     * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
+     * Click `Action` > `Workflows` > `Copy wiki to doc` > `Run workflow` > choose `new_contribution_branch` branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest Wiki.
 
      [[images/CopyWikiToNewBranch.png]]
 
 ## Contribute
    1. File a PR to the GAMER public version.
+      NOTE: The contribution is made through the files in the doc (e.g. `doc/wiki/`), not through the Wiki page of the forked repository.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
