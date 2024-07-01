@@ -112,7 +112,7 @@ Repeat the steps above with the following modifications.
 
 1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-> sh generate_make.sh
+> sh generate_make.sh --openmp=true
    ...
    ...
 ========================================
@@ -193,7 +193,7 @@ Please set `CUDA_PATH` and `GPU_COMPUTE_CAPABILITY` in your machine configuratio
 
 1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-> sh generate_make.sh --machine=YOUR_MACHINE --gpu=true
+> sh generate_make.sh --machine=YOUR_MACHINE --openmp=true --gpu=true
    ...
    ...
 ========================================
