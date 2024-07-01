@@ -29,8 +29,8 @@ Run the following command to generate a new `Makefile`.
 python configure.py --machine=your_configuration_file [--your_arguments]
 ```
 
-For example, the following command will set the compiler, flags, and library paths
-based on `gamer/configs/pleiades.config`, use `FFTW2`, and enable both gravity and GPU.
+For example, the following command sets the compiler, flags, and library paths
+based on `gamer/configs/pleiades.config`, uses `FFTW2`, and enables both gravity and GPU.
 
 ``` bash
 python configure.py --machine=pleiades --fftw=FFTW2 --gravity=true --gpu=true
