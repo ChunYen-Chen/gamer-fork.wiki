@@ -189,7 +189,8 @@ To enable both GPU and OpenMP, repeat the steps in
 following modifications.
 
 0\. Set configuration file.
-Please set `CUDA_PATH` and `GPU_COMPUTE_CAPABILITY` in your machine configuration file in `gamer/configs/YOUR_MACHINE.config`.
+* Make a copy from `gamer/configs/template.config` and name it as `YOUR_MACHINE.config` under `gamer/configs/`.
+* Please set `CUDA_PATH` and [[GPU_COMPUTE_CAPABILITY | Installation:-Simulation-Options#GPU_COMPUTE_CAPABILITY]] in `gamer/configs/YOUR_MACHINE.config` properly.
 
 1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
