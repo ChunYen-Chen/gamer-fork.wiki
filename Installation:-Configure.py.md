@@ -87,7 +87,7 @@ asserts `--eos=GAMMA` when adopting either `--flux=ROE` or `--flux=EXACT`.
 parser.add_argument( "--flux", type=str, metavar="TYPE", gamer_name="RSOLVER",
                      choices=["EXACT", "ROE", "HLLE", "HLLC", "HLLD"],
                      constraint={ "ROE":{"eos":"GAMMA"},
-                                 "EXACT":{"eos":"GAMMA"} },
+                                  "EXACT":{"eos":"GAMMA"} },
                      ...
                    )
 ```
@@ -100,7 +100,7 @@ def validation( paths, depends, constraints, **kwargs ):
     ...
 
     if kwargs["new_argument"] < -1:
-        color_print("ERROR: Your error message.", BCOLOR.FAIL)
+        LOGGER.error("Your error message.")
         success = False
     ...
 
@@ -112,7 +112,7 @@ def validation( paths, depends, constraints, **kwargs ):
 def warning( paths, **kwargs ):
     ...
     if kwargs["new_argument"] == 0:
-        color_print("Warning: Your warning message.", BCOLOR.WARNING)
+        LOGGER.warning("Your warning message.")
     ...
     return
 ```
