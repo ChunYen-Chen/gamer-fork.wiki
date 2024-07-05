@@ -12,7 +12,7 @@
 | AUTO_REDUCE_INT_MONO_MIN                                     |          1.0e-2 |             0.0 |            None | minimum allowed INT_MONO_COEFF(_B) after consecutive failures [1.0e-2] |
 | AUTO_REDUCE_MINMOD_FACTOR                                    |             0.8 | 2.22507386e-308 |             1.0 | reduce MINMOD_COEFF by this factor together with AUTO_REDUCE_DT (1.0=off) [0.8] ##HYDRO ONLY## |
 | AUTO_REDUCE_MINMOD_MIN                                       |          1.0e-2 |             0.0 |            None | minimum allowed MINMOD_COEFF after consecutive failures [1.0e-2] ##HYDRO ONLY## |
-| [[ A_INIT \| Runtime Parameters: Cosmology#A_INIT ]]       |            -1.0 | 2.22507386e-308 |            None | initial scale factor |
+| [[ A_INIT | Runtime-Parameters:-Cosmology.md#A_INIT ]]       |            -1.0 | 2.22507386e-308 |            None | initial scale factor |
 
 # B
 | Name                                                         |         Default |             Min |             Max | Description |
