@@ -476,20 +476,15 @@ Perform user-specified simulation diagnostics.
 
 ### Initialization Function
 * **Description:**
-These functions will be invoked at the end of the program initialization.
-`Init_User_Ptr` and `Init_User_AfterPoisson_Ptr` are invoked before and after
-the Poisson solver, respectively.
-
+This function will be invoked at the end of the program initialization.
 * **Prototype:**
-   * `void Init_NewProblem();`
-   * `void Init_AfterPoisson_NewProblem();`
+`void Init_NewProblem();`
 * **Function Pointer:**
-   * `Init_User_Ptr`
-   * `Init_User_AfterPoisson_Ptr`
+`Init_User_Ptr`
 * **Runtime Option:**
 None
 * **Example:**
-`src/Init/Init_User.cpp`
+None
 
 ### Finalize Function
 * **Description:**
