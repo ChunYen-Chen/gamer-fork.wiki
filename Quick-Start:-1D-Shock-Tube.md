@@ -18,13 +18,13 @@ sh generate_make.sh --openmp=false
 <details>
 <summary><u><i>Execution results</i></u></summary>
 
-```
+<pre>
    ...
    ...
 ========================================
 Makefile is created.
 ========================================
-```
+</pre>
 </details>
 Note that we have enabled
 [[SERIAL | Installation:-Simulation-Options#SERIAL]]
