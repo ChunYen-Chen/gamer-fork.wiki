@@ -97,8 +97,7 @@ or specify the vector potential IC by editing a function linking to the function
     * Load either the magnetic field or vector potential IC from a
 uniform-mesh binary file. For details see
 [[Setting IC from Files &#8212; Magnetic Field | Initial-Conditions#IC-File-BField]].
-
-        **Caution: magnetic field is not currently supported in this method.**
+        ${{\color{red}\textsf{Caution:\ magnetic\ field\ is\ not\ currently\ supported\ in\ this\ method.\}}}\$
 
 3. Particles IC &#8212; choose one of the following two methods
 (only necessary when enabling
@@ -170,8 +169,10 @@ problem source file.
        delete ReadPara;
     ```
 
-    **Caution: VARIABLE, DEFAULT, MIN, and MAX must have the same
-data type.** Some handy constants (e.g., Useless_bool, Eps_double, NoMin_int, ...)
+> [!CAUTION]
+> `VARIABLE`, `DEFAULT`, `MIN`, and `MAX` must have the same data type.
+>
+> Some handy constants (e.g., `Useless_bool`, `Eps_double`, `NoMin_int`, ...)
 are defined in `include/ReadPara.h`. See [[Adding Parameters | Adding-Parameters]] for details.
 
 3. [Optional] Edit `SetParameter()` to make a note of the values adopted
@@ -261,8 +262,9 @@ initialization function `Init_TestProb_Hydro_NewProblem()`.
     Init_Field_User_Ptr = AddNewField_NewProblem;
     ```
 
-    **Caution: the built-in field `Metal` with the field index `Idx_Metal`
-will be added automatically when enabling [[ GRACKLE_METAL | Chemistry-and-Radiation#GRACKLE_METAL ]].**
+> [!CAUTION]
+> The built-in field `Metal` with the field index `Idx_Metal`
+will be added automatically when enabling [[ GRACKLE_METAL | Chemistry-and-Radiation#GRACKLE_METAL ]].
 
 4. Assign initial values to the new field in `SetGridIC()` using the corresponding
 field index. For example,
@@ -276,7 +278,8 @@ field index. For example,
         ...
     }
     ```
-    **Caution: assign mass density instead of mass fraction to `fluid[NewFieldIdx]`.**
+> [!CAUTION]
+> Assign mass density instead of mass fraction to `fluid[NewFieldIdx]`.
 
 ### Particle Attributes
 
