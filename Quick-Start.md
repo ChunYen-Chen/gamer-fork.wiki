@@ -2,6 +2,10 @@
 
 Follow the instructions in [[Download]] to get the latest version of GAMER.
 
+### Setup your machine configuration file
+
+TBF
+
 ### Quick Demos
 
 1. [[1D Shock Tube: OpenMP with/without GPU acceleration | Quick-Start:-1D-Shock-Tube]]
