@@ -175,8 +175,8 @@ CPU core IDs of all OpenMP threads (tid == thread ID):
     1    golub121       10       1       3       5       7       9      11      13      15      17      19
 ***********************************************************************************
 </pre>
-Note that here the two MPI processes run on the same node `golub121`
-and all OpenMP threads use different CPU cores.
+> [!NOTE]
+> Here the two MPI processes run on the same node `golub121` and all OpenMP threads use different CPU cores.
 
 9\. Validate the GPU configuration by following step 3 in
 [[Quick Start: 1D Shock Tube -- Hybrid OpenMP/GPU | Quick-Start:-1D-Shock-Tube#hybrid-openmpgpu]].
