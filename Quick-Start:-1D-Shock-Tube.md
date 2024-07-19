@@ -26,7 +26,9 @@ Makefile is created.
 ========================================
 </pre>
 </details>
-Note that we have enabled
+
+> [!NOTE]
+> We have enabled
 [[SERIAL | Installation:-Simulation-Options#SERIAL]]
 and disabled
 [[GPU | Installation:-Simulation-Options#GPU]],
