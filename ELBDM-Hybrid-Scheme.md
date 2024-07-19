@@ -7,7 +7,7 @@ git checkout psidm
 ```
 2. Copy test problem
 ``` bash
-cp -r examples/test_problem/LSS_Hybrid bin/
+cp -r example/test_problem/LSS_Hybrid bin/
 ```
 3. Compile GAMER
 ``` bash
