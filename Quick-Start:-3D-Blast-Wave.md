@@ -7,56 +7,28 @@ It is recommended to first check [[Quick Start: 1D Shock Tube]].
 
 ***
 
+0\. Set configuration file.
+
+Please set `CUDA_PATH`, `MPI_PATH`, `HDF5_PATH`, and `GPU_COMPUTE_CAPABILITY` in your machine configuration file in `gamer/configs/YOUR_MACHINE.config`.
+See step 0 in
+[[Quick Start: 1D Shock Tube -- Hybrid OpenMP/GPU | Quick-Start:-1D-Shock-Tube#hybrid-openmpgpu]]
+about how to set your machine configuration file.
+
 1\. Install the external packages required for this demo.
 * [yt](http://yt-project.org)
 * [HDF5](https://support.hdfgroup.org/HDF5)
 
-2\. **[Deprecated; use `configure.py` described below instead]**: Edit the `Makefile` to validate the following settings.
-See [[Installation]] for details.
-
-#### Simulation options:
-``` makefile
-SIMU_OPTION += -DMODEL=HYDRO
-#SIMU_OPTION += -DGRAVITY
-#SIMU_OPTION += -DPARTICLE
-#SIMU_OPTION += -DSUPPORT_GRACKLE
-
-SIMU_OPTION += -DGPU
-SIMU_OPTION += -DGPU_COMPUTE_CAPABILITY=860
-#SIMU_OPTION += -DSERIAL
-SIMU_OPTION += -DLOAD_BALANCE=HILBERT
-SIMU_OPTION += -DOPENMP
-SIMU_OPTION += -DSUPPORT_HDF5
-```
-See step 1 in
-[[Quick Start: 1D Shock Tube -- Hybrid OpenMP/GPU | Quick-Start:-1D-Shock-Tube#hybrid-openmpgpu]]
-about how to set `GPU_COMPUTE_CAPABILITY`.
-
-**Caution: to enable MPI, one must comment out `SIMU_OPTION += -DSERIAL` and set
-`SIMU_OPTION += -DLOAD_BALANCE=HILBERT`.**
-
-#### MPI compiler:
-``` makefile
-#CXX = g++                      # comment out the serial compiler
- CXX = $(MPI_PATH)/bin/mpicxx   # if necessary, switch to the MPI compiler recommended on your system
-```
-
-#### Library paths:
-``` makefile
-CUDA_PATH   := /usr/local/cuda
-MPI_PATH    := /usr/local/mpi
-HDF5_PATH   := /usr/local/hdf5
-```
-Replace these paths with your local installation.
-
-**Update**: If you are using
-[configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py),
-you can first set `CUDA_PATH`, `MPI_PATH`, `HDF5_PATH`, `CXX_MPI`, and `GPU_COMPUTE_CAPABILITY`
-in your machine configuration file in `gamer/config/YOUR_MACHINE.config`
-and then generate a `Makefile` by
+2\. Generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-python configure.py --machine=YOUR_MACHINE --openmp=true --gpu=true --mpi=true --hdf5=true
+> cp ../example/test_problem/Hydro/BlastWave/generate_make.sh ./
+> sh generate_make.sh --openmp=true --gpu=true --mpi=true --hdf5=true
+   ...
+   ...
+========================================
+Makefile is created.
+========================================
 ```
+See [[Installation]] for details.
 
 3\. Compile the code.
 ``` bash
@@ -175,10 +147,11 @@ and all OpenMP threads use different CPU cores.
 Especially, make sure that the MPI processes running on the
 same node access different `GPU ID` (unless that is what you want).
 
-10\. Plot a HDF5 snapshot with yt. You can use the sample script `plot_slice.py`.
+10\. Plot a HDF5 snapshot with yt. You can use the sample script `plot_script/plot_slice.py`.
 ```
-> python plot_slice.py -h
-usage: plot_slice.py [-h] -s IDX_START -e IDX_END [-d DIDX] [-i PREFIX]
+> cd plot_script
+> python plot_slice_gas.py -h
+usage: plot_slice_gas.py [-h] -s IDX_START -e IDX_END [-d DIDX] [-i PREFIX]
 
 Plot gas density slices for the blast wave test
 
@@ -187,16 +160,16 @@ optional arguments:
   -s IDX_START  first data index
   -e IDX_END    last data index
   -d DIDX       delta data index [1]
-  -i PREFIX     data path prefix [./]
+  -i PREFIX     data path prefix [../]
 ```
 
 Let's plot `Data_000010`.
 ```
-> python plot_slice.py -s 10 -e 10
+> python plot_slice_gas.py -s 10 -e 10
 
 Command-line arguments:
 -------------------------------------------------------------------
-plot_slice.py -s 10 -e 10
+plot_slice_gas.py -s 10 -e 10
 -------------------------------------------------------------------
 
 yt : [WARNING  ] 2017-12-11 20:34:09,787 Cannot determine code units ==> Use units_override to specify the units

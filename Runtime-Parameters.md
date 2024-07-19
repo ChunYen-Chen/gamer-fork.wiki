@@ -18,7 +18,7 @@ Input file templates are put in `example/input/`.
 
 
 ### Parameter List
-* [[All | Runtime-Parameters:-All]]
+* [[All]]
 -- List all parameters in alphabetical order
 
 * [[General | Runtime-Parameters:-General]]
