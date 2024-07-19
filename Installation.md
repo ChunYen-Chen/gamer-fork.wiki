@@ -20,14 +20,15 @@ Compile the code by
 make clean
 make
 ```
-To reduce the compilation time, you can perform a parallel
+> [!TIP]
+> To reduce the compilation time, you can perform a parallel
 compilation by `make -j N`, where `N` is the number of compilation
 jobs to run in parallel. For example, the following command will
 invoke 4 compilation jobs simultaneously:
-```bash
-make -j 4
-```
-However, please consult the documentation of your system to avoid
+> ```bash
+> make -j 4
+> ```
+> However, please consult the documentation of your system to avoid
 violating the usage policy.
 
 If the compilation succeeds, you will see the following message
