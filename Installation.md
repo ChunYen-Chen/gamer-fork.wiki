@@ -10,7 +10,8 @@ edit `Makefile` and set the following configurations directly:
 2. [[Compiler and Flags|Installation:-Compiler-and-Flags]]
 3. [[External Libraries|Installation:-External-Libraries]]
 
-**Caution**: on macOS, we recommend using the GNU compiler and set
+> [!CAUTION]
+> On macOS, we recommend using the GNU compiler and set
 [[RANDOM_NUMBER | Installation:-Simulation-Options#RANDOM_NUMBER]] to `RNG_CPP11`
 in the `Makefile` (or via `--rng=RNG_CPP11` in `configure.py`).
 
