@@ -165,7 +165,7 @@ Makefile is created.
 </pre>
 </details>
 
-> [!Caution]
+> [!CAUTION]
 > Remember to remove the previous `gamer` by `make clean` before `make` and copy the new executable to the working directory.
 
 2\. Set the number of OpenMP threads by editing the runtime parameter
@@ -176,27 +176,33 @@ The following example uses 4 threads.
 ```
 OMP_NTHREAD      4      # number of OpenMP threads (<=0=auto) [-1]
 ```
-**Caution: all input files `Input__*` must be put in the
-same directory as the executable `gamer`.**
+> [!CAUTION]
+> All input files `Input__*` must be put in the same directory as the executable `gamer`.
 
 3\. Remove all old log and data files, if necessary.
 You can use the helper script `clean.sh`.
 ```bash
-> sh clean.sh
-> ls
-clean.sh  gamer  Input__Flag_Lohner  Input__Parameter  Input__TestProb  plot__hydro_dens.gpt  plot__mhd.gpt  README  ReferenceSolution
+sh clean.sh
+ls
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
+clean.sh  gamer  Input__Flag_Lohner  Input__Parameter  Input__TestProb  plot__hydro_dens.gpt  plot__mhd.gpt  README  ReferenceSolution
+</pre>
+</details>
 
 4\. Run the code in the same way as without OpenMP.
 ```bash
-> ./gamer
+./gamer
 ```
 
 5\. Validate the OpenMP settings by searching for the keyword "OpenMP"
 in the log file
 [[Record__Note | Simulation-Logs:-Record__Note]].
 You should see something like
-```
+<pre>
 OpenMP Diagnosis
 ***********************************************************************************
 OMP__SCHEDULE                   DYNAMIC
@@ -208,7 +214,7 @@ CPU core IDs of all OpenMP threads (tid == thread ID):
  Rank        Host  NThread  tid-00  tid-01  tid-02  tid-03
     0    golub123        4       2       5       4       7
 ***********************************************************************************
-```
+</pre>
 Check the following things:
 * **The number under `NThread` is the same as the runtime
 parameter
@@ -221,11 +227,15 @@ you just set**
 times faster
 than the case without OpenMP.
 ``` bash
-> tail -n 3 Record__Note
-
-Total Processing Time : 20.460586 s
-
+tail -n 3 Record__Note
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
+Total Processing Time : 20.460586 s
+</pre>
+</details>
 
 ## Hybrid OpenMP/GPU
 
@@ -239,26 +249,32 @@ following modifications.
 
 1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-> sh generate_make.sh --machine=YOUR_MACHINE --openmp=true --gpu=true
+sh generate_make.sh --machine=YOUR_MACHINE --openmp=true --gpu=true
+```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
    ...
    ...
 ========================================
 Makefile is created.
 ========================================
-```
+</pre>
+</details>
 
 2\. Remove all old log and data files, if necessary.
 Run the code with the new executable.
 ```bash
-> sh clean.sh
-> ./gamer
+sh clean.sh
+./gamer
 ```
 
 3\. Validate the GPU settings by searching for the keyword "Device Diagnosis"
 in the log file
 [[Record__Note | Simulation-Logs:-Record__Note]].
 You should see something like
-```
+<pre>
 Device Diagnosis
 ***********************************************************************************
 MPI_Rank =   0, hostname =   golub123, PID = 47842
@@ -295,7 +311,7 @@ Concurrent Up/Downstream Copies   : Yes
 Concurrent Kernel Execution       : Yes
 GPU has ECC Support Enabled       : Yes
 ***********************************************************************************
-```
+</pre>
 This example shows that we are running on the computing node "golub123"
 with 2 GPUs, and we are using the one with "GPU ID = 0",
 a "Tesla K40m" GPU.
@@ -303,11 +319,15 @@ a "Tesla K40m" GPU.
 4\. Check the performance. It should be noticeably faster
 than the case without GPU.
 ``` bash
-> tail -n 3 Record__Note
-
-Total Processing Time : 9.417532 s
-
+tail -n 3 Record__Note
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
+Total Processing Time : 9.417532 s
+</pre>
+</details>
 
 
 <br>
