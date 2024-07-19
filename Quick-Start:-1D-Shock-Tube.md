@@ -16,9 +16,9 @@ cp ../example/test_problem/Hydro/Riemann/generate_make.sh ./
 sh generate_make.sh --openmp=false
 ```
 <details>
-<summary>Execution results</summary>
+<summary><u><i>Execution results</i></u></summary>
 
-```text
+```
    ...
    ...
 ========================================
