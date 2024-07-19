@@ -7,7 +7,7 @@ This page includes three demos:
 
 1\. Move to the source directory.
 ``` bash
-> cd src
+cd src
 ```
 
 2\. Generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
@@ -39,32 +39,49 @@ for a complete list of all compile-time simulation options.
 
 3\. Compile the code.
 ``` bash
-> make clean
-> make -j
+make clean
+make -j
+```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
    ...
    ...
 Compiling GAMER --> Successful!
-```
+</pre>
+</details>
 
 4\. Create a working directory.
 ``` bash
-> cd ../bin
-> mkdir shocktube
-> cd shocktube
+cd ../bin
+mkdir shocktube
+cd shocktube
 ```
 
 5\. Copy the GAMER executable and example files of the
 test problem to the working directory.
 ```bash
-> cp -r ../../example/test_problem/Hydro/Riemann/* .
-> cp ../gamer .
-> ls
-clean.sh  gamer  Input__Flag_Lohner  Input__Parameter  Input__TestProb  plot__hydro_dens.gpt  plot__mhd.gpt  README  ReferenceSolution
+cp -r ../../example/test_problem/Hydro/Riemann/* .
+cp ../gamer .
+ls
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
 
-6\. Run the code. It will display `~ GAMER OVER ~` if succeeds.
+<pre>
+clean.sh  gamer  Input__Flag_Lohner  Input__Parameter  Input__TestProb  plot__hydro_dens.gpt  plot__mhd.gpt  README  ReferenceSolution
+</pre>
+</details>
+
+6\. Run the code. It will display `~ GAMER OVER ~` if it succeeds.
 ```bash
-> ./gamer
+./gamer
+```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
    ...
    ...
 Time: 9.0000000e-02 -> 9.3057198e-02,   Step:      29 ->      30,   dt_base: 3.0571979e-03
@@ -79,37 +96,53 @@ End_GAMER ... done
 
 
 ~ GAME OVER ~
-```
+</pre>
+</details>
 
 7\. The code should have generated several [[log files|Outputs#log-files]] `Record__*`
 and a series of 1D text data files `Xline_y0.000_z0.000_*`.
 
 ``` bash
-> ls
+ls
+```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
 clean.sh              plot__mhd.gpt       Record__PatchCount          Xline_y0.000_z0.000_000001  Xline_y0.000_z0.000_000007
 gamer                 README              Record__Performance         Xline_y0.000_z0.000_000002  Xline_y0.000_z0.000_000008
 Input__Flag_Lohner    Record__Dump        Record__TimeStep            Xline_y0.000_z0.000_000003  Xline_y0.000_z0.000_000009
 Input__Parameter      Record__MemInfo     Record__Timing              Xline_y0.000_z0.000_000004  Xline_y0.000_z0.000_000010
 Input__TestProb       Record__NCorrUnphy  ReferenceSolution           Xline_y0.000_z0.000_000005
 plot__hydro_dens.gpt  Record__Note        Xline_y0.000_z0.000_000000  Xline_y0.000_z0.000_000006
-```
+</pre>
+</details>
 
 8\. Plot a 1D text data file. You can use the sample [gnuplot](http://www.gnuplot.info)
 script `plot__hydro_dens.gpt` (replace `display` by other image viewers if necessary).
 ``` bash
-> gnuplot plot__hydro_dens.gpt
-> display Fig__Riemann_Density_000010.png
+gnuplot plot__hydro_dens.gpt
+display Fig__Riemann_Density_000010.png
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
 [[images/shocktube.png | alt=shocktube]]
+</details>
+
 
 9\. Check the performance. See [[Log Files | Outputs#log-files]] for more detailed
 timing analysis.
 ``` bash
-> tail -n 3 Record__Note
-
-Total Processing Time : 75.954923 s
-
+tail -n 3 Record__Note
 ```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
+Total Processing Time : 75.954923 s
+</pre>
+</details>
 
 ## CPU-only with OpenMP
 
@@ -118,16 +151,22 @@ Repeat the steps above with the following modifications.
 
 1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-> sh generate_make.sh --openmp=true
+sh generate_make.sh --openmp=true
+```
+<details>
+<summary><u><i>Execution results</i></u></summary>
+
+<pre>
    ...
    ...
 ========================================
 Makefile is created.
 ========================================
-```
+</pre>
+</details>
 
-**Caution: remember to clean the previous configurations by `make clean`
-before `make` and copy the new executable to the working directory.**
+> [!Caution]
+> Remember to remove the previous `gamer` by `make clean` before `make` and copy the new executable to the working directory.
 
 2\. Set the number of OpenMP threads by editing the runtime parameter
 [[OMP_NTHREAD | MPI-and-OpenMP#OMP_NTHREAD]]
