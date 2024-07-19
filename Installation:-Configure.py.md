@@ -1,8 +1,8 @@
 This page shows how to use the Python script `configure.py` to tailor the `Makefile`
 for your simulation and machine. The script supports both Python2 and Python3.
 - [User Guide](#user-guide)
-  - [Simulation options](#simulation-options)
   - [Library paths and compilation flags](#library-paths-and-compilation-flags)
+  - [Simulation options](#simulation-options)
   - [Running the script](#running-the-script)
 - [Developer Guide](#developer-guide)
   - [Adding new source files](#adding-new-source-files)
@@ -11,6 +11,10 @@ for your simulation and machine. The script supports both Python2 and Python3.
   - [Rules of Makefile_base](#rules-of-makefile_base)
 
 ## User Guide
+### Library paths and compilation flags
+Edit the machine configuration file in `gamer/configs` to specify the library paths and compilation flags.
+To set up your own machine configuration file, make a copy of `template.config` and modify it.
+
 ### Simulation options
 The following commands list all available [[simulation options|Installation:-Simulation-Options]].
 ```bash
@@ -18,10 +22,6 @@ python configure.py -h    # show a short help message
 python configure.py -lh   # show a detailed help message
 
 ```
-
-### Library paths and compilation flags
-Edit the machine configuration file in `gamer/configs` to specify the library paths and compilation flags.
-To set up your own machine configuration file, make a copy of `template.config` and modify it.
 
 ### Running the script
 Run the following command to generate a new `Makefile`.
