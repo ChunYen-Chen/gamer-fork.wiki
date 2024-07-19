@@ -21,7 +21,6 @@ Example:
 1.4047826e-02            8   4.2254163e-08   2.0667694e-07               0
 1.5793136e-02            9   4.4946636e-08   2.2079354e-07               0
 1.7535893e-02           10   4.7368575e-08   2.2033124e-07               0
-
 ```
 
 Table format:
@@ -33,8 +32,9 @@ Table format:
 specified on the top of this file
 
 
-**Caution: errors should be on the order of machine precision but
-may accumulate with time.**
+> [!CAUTION] 
+> Errors should be on the order of machine precision but
+may accumulate with time.
 
 <br>
 
