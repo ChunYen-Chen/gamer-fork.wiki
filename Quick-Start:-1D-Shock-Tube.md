@@ -42,7 +42,7 @@ for a complete list of all compile-time simulation options.
 3\. Compile the code.
 ``` bash
 make clean
-make -j
+make
 ```
 <details>
 <summary><u><i>Execution results</i></u></summary>
@@ -151,21 +151,12 @@ Total Processing Time : 75.954923 s
 Next, we enable OpenMP for the same test problem.
 Repeat the steps above with the following modifications.
 
-1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
+1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py) and recompile `gamer`.
 ``` bash
 sh generate_make.sh --openmp=true
+make clean
+make -j4
 ```
-<details>
-<summary><u><i>Execution results</i></u></summary>
-
-<pre>
-   ...
-   ...
-========================================
-Makefile is created.
-========================================
-</pre>
-</details>
 
 > [!CAUTION]
 > Remember to remove the previous `gamer` by `make clean` before `make` and copy the new executable to the working directory.
@@ -249,7 +240,7 @@ following modifications.
 * Make a copy from `gamer/configs/template.config` and name it as `YOUR_MACHINE.config` under `gamer/configs/`.
 * Please set `CUDA_PATH` and [[GPU_COMPUTE_CAPABILITY | Installation:-Simulation-Options#GPU_COMPUTE_CAPABILITY]] in `gamer/configs/YOUR_MACHINE.config` properly.
 
-1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
+1\. Re-generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py) and recompile `gamer`.
 ``` bash
 sh generate_make.sh --machine=YOUR_MACHINE --openmp=true --gpu=true
 ```
