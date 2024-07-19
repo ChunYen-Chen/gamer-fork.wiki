@@ -12,8 +12,8 @@ This page includes three demos:
 
 2\. Generate `Makefile` by [configure.py](https://github.com/gamer-project/gamer/wiki/Installation%3A-Configure.py).
 ``` bash
-> cp ../example/test_problem/Hydro/Riemann/generate_make.sh ./
-> sh generate_make.sh --openmp=false
+cp ../example/test_problem/Hydro/Riemann/generate_make.sh ./
+sh generate_make.sh --openmp=false
 ```
 <details>
 <summary>Execution results</summary>
