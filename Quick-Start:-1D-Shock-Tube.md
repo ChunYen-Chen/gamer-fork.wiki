@@ -314,9 +314,9 @@ Concurrent Kernel Execution       : Yes
 GPU has ECC Support Enabled       : Yes
 ***********************************************************************************
 </pre>
-This example shows that we are running on the computing node "golub123"
-with 2 GPUs, and we are using the one with "GPU ID = 0",
-a "Tesla K40m" GPU.
+This example shows that we are running on the computing node `golub123`
+with 2 GPUs, and we are using the one with `GPU ID = 0`,
+a `Tesla K40m` GPU.
 
 4\. Check the performance. It should be noticeably faster
 than the case without GPU.
