@@ -4,7 +4,8 @@ This test problem Plummer demonstrates the in situ Python analysis feature in GA
 
 1. Install the required packages for this demo.
   * [libyt and yt_libyt](https://yt-project.github.io/libyt/HowToInstall.html#how-to-install): the in situ analysis library and its yt frontend.
-    * This example assumes it is using libyt interactive mode. Please compile libyt in interactive mode.
+> [!IMPORTANT]
+> This example assumes it is using libyt interactive mode. Please compile libyt in interactive mode.
   * [yt](https://yt-project.org/): the core analysis tool.
   * [[FFTW | Installation: External Libraries#fftw]]: needed in this test problem.
   * [[HDF5 | Installation: External Libraries#hdf5]]: this is optional since we are not going to output any data.
@@ -148,7 +149,7 @@ Particle plot using particle position x and y as axes with particle mass mapped 
 
 [[images/InSitu_Particle_z_particle_mass.png | alt=insitu_particle]]
 
-10. Since we have run `libyt` in interactive mode, the program should now pause and wait for user input.
+10. Since we have run libyt in interactive mode, the program should now pause and wait for user input.
 
 ```
 =====================================================================
@@ -161,4 +162,4 @@ Particle plot using particle position x and y as axes with particle mass mapped 
 ```
 
 11. You can explore [interactive prompt](https://yt-project.github.io/libyt/InSituPythonAnalysis/InteractivePythonPrompt.html)
-or simply press `Crtl + C` to shut down the process.
+or simply press `Ctrl + C` to shut down the process.
