@@ -32,7 +32,10 @@ sh download_light_halo.sh
 mpirun -map-by ppr:2:socket:pe=8 --report-bindings ./gamer 1>>log 2>&1
 ```
 7. Plot results at $z=0$:
-   * `python plot_script/plot_slice.py -s 69 -e 69`
+   * Slice plots
+   ``` bash
+   python plot_script/plot_slice.py -s 69 -e 69
+   ```
    <details>
    <summary><u><i>Execution results</i></u></summary>
 
@@ -41,7 +44,10 @@ mpirun -map-by ppr:2:socket:pe=8 --report-bindings ./gamer 1>>log 2>&1
    ![Data_000069_Lv_10_Slice_z_density_x10](https://github.com/gamer-project/gamer/assets/6187378/a891a4b8-3814-4131-a42c-14ba297392af)
    </details>
 
-   * `python plot_script/plot_projection.py -s 69 -e 69`
+   * Projection plots
+   ``` bash
+   python plot_script/plot_projection.py -s 69 -e 69
+   ```
    <details>
    <summary><u><i>Execution results</i></u></summary>
 
@@ -49,7 +55,10 @@ mpirun -map-by ppr:2:socket:pe=8 --report-bindings ./gamer 1>>log 2>&1
    ![Data_000069_Proj_x_density_grid](https://github.com/gamer-project/gamer/assets/6187378/4f416be0-0be2-4468-9182-9a77879545be)
    </details>
 
-   * `python plot_script/plot_power_spectrum.py -s 0 -e 69`
+   * Power spectrum
+   ``` bash
+   python plot_script/plot_power_spectrum.py -s 0 -e 69
+   ```
    <details>
    <summary><u><i>Execution results</i></u></summary>
 
