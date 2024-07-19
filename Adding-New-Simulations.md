@@ -26,7 +26,7 @@ Mandatory steps are marked by &#x1F4CC;.
 
 ## I. Register a New Problem
 
-1. Add new problem name and ID to `include/Typedef.h` with the
+1. Add a new problem name and ID to `include/Typedef.h` with the
 type `TestProbID_t`. The following example adds
 `TESTPROB_HYDRO_NEW_PROBLEM = 123`:
 
@@ -65,10 +65,10 @@ function is called `Init_TestProb_Hydro_NewProblem()`:
 1. Create a new problem directory and file(s).
 
     ```bash
-    > cd src/TestProblem/Hydro/
-    > cp -r ../Template NewProblem
-    > cd NewProblem
-    > mv Init_TestProb_Template.cpp Init_TestProb_Hydro_NewProblem.cpp
+    cd src/TestProblem/Hydro/
+    cp -r ../Template NewProblem
+    cd NewProblem
+    mv Init_TestProb_Template.cpp Init_TestProb_Hydro_NewProblem.cpp
     ```
 
 2. Edit `Init_TestProb_Hydro_NewProblem.cpp` (hereafter referred to as the
@@ -612,8 +612,8 @@ as one of the test problems in GAMER.
 and other relevant files such as README and analysis scripts.
 
     ```bash
-    > cd example/test_problem/Hydro
-    > cp -rL ../Template NewProblem
+    cd example/test_problem/Hydro
+    cp -rL ../Template NewProblem
     ```
 
  2. Add and properly set all relevant input files `Input__*`.
