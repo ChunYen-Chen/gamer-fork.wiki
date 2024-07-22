@@ -4,7 +4,7 @@ Follow the instructions in [[Download]] to get the latest version of GAMER.
 
 ### Setup your machine configuration file
 
-TBF
+Follow the instructions in [[Setup machine configuration file | Installation:-Configure.py#setup-machine-configuration-file]] to set the configuration file of your machine.
 
 ### Quick Demos
 
