@@ -7,13 +7,6 @@ It is recommended to first check [[Quick Start: 1D Shock Tube]].
 
 ***
 
-0\. Set configuration file.
-
-Please set `CUDA_PATH`, `MPI_PATH`, `HDF5_PATH`, and `GPU_COMPUTE_CAPABILITY` in your machine configuration file in `gamer/configs/YOUR_MACHINE.config`.
-See step 0 in
-[[Quick Start: 1D Shock Tube -- Hybrid OpenMP/GPU | Quick-Start:-1D-Shock-Tube#hybrid-openmpgpu]]
-about how to set your machine configuration file.
-
 1\. Install the external packages required for this demo.
 * [yt](http://yt-project.org)
 * [HDF5](https://support.hdfgroup.org/HDF5)
