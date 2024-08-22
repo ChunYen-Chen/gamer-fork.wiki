@@ -20,9 +20,8 @@ Table format:
 * `Resident_Sum`: total resident memory consumption in all MPI processes
 
 
-> [!CAUTION]
-> CUDA may consume very large virtual memory. However, it doesn't seem to be
-a serious problem in most cases.
+**Caution: CUDA may consume very large virtual memory. However, it doesn't seem to be
+a serious problem in most cases.**
 
 <br>
 
