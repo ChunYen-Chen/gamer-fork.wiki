@@ -14,7 +14,7 @@ The source codes of all test problems are put in `src/TestProblem` and the corre
 
 
 # Hydro
-[[ AGORA_IsolatedGalaxy \| Test-Problem-related/Test-Problems:-AGORA_IsolatedGalaxy.md ]]
+[[ AGORA_IsolatedGalaxy \| Test-Problems:-AGORA_IsolatedGalaxy.md ]]
 
 [[ AcousticWave \| Test-Problem-related/Test-Problems:-AcousticWave.md ]]
 
