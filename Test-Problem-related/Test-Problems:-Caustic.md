@@ -1,1 +1,0 @@
-../../../example/test_problem/Hydro/Caustic/README.md

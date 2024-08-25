@@ -1,1 +1,0 @@
-../../../example/test_problem/Hydro/SphericalCollapse/README.md
