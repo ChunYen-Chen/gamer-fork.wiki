@@ -24,37 +24,37 @@ Input file templates are put in `example/input/`.
 * [[General | Runtime-Parameters:-General]]
 -- Parameters applicable to all simulations, such as simulation domain, root-level grid, simulation end time...
 
-* [[MPI and OpenMP | Runtime-Parameters:-MPI-and-OpenMP]]
+* [[MPI and OpenMP | MPI-and-OpenMP#runtime-parameters]]
 -- Number of MPI processes and OpenMP threads, load-balancing parameters
 
-* [[GPU | Runtime-Parameters:-GPU]]
+* [[GPU | GPU#runtime-parameters]]
 -- GPU IDs and optimization parameters
 
 * [[Units | Runtime-Parameters:-Units]]
 -- Unit system
 
-* [[Initial Conditions | Runtime-Parameters:-Initial-Conditions]]
+* [[Initial Conditions | Initial-Conditions]]
 -- Initialization methods, restarting simulations
 
-* [[Hydro | Runtime-Parameters:-Hydro]]
+* [[Hydro | Hydro#runtime-parameters]]
 -- Hydro solvers, physical constants, boundary conditions
 
-* [[Gravity | Runtime-Parameters:-Gravity]]
+* [[Gravity | Gravity#runtime-parameters]]
 -- Gravity solvers, physical constants, boundary conditions
 
-* [[Particles | Runtime-Parameters:-Particles]]
+* [[Particles | Particles#runtime-parameters]]
 -- Particle parameters
 
 * [[Cosmology | Runtime-Parameters:-Cosmology]]
 -- Cosmological parameters
 
-* [[Chemistry and Radiation | Runtime-Parameters:-Chemistry-and-Radiation]]
+* [[Chemistry and Radiation | Chemistry-and-Radiation#runtime-parameters]]
 -- GRACKLE parameters
 
-* [[Star Formation | Runtime-Parameters:-Star-Formation]]
+* [[Star Formation | Star-Formation#runtime-parameters]]
 -- Star formation parameters
 
-* [[Feedback | Runtime-Parameters:-Feedback]]
+* [[Feedback | Feedback#runtime-parameters]]
 -- Feedback parameters
 
 * [[Timestep | Runtime-Parameters:-Timestep]]
@@ -66,7 +66,7 @@ Input file templates are put in `example/input/`.
 * [[Interpolation | Runtime-Parameters:-Interpolation]]
 -- Interpolation schemes
 
-* [[Outputs | Runtime-Parameters:-Outputs]]
+* [[Outputs | Outputs#runtime-parameters]]
 -- Data output parameters
 
 * [[Miscellaneous | Runtime-Parameters:-Miscellaneous]]
@@ -206,7 +206,7 @@ data lines excluding the header line.
 ## Input__DumpTable
 
 Timetable for dumping data when adopting
-[[OPT__OUTPUT_MODE | Runtime-Parameters:-Outputs#OPT__OUTPUT_MODE]]=3.
+[[OPT__OUTPUT_MODE | Outputs#OPT__OUTPUT_MODE]]=3.
 The following example will dump data at t=1.0, 2.3, and 3.7.
 
 ```
