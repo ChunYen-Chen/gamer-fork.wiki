@@ -5,9 +5,9 @@
 # `C` Styles
 * The indent is 3 spaces
 ## `for`
-| Good | Bad |
+| Good style example | Bad example |
 |---|---|
-|Some code here:<br><pre lang="json">{&#13;  "id": 10,&#13;  "username": "alanpartridge"&#13;}</pre>|Some code here:<br><pre lang="json">{&#13;  "id": 10,&#13;  "username": "alanpartridge"&#13;}</pre>|
+| <pre lang="c++">for (int i=0; i<10; i++)&#13;{&#13;   ... your code here ...&#13;}</pre> | <pre lang="c++">for (int i=0; i<10; i++)&#13;{&#13;   ... your code here ...&#13;}</pre> |
 
 ## `while`
 ## `if`
