@@ -26,7 +26,7 @@ Mandatory steps are marked by &#x1F4CC;.
 
 ## I. Register a New Problem
 
-1. Add a new problem name and ID to `include/Typedef.h` with the
+1. Add new problem name and ID to `include/Typedef.h` with the
 type `TestProbID_t`. The following example adds
 `TESTPROB_HYDRO_NEW_PROBLEM = 123`:
 
@@ -65,10 +65,10 @@ function is called `Init_TestProb_Hydro_NewProblem()`:
 1. Create a new problem directory and file(s).
 
     ```bash
-    cd src/TestProblem/Hydro/
-    cp -r ../Template NewProblem
-    cd NewProblem
-    mv Init_TestProb_Template.cpp Init_TestProb_Hydro_NewProblem.cpp
+    > cd src/TestProblem/Hydro/
+    > cp -r ../Template NewProblem
+    > cd NewProblem
+    > mv Init_TestProb_Template.cpp Init_TestProb_Hydro_NewProblem.cpp
     ```
 
 2. Edit `Init_TestProb_Hydro_NewProblem.cpp` (hereafter referred to as the
@@ -97,7 +97,8 @@ or specify the vector potential IC by editing a function linking to the function
     * Load either the magnetic field or vector potential IC from a
 uniform-mesh binary file. For details see
 [[Setting IC from Files &#8212; Magnetic Field | Initial-Conditions#IC-File-BField]].
-        ${{\color{red}\textsf{Caution:\ magnetic\ field\ is\ not\ currently\ supported\ in\ this\ method.\}}}\$
+
+        **Caution: magnetic field is not currently supported in this method.**
 
 3. Particles IC &#8212; choose one of the following two methods
 (only necessary when enabling
@@ -169,10 +170,8 @@ problem source file.
        delete ReadPara;
     ```
 
-> [!CAUTION]
-> `VARIABLE`, `DEFAULT`, `MIN`, and `MAX` must have the same data type.
->
-> Some handy constants (e.g., `Useless_bool`, `Eps_double`, `NoMin_int`, ...)
+    **Caution: VARIABLE, DEFAULT, MIN, and MAX must have the same
+data type.** Some handy constants (e.g., Useless_bool, Eps_double, NoMin_int, ...)
 are defined in `include/ReadPara.h`. See [[Adding Parameters | Adding-Parameters]] for details.
 
 3. [Optional] Edit `SetParameter()` to make a note of the values adopted
@@ -262,9 +261,8 @@ initialization function `Init_TestProb_Hydro_NewProblem()`.
     Init_Field_User_Ptr = AddNewField_NewProblem;
     ```
 
-> [!CAUTION]
-> The built-in field `Metal` with the field index `Idx_Metal`
-will be added automatically when enabling [[ GRACKLE_METAL | Chemistry-and-Radiation#GRACKLE_METAL ]].
+    **Caution: the built-in field `Metal` with the field index `Idx_Metal`
+will be added automatically when enabling [[ GRACKLE_METAL | Chemistry-and-Radiation#GRACKLE_METAL ]].**
 
 4. Assign initial values to the new field in `SetGridIC()` using the corresponding
 field index. For example,
@@ -278,8 +276,7 @@ field index. For example,
         ...
     }
     ```
-> [!CAUTION]
-> Assign mass density instead of mass fraction to `fluid[NewFieldIdx]`.
+    **Caution: assign mass density instead of mass fraction to `fluid[NewFieldIdx]`.**
 
 ### Particle Attributes
 
@@ -615,8 +612,8 @@ as one of the test problems in GAMER.
 and other relevant files such as README and analysis scripts.
 
     ```bash
-    cd example/test_problem/Hydro
-    cp -rL ../Template NewProblem
+    > cd example/test_problem/Hydro
+    > cp -rL ../Template NewProblem
     ```
 
  2. Add and properly set all relevant input files `Input__*`.
