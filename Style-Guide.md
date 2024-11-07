@@ -34,8 +34,8 @@ for (int i=0; i<10; i++)
 </tr>
 
 <tr>
-<th align="center" width="441"> <p> Good style </p> </th>
-<th align="center" width="441"> <p> Bad style  </p> </th>
+<th align="center" width="1000"> <p> Good style </p> </th>
+<th align="center" width="1000"> <p> Bad style  </p> </th>
 </tr>
 </table>
 
