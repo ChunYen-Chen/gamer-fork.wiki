@@ -2,11 +2,19 @@
 # General Styles
 * No trailing blanks
 * No tabs (excluding `Makefile_base`)
+* Always align your code!!!
 
 # `C` Styles
 * The indent is 3 spaces
 
 ## `for`
+* One space after `for`
+* One space after `;`
+* No spaces in parenthesis
+* No spaces in condition
+* `{` should be at the next line and have the same indent as `for`
+* Add the for loop comment behind `}` with one space-separated
+* Align multiple loops for readability 
 
 <table>
 <!-- title -->
@@ -20,7 +28,7 @@
 for (int i=0; i<10; i++)
 {
    ... your code here ...
-}
+} // for (int i=0; i<10; i++)
 </pre>
    </td>
    <td>
@@ -28,7 +36,7 @@ for (int i=0; i<10; i++)
 for (int i=0; i<10; i++)
 {
    ... your code here ...
-}
+} // for (int i=0; i<10; i++)
 </pre>
    </td>
 </tr>
@@ -40,6 +48,13 @@ for (int i=0; i<10; i++)
 </table>
 
 ## `while`
+* One space after `while`
+* One space in parenthesis
+* One space in condition
+* Use two spaces to separate `||` and `&&`
+* `{` should be at the next line and have the same indent as `while`
+* Add the while loop comment behind `}` with one space-separated
+* Align multiple loops for readability 
 
 <table>
 <!-- title -->
@@ -74,10 +89,33 @@ for (int i=0; i<10; i++)
 
 
 ## `if`
+* One space after `if`
+* One space in parenthesis
+* One space in condition
+* Use two spaces to separate `||` and `&&`
+* `{` should be at the next line and have the same indent as `if` and `else`
+* Add the if comment behind `}` with one space-separated
+* Align multiple `if` for readability 
+
 ## Preprocessors
+
 ## Functions
-## Comments
+* No space between the function name and `(`
+* One space in parenthesis
+* One space after `,`
+* Add description before the function
+* Add function name after `}`
+
+## General Comments
+* `//` always starts from the beginning of the line only comment
+* Trailing comment should be separated by one space
+* Alignment for multiple comments
+
+## Variables
+* Global variables are in CAPS
+* Other?
 
 # Wiki Styles
-* ff
 ## Links
+* in-file links
+* out-file links
