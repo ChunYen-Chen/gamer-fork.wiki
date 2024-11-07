@@ -4,9 +4,11 @@
 * [`C` Styles](#`C`-Styles)
 * [Wiki Styles](#Wiki-Styles)
 
+A few code styles can be checked by the script `tool/code_style/check_style.py` are labeled as 🎯 .
+
 # General Styles
-* No trailing blanks
-* No tabs (excluding `Makefile_base`)
+* 🎯 No trailing blanks
+* 🎯 No tabs (excluding `Makefile_base`)
 * Always align your code!!!
 
 # `C` Styles
@@ -112,7 +114,7 @@ for (int i=0; i<10; i++)
 * Add function name after `}`
 
 ## General Comments
-* `//` always starts from the beginning of the line only comment
+* 🎯 `//` always starts from the beginning of the line only comment
 * Trailing comment should be separated by one space
 * Alignment for multiple comments
 
