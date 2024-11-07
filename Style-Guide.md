@@ -1,4 +1,9 @@
 <!-- NOTE: The code section (<pre> or ```) can not be indented in <table> -->
+
+* [General Styles](#General-Styles)
+* [`C` Styles](#`C`-Styles)
+* [Wiki Styles](#Wiki-Styles)
+
 # General Styles
 * No trailing blanks
 * No tabs (excluding `Makefile_base`)
