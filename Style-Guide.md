@@ -11,8 +11,7 @@
 <table>
 <!-- title -->
 <tr>
-<th align="center"> <img width="441" height="1px"> <p> Good style </p> </th>
-<th align="center"> <img width="441" height="1px"> <p> Bad style  </p> </th>
+<th align="center" colspan="2">Three</th>
 </tr>
 
 <tr>
@@ -35,12 +34,45 @@ for (int i=0; i<10; i++)
 </tr>
 
 <tr>
-<td align="center"> Column 1 </td>
-<td align="center"> Column 2 </td>
+<th align="center" width="441"> <p> Good style </p> </th>
+<th align="center" width="441"> <p> Bad style  </p> </th>
 </tr>
 </table>
 
 ## `while`
+
+<table>
+<!-- title -->
+<tr>
+<th align="center" colspan="2">Three</th>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+for (int i=0; i<10; i++)
+{
+   ... your code here ...
+}
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+for (int i=0; i<10; i++)
+{
+   ... your code here ...
+}
+</pre>
+   </td>
+</tr>
+
+<tr>
+<th align="center" width="500px"> <p> Good style </p> </th>
+<th align="center" width="500px"> <p> Bad style  </p> </th>
+</tr>
+</table>
+
+
 ## `if`
 ## Preprocessors
 ## Functions
