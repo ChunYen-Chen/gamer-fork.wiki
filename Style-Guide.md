@@ -15,6 +15,7 @@ Click the :arrow_forward: to see the example of the style.
 # General Styles
 * 🎯 No trailing blanks
 * 🎯 No tabs (excluding `Makefile_base`) 
+* One space after `,`
 
 # `C` Styles
 * The indent is 3 spaces
@@ -1018,7 +1019,101 @@ switch ( d )
 ## Preprocessors
 <details>
 <summary>Align <code>\</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+#define func( x, y )     \
+{                        \
+   return ( (x) + (y) ); \
+}
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+#define func( x, y ) \
+{ \
+   return ( (x) + (y) ); \
+}
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
+
+<details>
+<summary>One space before <code>\</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+#define func( x, y )     \
+{                        \
+   return ( (x) + (y) ); \
+}
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+#define func( x, y )    \
+{                       \
+   return ( (x) + (y) );\
+}
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>Match the current indent</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+for (int i=0; i<10; i++)
+{
+#  ifdef MHD
+   ... your code ...
+#  endif
+} // for (int i=0; i<10; i++)
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+for (int i=0; i<10; i++)
+{
+#ifdef MHD
+   ... your code ...
+#endif
+} // for (int i=0; i<10; i++)
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
 
 ## Functions
 <details>
@@ -1073,37 +1168,6 @@ void function_name( int a, int b )
    <td>
 <pre lang=c++>
 void function_name(int a, int b)
-{
-   ... your code ...
-} // FUNCTION : function_name
-</pre>
-   </td>
-</tr>
-
-</table>
-</details>
-
-<details>
-<summary>One space after <code>,</code></summary>
-
-<table>
-<tr>
-<td align="center" width="1000"> Good style </td>
-<td align="center" width="1000"> Bad style  </td>
-</tr>
-
-<tr>
-   <td>
-<pre lang=c++>
-void function_name( int a, int b )
-{
-   ... your code ...
-} // FUNCTION : function_name
-</pre>
-   </td>
-   <td>
-<pre lang=c++>
-void function_name( int a,int b )
 {
    ... your code ...
 } // FUNCTION : function_name
@@ -1249,16 +1313,23 @@ void function_name( int a, int b )
 
 ## Variables
 <details>
-<summary>Global variables are in CAPS</summary>
+<summary>Pointer</summary>
 </details>
 
 <details>
-<summary>Pointer</summary>
+<summary>Array</summary>
+</details>
+
+<details>
+<summary>Casting</summary>
 </details>
 
 <details>
 <summary>Other?</summary>
 </details>
+
+## Naming
+* Global variables are all in CAPS
 
 # Python Styles
 ## Comment
@@ -1320,6 +1391,7 @@ void function_name( int a, int b )
 </details>
 
 ## Code block
+* Code block is used for commands, 
 
 ## Alerts
 * Please use the [alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) to highlight important content.
