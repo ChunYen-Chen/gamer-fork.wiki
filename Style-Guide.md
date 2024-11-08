@@ -534,7 +534,7 @@ if ( A == B  ||  B < C )
 <summary>Align multiple conditions for readability</summary>
 </details>
 
-## switch
+## `switch`
 
 ## Preprocessors
 <details>
