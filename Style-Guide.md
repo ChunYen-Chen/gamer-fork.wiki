@@ -488,7 +488,136 @@ if ( A == B  ||  B < C )
    </td>
    <td>
 <pre lang=c++>
+if( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>One space in parenthesis</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
 if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if (A == B  ||  B < C)
+{
+   ... your code here ...
+} else if (D != E)
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>One space in condition</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A==B  ||  B<C )
+{
+   ... your code here ...
+} else if ( D!=E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>Use two spaces to separate <code>||</code> and <code>&&</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A == B || B < C )
 {
    ... your code here ...
 } else if ( D != E )
@@ -506,35 +635,195 @@ if ( A == B  ||  B < C )
 </details>
 
 <details>
-<summary>One space in parenthesis</summary>
-</details>
-
-<details>
-<summary>One space in condition</summary>
-</details>
-
-<details>
-<summary>Use two spaces to separate <code>||</code> and <code>&&</code></summary>
-</details>
-
-<details>
 <summary><code>{</code> should be at the next line and have the same indent as <code>if</code> and <code>else</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C ) {
+   ... your code here ...
+} else if ( D != E ) {
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>Add the if comment behind <code>}</code> with one space-separated</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+}// if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
-<summary>Short if</summary>
+<summary>Short if (three spaces separated and aligned), add indent if next line</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )  ... short code ...
+else if ( D != E )        ... short code ...
+else                      ... short code ...
+</pre>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+   ... short code ...
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )  ... short code ...
+else if ( D != E )   ... short code ...
+else   ... short code ...
+</pre>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+... short code ...
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>One line if</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+( A == B  ||  B < C ) ? true : false;
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+( A == B  ||  B < C ) ? true  :  false;
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>Align multiple conditions for readability</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||
+     B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||
+//        B < C ) ... else if ... else
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+if ( A == B  ||
+   B < C )
+{
+   ... your code here ...
+} else if ( D != E )
+{
+   ... your code here ...
+} else
+{
+   ... your code here ...
+} // if ( A == B  ||  B < C ) ... else if ... else
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 ## `switch`
@@ -550,7 +839,7 @@ if ( A == B  ||  B < C )
 </details>
 
 <details>
-<summary>One space in parenthesis<summary>
+<summary>One space in parenthesis</summary>
 </details>
 
 <details>
