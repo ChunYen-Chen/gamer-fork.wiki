@@ -2,6 +2,7 @@
 
 * [General Styles](#General-Styles)
 * [`C` Styles](#`C`-Styles)
+* [Python Styles](#Python-Styles)
 * [Wiki Styles](#Wiki-Styles)
 
 A few code styles can be checked by the script `tool/code_style/check_style.py` are labeled as 🎯 .
@@ -583,6 +584,15 @@ if ( A == B  ||  B < C )
 <details>
 <summary>Other?</summary>
 </details>
+
+# Python Styles
+## Comment
+
+## for
+
+## if
+
+## raise
 
 # Wiki Styles
 ## Links
