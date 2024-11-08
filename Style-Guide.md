@@ -17,7 +17,8 @@ A few code styles can be checked by the script `tool/code_style/check_style.py` 
 * 🎯 `#` of the preprocessor always starts at the beginning of the line
 
 ## `for`
-* One space after `for`
+<details>
+<summary>One space after <code>for</code></summary>
 
 <table>
 <tr>
@@ -45,6 +46,7 @@ for(int i=0; i<10; i++)
 </tr>
 
 </table>
+</details>
 
 * One space after `;`
 
