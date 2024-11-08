@@ -574,7 +574,7 @@ if ( A == B  ||  B < C )
    </td>
    <td>
 <pre lang=c++>
-if ( A==B  ||  B<C )
+if ( A==B  ||  B < C )
 {
    ... your code here ...
 } else if ( D!=E )
