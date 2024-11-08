@@ -515,7 +515,7 @@ if ( A == B  ||  B < C )
 </details>
 
 <details>
-<summary><code>{</code> should be at the next line and have the same indent as <code>if</code> and <code>else</code><>/summary
+<summary><code>{</code> should be at the next line and have the same indent as <code>if</code> and <code>else</code></summary>
 </details>
 
 <details>
