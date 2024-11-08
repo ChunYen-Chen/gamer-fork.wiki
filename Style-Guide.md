@@ -734,10 +734,6 @@ if ( A == B  ||  B < C )  ... short code ...
 else if ( D != E )        ... short code ...
 else                      ... short code ...
 </pre>
-<pre lang=c++>
-if ( A == B  ||  B < C )
-   ... short code ...
-</pre>
    </td>
    <td>
 <pre lang=c++>
@@ -745,6 +741,17 @@ if ( A == B  ||  B < C )  ... short code ...
 else if ( D != E )   ... short code ...
 else   ... short code ...
 </pre>
+   </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+if ( A == B  ||  B < C )
+   ... short code ...
+</pre>
+   </td>
+   <td>
 <pre lang=c++>
 if ( A == B  ||  B < C )
 ... short code ...
@@ -827,6 +834,185 @@ if ( A == B  ||
 </details>
 
 ## `switch`
+<details>
+<summary>One space after <code>switch</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+switch( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>One space in parenthesis</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+switch (d)
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary><code>{</code> is at next line and have the same indent as <code>switch</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+switch ( d ) {
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>If the code in case is too long, <code>break;</code> should be indented correctly</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ...
+           break;
+   case 2: ... your code ...
+           break;
+   case 3: ... your code ...
+           break;
+} // switch ( d )
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ...
+      break;
+   case 2: ... your code ...
+      break;
+   case 3: ... your code ...
+      break;
+} // switch ( d )
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
+
+<details>
+<summary>One space before the trailing comment</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+} // switch ( d )
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+switch ( d )
+{
+   case 1: ... your code ... break;
+   case 2: ... your code ... break;
+   case 3: ... your code ... break;
+}// switch ( d )
+</pre>
+   </td>
+</tr>
+
+</table>
+</details>
 
 ## Preprocessors
 <details>
@@ -836,31 +1022,228 @@ if ( A == B  ||
 ## Functions
 <details>
 <summary>No space between the function name and <code>(</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+void function_name ( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>One space in parenthesis</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+void function_name(int a, int b)
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>One space after <code>,</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+void function_name( int a,int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
 <summary>Add description before the function</summary>
+
+<pre lang=c++>
+//-------------------------------------------------------------------------------------------------------
+// Function    :  function_name
+// Description :  Description of the function
+//
+// Note        :  1. Some notes
+//
+// Parameter   :  a : argument a
+//                b : argument b
+//
+// Return      : none
+//-------------------------------------------------------------------------------------------------------
+void function_name( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
 </details>
 
 <details>
 <summary>Add function name after <code>}</code></summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+void function_name ( int a, int b )
+{
+   ... your code ...
+}
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 ## Comments
 <details>
-<summary>Trailing comment should be separated by one space</summary>
+<summary>Trailing comment should be separated by one space or be aligned</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+int c = 1; // comment
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+int c = 1;// comment
+</pre>
+   </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+int    c = 1;   // comment
+double d = 0.0; // comment
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+int    c = 1; // comment
+double d = 0.0; // comment
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
-<summary>Alignment for multiple comments</summary>
+<summary>Match the current indent</summary>
+
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+      ... your code ...
+//    comment
+      ... your code ...
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+   <td>
+<pre lang=c++>
+void function_name( int a, int b )
+{
+   ... your code ...
+      ... your code ...
+// comment
+      ... your code ...
+   ... your code ...
+} // FUNCTION : function_name
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 ## Variables
@@ -888,17 +1271,58 @@ if ( A == B  ||
 # Wiki Styles
 ## Links
 <details>
-<summary>in-file links</summary>
+<summary>One space around <code>|</code></summary>
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=markdown>
+[[internal link | internal-file#location]]
+</pre>
+   </td>
+   <td>
+<pre lang=markdown>
+[[internal link|internal-file#location]]
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 <details>
-<summary>out-file links</summary>
+<summary>No space in square braket</summary>
+<table>
+<tr>
+<td align="center" width="1000"> Good style </td>
+<td align="center" width="1000"> Bad style  </td>
+</tr>
+
+<tr>
+   <td>
+<pre lang=markdown>
+[[internal link | internal-file#location]]
+</pre>
+   </td>
+   <td>
+<pre lang=markdown>
+[[ internal link | internal-file#location ]]
+</pre>
+   </td>
+</tr>
+
+</table>
 </details>
 
 ## Code block
 
-## tips/caution...
+## Alerts
+* Please use the [alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) to highlight important content.
 
-## files
-
-## variables
+## Files
+* Image files should be placed under `doc/wiki/image`.
+* Related files should be placed under the same directory, e.g. `Runtime-Paramters:*.md` are under `Runtime-Parameters-related`.
