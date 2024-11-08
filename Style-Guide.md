@@ -6,6 +6,8 @@
 
 A few code styles can be checked by the script `tool/code_style/check_style.py` are labeled as 🎯 .
 
+Click the :arrow_forward: to see the example of the style.
+
 # General Styles
 * 🎯 No trailing blanks
 * 🎯 No tabs (excluding `Makefile_base`)
@@ -48,7 +50,8 @@ for(int i=0; i<10; i++)
 </table>
 </details>
 
-* One space after `;`
+<details>
+<summary>One space after <code>;</code></summary>
 
 <table>
 <tr>
@@ -76,8 +79,10 @@ for (int i=0;i<10;i++)
 </tr>
 
 </table>
+</details>
 
-* No spaces in parenthesis
+<details>
+<summary>No spaces in parenthesis</summary>
 
 <table>
 <tr>
@@ -105,8 +110,10 @@ for ( int i=0; i<10; i++ )
 </tr>
 
 </table>
+</details>
 
-* No spaces in condition
+<details>
+<summary>No spaces in condition</summary>
 
 <table>
 <tr>
@@ -134,8 +141,10 @@ for (int i = 0; i < 10; i++)
 </tr>
 
 </table>
+</details>
 
-* `{` should be at the next line and have the same indent as `for`
+<details>
+<summary><code>{</code> should be at the next line and have the same indent as <code>for</code></summary>
 
 <table>
 <tr>
@@ -162,8 +171,10 @@ for (int i=0; i<10; i++) {
 </tr>
 
 </table>
+</details>
 
-* Add the for loop comment behind `}` with one space-separated
+<details>
+<summary>Add the for loop comment behind <code>}</code> with one space-separated</summary>
 
 <table>
 <tr>
@@ -191,8 +202,10 @@ for (int i=0; i<10; i++)
 </tr>
 
 </table>
+</details>
 
-* Align multiple loops for readability 
+<details>
+<summary>Align multiple loops for readability</summary>
 
 <table>
 <tr>
@@ -224,9 +237,11 @@ for (int k=0; k<100; k++)
 </tr>
 
 </table>
+</details>
 
 ## `while`
-* One space after `while`
+<details>
+<summary>One space after <code>while</code></summary>
 
 <table>
 <tr>
@@ -254,8 +269,10 @@ while( step < 100  ||  time < 1.0 )
 </tr>
 
 </table>
+</details>
 
-* One space in parenthesis
+<details>
+<summary>One space in parenthesis</summary>
 
 <table>
 <tr>
@@ -283,8 +300,10 @@ while (step < 100  ||  time < 1.0)
 </tr>
 
 </table>
+</details>
 
-* One space in condition
+<details>
+<summary>One space in condition</summary>
 
 <table>
 <tr>
@@ -312,8 +331,10 @@ while ( step<100  ||  time<1.0 )
 </tr>
 
 </table>
+</details>
 
-* Use two spaces to separate `||` and `&&`
+<details>
+<summary>Use two spaces to separate <code>||</code> and <code>&&</code></summary>
 
 <table>
 <tr>
@@ -341,8 +362,10 @@ while ( step < 100 || time < 1.0 )
 </tr>
 
 </table>
+</details>
 
-* `{` should be at the next line and have the same indent as `while`
+<details>
+<summary><code>{</code> should be at the next line and have the same indent as <code>while</code></summary>
 
 <table>
 <tr>
@@ -369,8 +392,10 @@ while ( step < 100  ||  time < 1.0 ) {
 </tr>
 
 </table>
+</details>
 
-* Add the while loop comment behind `}` with one space-separated
+<details>
+<summary>Add the while loop comment behind <code>}</code> with one space-separated</summary>
 
 <table>
 <tr>
@@ -398,8 +423,10 @@ while ( step < 100  ||  time < 1.0 )
 </tr>
 
 </table>
+</details>
 
-* Align multiple loops/conditions for readability 
+<details>
+<summary>Align multiple loops/conditions for readability</summary>
 
 <table>
 <tr>
@@ -429,10 +456,11 @@ while ( step < 100  ||
 </tr>
 
 </table>
-
+</details>
 
 ## `if`
-* One space after `if`
+<details>
+<summary>One space after <code>if</code></summary>
 
 <table>
 <tr>
@@ -472,57 +500,99 @@ if ( A == B  ||  B < C )
 </tr>
 
 </table>
+</details>
 
-* One space in parenthesis
+<details>
+<summary>One space in parenthesis</summary>
+</details>
 
+<details>
+<summary>One space in condition</summary>
+</details>
 
-* One space in condition
+<details>
+<summary>Use two spaces to separate <code>||</code> and <code>&&</code></summary>
+</details>
 
+<details>
+<summary><code>{</code> should be at the next line and have the same indent as <code>if</code> and <code>else</code><>/summary
+</details>
 
-* Use two spaces to separate `||` and `&&`
+<details>
+<summary>Add the if comment behind <code>}</code> with one space-separated</summary>
+</details>
 
+<details>
+<summary>Short if</summary>
+</details>
 
-* `{` should be at the next line and have the same indent as `if` and `else`
+<details>
+<summary>One line if</summary>
+</details>
 
-
-* Add the if comment behind `}` with one space-separated
-
-
-* Short if
-
-
-* One line if
-
-
-* Align multiple conditions for readability
-
-
+<details>
+<summary>Align multiple conditions for readability</summary>
+</details>
 
 ## switch
 
 ## Preprocessors
-* Align `\`
+<details>
+<summary>Align <code>\</code></summary>
+</details>
 
 ## Functions
-* No space between the function name and `(`
-* One space in parenthesis
-* One space after `,`
-* Add description before the function
-* Add function name after `}`
+<details>
+<summary>No space between the function name and <code>(</code></summary>
+</details>
+
+<details>
+<summary>One space in parenthesis<summary>
+</details>
+
+<details>
+<summary>One space after <code>,</code></summary>
+</details>
+
+<details>
+<summary>Add description before the function</summary>
+</details>
+
+<details>
+<summary>Add function name after <code>}</code></summary>
+</details>
 
 ## Comments
-* Trailing comment should be separated by one space
-* Alignment for multiple comments
+<details>
+<summary>Trailing comment should be separated by one space</summary>
+</details>
+
+<details>
+<summary>Alignment for multiple comments</summary>
+</details>
 
 ## Variables
-* Global variables are in CAPS
-* Pointer
-* Other?
+<details>
+<summary>Global variables are in CAPS</summary>
+</details>
+
+<details>
+<summary>Pointer</summary>
+</details>
+
+<details>
+<summary>Other?</summary>
+</details>
 
 # Wiki Styles
 ## Links
-* in-file links
-* out-file links
+<details>
+<summary>in-file links</summary>
+</details>
+
+<details>
+<summary>out-file links</summary>
+</details>
 
 ## Code block
 
