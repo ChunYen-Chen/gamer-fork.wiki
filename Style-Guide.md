@@ -825,7 +825,8 @@ if ( A == B  ||
 } else
 {
    ... your code here ...
-} // if ( A == B  ||  B < C ) ... else if ... else
+} // if ( A == B  ||
+//        B < C ) ... else if ... else
 </pre>
    </td>
 </tr>
