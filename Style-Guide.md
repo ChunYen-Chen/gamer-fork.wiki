@@ -1329,7 +1329,8 @@ void function_name( int a, int b )
 </details>
 
 ## Naming
-* Global variables are all in CAPS
+* Global variables are named in all uppercase, e.g. `GAMMA`.
+* Variables defined in preprocessor or `Makefile` are named in all uppercase, e.g. `MHD`.
 
 # Python Styles
 ## Comment
@@ -1391,7 +1392,7 @@ void function_name( int a, int b )
 </details>
 
 ## Code block
-* Code block is used for commands, 
+* Code block <code>```</code> is used for commands, code, or anything that needs to be copied. Otherwise, please use `<pre>` to wrap the output.
 
 ## Alerts
 * Please use the [alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) to highlight important content.
