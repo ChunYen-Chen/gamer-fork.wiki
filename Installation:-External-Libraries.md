@@ -85,7 +85,7 @@ GAMER uses [libyt](https://github.com/yt-project/libyt) for in situ Python analy
 See [[In Situ Python Analysis | In-Situ-Python-Analysis]] for details.
 
 libyt has two modes, normal mode and interactive mode.
-Please refer to [libyt -- How to Install](https://yt-project.github.io/libyt/HowToInstall.html#libyt).
+Please refer to [libyt -- How to Install](https://libyt.readthedocs.io/en/latest/how-to-install/how-to-install.html#how-to-install).
 
 Set `LIBYT_PATH` to the folder that contains subfolders `include` and `lib`.
 
