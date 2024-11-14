@@ -1,29 +1,3 @@
-## Format
-
-All compile-time simulation options in the `Makefile` are in
-the following two formats:
-
-    SIMU_OPTION += -DOPTION1
-    SIMU_OPTION += -DOPTION2=OPTION2_ADOPTED
-
-which will enable `OPTION1` and assign `OPTION2_ADOPTED` to
-`OPTION2`. For example, to (i) enable gravity and (ii) adopt the
-CTU fluid scheme, set
-
-    SIMU_OPTION += -DGRAVITY
-    SIMU_OPTION += -DFLU_SCHEME=CTU
-
-To disable an option, just comment it out with `#`. For example,
-to disable gravity, use
-
-    #SIMU_OPTION += -DGRAVITY
-
-> [!CAUTION]
-> * Option values (if any) must be set explicitly since there are no default values.
-> For example, `SIMU_OPTION += -DFLU_SCHEME` without assigning any value to the option `FLU_SCHEME` is invalid.
-> * Do not insert any space before and after the equal sign `=`.
-> For example, use `-DFLU_SCHEME=CTU` instead of `-DFLU_SCHEME = CTU`.
-
 ## Option List
 
 All compile-time simulation options are listed below. They are
