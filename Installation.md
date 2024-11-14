@@ -1,30 +1,28 @@
-To compile GAMER, go to the source directory:
-```bash
-cd src
-```
-Generate/edit `Makefile`:
-* We recommend using the Python script
-[[configure.py | Installation:-Configure.py]]
-to tailor the `Makefile` for your simulation and machine setup by the following command.
-   ``` bash
-   python configure.py
+## Compile GAMER
+1. Setup machine configuration file
+   
+   Please see [[Setup machine configuration file | Installation:-Configure.py#setup-machine-configuration-file]].
+
+2. Go to the source directory:
+
+   ```bash
+   cd src
    ```
-* [Deprecated] Alternatively, you can
-edit `Makefile` and set the following configurations directly:
-   1. [[Simulation Options | Installation:-Simulation-Options]]
-   2. [[Compiler and Flags | Installation:-Compiler-and-Flags]]
-   3. [[External Libraries | Installation:-External-Libraries]]
 
-> [!CAUTION]
-> On macOS, we recommend using the GNU compiler and set
-[[RANDOM_NUMBER | Installation:-Simulation-Options#RANDOM_NUMBER]] to `RNG_CPP11`
-in the `Makefile` (or via `--rng=RNG_CPP11` in `configure.py`).
+3. Generate `Makefile` using the Python script [[configure.py | Installation:-Configure.py]]:
 
-Compile the code by
-```bash
-make clean
-make
-```
+   ``` bash
+   python configure.py [--your_arguments]
+   ```
+   Please replace `[--your_arguments]` with your simulation requirement and the machine configuration. All the options can be found in [[Simulation Options | Installation:-Simulation-Options]].
+
+4. Compile the code:
+
+   ```bash
+   make clean
+   make
+   ```
+
 > [!TIP]
 > To reduce the compilation time, you can perform a parallel
 compilation by `make -j N`, where `N` is the number of compilation
@@ -40,5 +38,4 @@ If the compilation succeeds, you will see the following message
 <pre>
 Compiling GAMER --> Successful!
 </pre>
-and get an executable `gamer`, which will be automatically copied
-to `../bin/gamer`.
+and get an executable `gamer`, which will be automatically copied to `../bin/gamer`.
