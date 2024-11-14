@@ -2,6 +2,7 @@
 
 All compile-time simulation options are listed below. They are
 classified into the following categories:
+* [Configure.py Only](#configure.py-only)
 * [Physical Modules](#physical-modules)
 * [Hydro](#hydro-options)
 * [Gravity](#gravity-options)
@@ -14,6 +15,8 @@ classified into the following categories:
 `FLU_SCHEME=CTU`), while some combinations are prohibited
 (e.g., `PARTICLE` is not supported when both `GRAVITY` and `TRACER` are
 disabled). See the "Restriction" of each option carefully.
+
+### `configure.py` Only
 
 ### Physical Modules
 | Option | GAMER Name | Value | Description | Restriction |
