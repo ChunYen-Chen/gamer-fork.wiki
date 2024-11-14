@@ -1,8 +1,9 @@
 ## Option List
 
-All compile-time simulation options are listed below. They are
-classified into the following categories:
+All available options in `configure.py` including compile-time simulation options and `configure.py` only options are listed below.
 * [Configure.py Only](#configurepy-only)
+
+Compile-time simulation options are classified into the following categories:
 * [Physical Modules](#physical-modules)
 * [Hydro](#hydro-options)
 * [Gravity](#gravity-options)
@@ -17,6 +18,18 @@ classified into the following categories:
 disabled). See the "Restriction" of each option carefully.
 
 ### `configure.py` Only
+| Option | Value | Description |
+|:---:|:---:|---|
+| `-h` | - | Show a short help message. |
+| `-lh` | - | Show a detailed help message. |
+| `--machine` | Filename string | Select the `*.config` file under `configs` directory. |
+
+| Option | GAMER Name | Value | Description | Restriction |
+|:---:|:---:|:---:|---|---|
+| `--gpu` | <a name="GPU"></a> GPU | | Enable GPU acceleration | Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH\|Installation: External Libraries]] |
+| | <a name="GPU_COMPUTE_CAPABILITY"></a> GPU_COMPUTE_CAPABILITY | Three digits | [GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090) | Must enable GPU |
+| `--debug` | <a name="GAMER_DEBUG"></a> GAMER_DEBUG | | Run GAMER in a debug mode | |
+| `--bitwise_reproducibility` | <a name="BITWISE_REPRODUCIBILITY"></a> BITWISE_REPRODUCIBILITY | | Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles. | |
 
 ### Physical Modules
 | Option | GAMER Name | Value | Description | Restriction |
