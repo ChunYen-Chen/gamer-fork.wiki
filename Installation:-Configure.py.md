@@ -22,6 +22,7 @@ The machine configuration file is under `gamer/configs`. The configuration file 
    ```
    MPI_PATH /usr/local/mpich-3.2
    ```
+   Please also check out the installation of [[External Libraries | Installation:-External-Libraries]].
 
 2. Compilers
 
