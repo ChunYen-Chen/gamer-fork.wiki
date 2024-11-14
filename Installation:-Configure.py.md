@@ -52,7 +52,7 @@ The machine configuration file is under `gamer/configs`. The configuration file 
 
 4. GPU compute capability
 
-   The GPU compute capability can be calculated by `major_verison*100 + minor_version*10`. For example, for `GeForce RTX 4090`, set `GPU_COMPUTE_CAPABILITY 890` (8*100 + 9*10).
+   The GPU compute capability can be calculated by `major_verison*100 + minor_version*10`. For example, for `GeForce RTX 4090`, set `GPU_COMPUTE_CAPABILITY 890` (8\*100 + 9\*10).
 > [!TIP]
 > * You can also set `GPU_COMPUTE_CAPABILITY` to `-1` to determine the value automatically using `get_gpu_compute_capability()` in `configure.py`.
 > * Check your GPU compute capability:
