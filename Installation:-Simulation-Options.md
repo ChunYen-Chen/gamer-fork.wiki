@@ -15,6 +15,27 @@ classified into the following categories:
 (e.g., `PARTICLE` is not supported when both `GRAVITY` and `TRACER` are
 disabled). See the "Restriction" of each option carefully.
 
+<table>
+   <tr>
+      <td align=center><b>Option</b></td>
+      <td align=center rowspan=2><b>Value</b></td>
+      <td align=center rowspan=2><b>Description</b></td>
+      <td align=center rowspan=2><b>Restriction</b></td>
+   </tr>
+   <tr>
+      <td align=center><b>GAMER Name</b></td>
+   </tr>
+   <tr>
+      <td align=center>Option</td>
+      <td align=center rowspan=2>Value</td>
+      <td rowspan=2>Description</td>
+      <td rowspan=2>Restriction</td>
+   </tr>
+   <tr>
+      <td align=center>GAMER Name</td>
+   </tr>
+</table>
+
 ### Physical Modules
 | Option | Value | Description | Restriction |
 |:---:|:---:|---|---|
