@@ -10,8 +10,8 @@ for your simulation and machine. The script supports both Python2 and Python3.
   - [Adding new compiler flag types](#adding-new-compiler-flag-types)
   - [Rules of Makefile_base](#rules-of-makefile_base)
 
-## User Guide
-### Setup machine configuration file
+# User Guide
+## Setup machine configuration file
 > [!TIP]
 > To set up your machine configuration file, make a copy of `template.config` and modify it.
 
@@ -60,7 +60,7 @@ The machine configuration file is under `configs`. The configuration file contai
 >   1. https://developer.nvidia.com/cuda-gpus
 >   1. https://en.wikipedia.org/wiki/CUDA#GPUs_supported
 
-### Simulation options
+## Simulation options
 The following commands list all available [[simulation options|Installation:-Simulation-Options]].
 ```bash
 python configure.py -h    # show a short help message
@@ -68,7 +68,7 @@ python configure.py -lh   # show a detailed help message
 
 ```
 
-### Running the script
+## Running the script
 Run the following command to generate a new `Makefile`.
 ```bash
 python configure.py --machine=your_configuration_file [--your_arguments]
@@ -86,13 +86,13 @@ An example script `generate_make.sh` can be found in each test problem folder
 
 ***
 
-## Developer Guide
+# Developer Guide
 This script consists of five parts: `Packages`, `Global variables`, `Classes`, `Functions`, and `Main execution`.
 
-### Adding new source files
+## Adding new source files
 Edit `Makefile_base` to add new source files.
 
-### Adding new simulation options
+## Adding new simulation options
 1. Add a Python argument reader for the new simulation option under `load_arguments()`. Here is a simple example of the argument reader:
    ```python
    parser.add_argument( "--new_argument", type=int, metavar="INTEGER", gamer_name="NAME_IN_GAMER",
@@ -102,9 +102,9 @@ Edit `Makefile_base` to add new source files.
    ```
    * Please check out the available options at [argparse document](https://docs.python.org/3/library/argparse.html#quick-links-for-add-argument).
    * `gamer_name` is the simulation option name in GAMER.
-   * `default` is the default value of the argument. If the argument default depends on other arguments
-     (e.g., the default of `bitwise_reproducibility` is `True` when enabling `--debug` but otherwise is `False`),
+   * `default` is the default value of the argument. If the argument default depends on other arguments,
      set `default=None` and assign the default value under `set_conditional_defaults()`.
+     For example, the default of `bitwise_reproducibility` is `True` when enabling `--debug` but otherwise is `False`.
      ```python
      def set_conditional_defaults( args ):
          ...
@@ -162,7 +162,7 @@ Edit `Makefile_base` to add new source files.
        return
    ```
 
-### Adding new library paths
+## Adding new library paths
 1. Add `NEW_PATH := @@@NEW_PATH@@@` in `Makefile_base` under `# library paths`.
    ```makefile
    # library paths
@@ -179,7 +179,7 @@ Edit `Makefile_base` to add new source files.
    ...
    ```
 
-### Adding new compiler flag types
+## Adding new compiler flag types
 1. Add `NEW_FLAG := @@@NEW_FLAG@@@` in `Makefile_base` under `# compilers and flags`.
    ```makefile
    # compilers and flags
@@ -210,33 +210,26 @@ Edit `Makefile_base` to add new source files.
    ...
    ```
 
-### Rules of `*.config`
+## Rules of `*.config`
 * Comments must start with `#`.
 * All variables should be uppercase.
 * Variables and values should be separated by spaces.
 
-### Rules of `Makefile_base`
+## Rules of `Makefile_base`
 * The strings to be replaced by `configure.py` must be sandwiched by `@@@`.
 
-## Format
-
-All compile-time simulation options in the `Makefile` are in
-the following two formats:
-
-    SIMU_OPTION += -DOPTION1
-    SIMU_OPTION += -DOPTION2=OPTION2_ADOPTED
-
-which will enable `OPTION1` and assign `OPTION2_ADOPTED` to
-`OPTION2`. For example, to (i) enable gravity and (ii) adopt the
-CTU fluid scheme, set
-
-    SIMU_OPTION += -DGRAVITY
-    SIMU_OPTION += -DFLU_SCHEME=CTU
-
-To disable an option, just comment it out with `#`. For example,
-to disable gravity, use
-
-    #SIMU_OPTION += -DGRAVITY
+### Format
+All compile-time simulation options in the `Makefile` are in the following two formats:
+```Makefile
+SIMU_OPTION += -DOPTION1
+SIMU_OPTION += -DOPTION2=OPTION2_ADOPTED
+```
+which will enable `OPTION1` and assign `OPTION2_ADOPTED` to `OPTION2`.
+For example, to (i) enable gravity and (ii) adopt the CTU fluid scheme, set
+```Makefile
+SIMU_OPTION += -DGRAVITY
+SIMU_OPTION += -DFLU_SCHEME=CTU
+```
 
 > [!CAUTION]
 > * Option values (if any) must be set explicitly since there are no default values.
@@ -245,42 +238,14 @@ to disable gravity, use
 > For example, use `-DFLU_SCHEME=CTU` instead of `-DFLU_SCHEME = CTU`.
 
 
-## Compilers and flags
-To choose a compiler and compilation flags, set the following
-variables in the `Makefile`:
+### Compilers and flags
+To choose a compiler and compilation flags, set the following variables in the `Makefile`:
 ```Makefile
-CXX        =    # C++ compiler
-CXXFLAG    =    # compilation flags
-OPENMPFLAG =    # openmp flag
-LIB        =    # libraries and linker flags
-NVCC       =    # CUDA compiler
-```
-
-Example: Intel compiler
-```Makefile
-CXX        = $(MPI_PATH)/bin/mpicxx   # replace by "icpc" in the serial mode
-CXXFLAG    = -g -O3 -w1
-OPENMPFLAG = -fopenmp
-LIB        = -limf
-NVCC       = $(CUDA_PATH)/bin/nvcc
-```
-
-Example: GNU compiler
-```Makefile
-CXX        = $(MPI_PATH)/bin/mpicxx   # replace by "g++" in the serial mode
-CXXFLAG    = -g -O3 -Wall -Wextra
-CXXFLAG   += -Wno-unused-variable -Wno-unused-parameter \
-             -Wno-maybe-uninitialized -Wno-unused-but-set-variable \
-             -Wno-unused-result -Wno-unused-function
-OPENMPFLAG = -fopenmp
-LIB        =
-NVCC       = $(CUDA_PATH)/bin/nvcc
-```
-
-On a Cray system (even when adopting the Intel or GNU compiler), set `CXX` and `NVCC` as
-```Makefile
-CXX        = CC
-NVCC       = nvcc -ccbin CC
+CXX        = @@@CXX@@@              # C++ compiler
+CXXFLAG    = @@@CXXFLAG@@@          # compilation flags
+LIB        = @@@LIBFLAG@@@          # openmp flag
+OPENMPFLAG = @@@OPENMPFLAG@@@       # libraries and linker flags
+NVCC       = $(CUDA_PATH)/bin/nvcc  # CUDA compiler
 ```
 
 The prefixes `$(MPI_PATH)/bin/` and `$(CUDA_PATH)/bin/` in the
@@ -288,19 +253,17 @@ above examples are optional to force the Makefile to use the
 correct compiler, where `MPI_PATH` and `CUDA_PATH` are the library
 paths described in [[External Libraries|Installation: External Libraries]].
 
-## Library Paths
-Set the following library paths in the `Makefile` to help
-compiler locate them (if necessary):
-
+### Library Paths
+Set the following library paths in the `Makefile` to help the compiler locate them (if necessary):
 ``` Makefile
-CUDA_PATH    :=
-FFTW2_PATH   :=
-FFTW3_PATH   :=
-MPI_PATH     :=
-HDF5_PATH    :=
-GRACKLE_PATH :=
-GSL_PATH     :=
-LIBYT_PATH   :=
+CUDA_PATH    := @@@CUDA_PATH@@@
+FFTW2_PATH   := @@@FFTW2_PATH@@@
+FFTW3_PATH   := @@@FFTW3_PATH@@@
+MPI_PATH     := @@@MPI_PATH@@@
+HDF5_PATH    := @@@HDF5_PATH@@@
+GRACKLE_PATH := @@@GRACKLE_PATH@@@
+GSL_PATH     := @@@GSL_PATH@@@
+LIBYT_PATH   := @@@LIBYT_PATH@@@
 ```
 Only the paths of libraries being used need to be set. In addition,
 it is usually unnecessary to set the paths that have been embedded
