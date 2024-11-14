@@ -15,7 +15,7 @@ for your simulation and machine. The script supports both Python2 and Python3.
 > [!TIP]
 > To set up your machine configuration file, make a copy of `template.config` and modify it.
 
-The machine configuration file is under `gamer/configs`. The configuration file contains the library paths, the compiler types, the compilation flags, and the GPU compute capability.
+The machine configuration file is under `configs`. The configuration file contains the library paths, the compiler types, the compilation flags, and the GPU compute capability.
 1. Library paths
 
    For example, `MPI_PATH` can be set by:
