@@ -26,13 +26,13 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center><b>GAMER Name</b></td>
    </tr>
    <tr>
-      <td align=center>Option</td>
-      <td align=center rowspan=2>Value</td>
-      <td rowspan=2>Description</td>
-      <td rowspan=2>Restriction</td>
+      <td align=center><code>--model</code></td>
+      <td align=center rowspan=2><code>HYDRO</code><br><code>ELBDM</code></td>
+      <td rowspan=2>Physical models, where <code>ELBDM</code> is for &psi;DM</td>
+      <td rowspan=2>Must be set in any cases; <code>ELBDM</code> is not released yet</td>
    </tr>
    <tr>
-      <td align=center>GAMER Name</td>
+      <td align=center><a name="MODEL"></a><code>MODEL</code></td>
    </tr>
 </table>
 
