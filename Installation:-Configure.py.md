@@ -12,6 +12,7 @@ for your simulation and machine. The script supports both Python2 and Python3.
 # User Guide
 ## Simulation options
 The following commands list all available [[simulation options|Installation:-Simulation-Options]].
+
 ```bash
 python configure.py -h    # show a short help message
 python configure.py -lh   # show a detailed help message
@@ -20,6 +21,7 @@ python configure.py -lh   # show a detailed help message
 
 ## Running the script
 Run the following command to generate a new `Makefile`.
+
 ```bash
 python configure.py --machine=your_configuration_file [--your_arguments]
 ```
@@ -44,17 +46,20 @@ Edit `Makefile_base` to add new source files.
 
 ## Adding new simulation options
 1. Add a Python argument reader for the new simulation option under `load_arguments()`. Here is a simple example of the argument reader:
+
    ```python
    parser.add_argument( "--new_argument", type=int, metavar="INTEGER", gamer_name="NAME_IN_GAMER",
                         default=0,
                         help="Your help message.\n"
                       )
    ```
+
    * Please check out the available options at [argparse document](https://docs.python.org/3/library/argparse.html#quick-links-for-add-argument).
    * `gamer_name` is the simulation option name in GAMER.
    * `default` is the default value of the argument. If the argument default depends on other arguments,
      set `default=None` and assign the default value under `set_conditional_defaults()`.
      For example, the default of `bitwise_reproducibility` is `True` when enabling `--debug` but otherwise is `False`.
+
      ```python
      def set_conditional_defaults( args ):
          ...
@@ -65,6 +70,7 @@ Edit `Makefile_base` to add new source files.
      ```
 
 2. [Optional] If the argument depends on other arguments, add `depend={"depend_arg1":depend_value1, "depend_arg2":depend_value2}` so the argument will be loaded only if `depend_arg1==depend_value1` and `depend_arg2==depend_value2`.
+
    ```python
    parser.add_argument( "--new_argument", type=int, metavar="INTEGER", gamer_name="NEW_SIMUALTION_OPTION",
                         default=0,
@@ -78,6 +84,7 @@ Edit `Makefile_base` to add new source files.
    and whether the argument `arg2` is `c` when the input value is `val2`.
    An error will be raised if any constraints are violated. For example, the following code
    asserts `--eos=GAMMA` when adopting either `--flux=ROE` or `--flux=EXACT`.
+
    ```python
    parser.add_argument( "--flux", type=str, metavar="TYPE", gamer_name="RSOLVER",
                         choices=["EXACT", "ROE", "HLLE", "HLLC", "HLLD"],
@@ -89,6 +96,7 @@ Edit `Makefile_base` to add new source files.
 
 4. [Optional] Add additional checks in `validation()` and warning messages in `warning()` under `Functions`.
    * `validation()`
+
    ```python
    def validation( paths, depends, constraints, **kwargs ):
        success = True
@@ -102,7 +110,9 @@ Edit `Makefile_base` to add new source files.
        if not success: raise BaseException("The above validation failed.")
        return
    ```
+
    * `warning()`
+
    ```python
    def warning( paths, **kwargs ):
        ...
@@ -114,6 +124,7 @@ Edit `Makefile_base` to add new source files.
 
 ## Adding new library paths
 1. Add `NEW_PATH := @@@NEW_PATH@@@` in `Makefile_base` under `# library paths`.
+
    ```makefile
    # library paths
    #######################################################################################################
@@ -121,7 +132,9 @@ Edit `Makefile_base` to add new source files.
    NEW_PATH     := @@@NEW_PATH@@@
    ...
    ```
+
 2. Add `NEW_PATH /path/of/new` in your machine configuration file `configs/YOUR.config`.
+
    ```
    # 1. Paths
    ... other paths ...
@@ -131,6 +144,7 @@ Edit `Makefile_base` to add new source files.
 
 ## Adding new compiler flag types
 1. Add `NEW_FLAG := @@@NEW_FLAG@@@` in `Makefile_base` under `# compilers and flags`.
+
    ```makefile
    # compilers and flags
    #######################################################################################################
@@ -140,6 +154,7 @@ Edit `Makefile_base` to add new source files.
    ```
 
 2. Add `["NEW_FLAG":""]` in the dictionary variable `flags` of `load_config()` in `configure.py`.
+
    ```python
    def load_config( config ):
        LOGGER.info("Using %s as the config."%(config))
@@ -149,10 +164,12 @@ Edit `Makefile_base` to add new source files.
        ...
        return paths, compilers, flags
    ```
+
 > [!IMPORTANT]
 > All flags must be set in `flags`; otherwise, they will be interpreted as library paths.
 
 3. Add `NEW_FLAG -new_flag` in your machine configuration file `configs/YOUR.config`.
+
    ```
    # 2. Compiler flags
    ... other flags ...
@@ -170,12 +187,14 @@ Edit `Makefile_base` to add new source files.
 
 ### Format
 All compile-time simulation options in the `Makefile` are in the following two formats:
+
 ```Makefile
 SIMU_OPTION += -DOPTION1
 SIMU_OPTION += -DOPTION2=OPTION2_ADOPTED
 ```
 which will enable `OPTION1` and assign `OPTION2_ADOPTED` to `OPTION2`.
 For example, to (i) enable gravity and (ii) adopt the CTU fluid scheme, set
+
 ```Makefile
 SIMU_OPTION += -DGRAVITY
 SIMU_OPTION += -DFLU_SCHEME=CTU
@@ -190,6 +209,7 @@ SIMU_OPTION += -DFLU_SCHEME=CTU
 
 ### Compilers and flags
 To choose a compiler and compilation flags, set the following variables in the `Makefile`:
+
 ```Makefile
 CXX        = @@@CXX@@@              # C++ compiler
 CXXFLAG    = @@@CXXFLAG@@@          # compilation flags
@@ -205,6 +225,7 @@ paths described in [[External Libraries|Installation: External Libraries]].
 
 ### Library Paths
 Set the following library paths in the `Makefile` to help the compiler locate them (if necessary):
+
 ``` Makefile
 CUDA_PATH    := @@@CUDA_PATH@@@
 FFTW2_PATH   := @@@FFTW2_PATH@@@
@@ -215,6 +236,7 @@ GRACKLE_PATH := @@@GRACKLE_PATH@@@
 GSL_PATH     := @@@GSL_PATH@@@
 LIBYT_PATH   := @@@LIBYT_PATH@@@
 ```
+
 Only the paths of libraries being used need to be set. In addition,
 it is usually unnecessary to set the paths that have been embedded
 into the compiling command (e.g., when using `CC` and `module load`
