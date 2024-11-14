@@ -15,27 +15,6 @@ classified into the following categories:
 (e.g., `PARTICLE` is not supported when both `GRAVITY` and `TRACER` are
 disabled). See the "Restriction" of each option carefully.
 
-<table>
-   <tr>
-      <td align=center><b>Option</b></td>
-      <td align=center rowspan=2><b>Value</b></td>
-      <td align=center rowspan=2><b>Description</b></td>
-      <td align=center rowspan=2><b>Restriction</b></td>
-   </tr>
-   <tr>
-      <td align=center><b>GAMER Name</b></td>
-   </tr>
-   <tr>
-      <td align=center><code>--model</code></td>
-      <td align=center rowspan=2><code>HYDRO</code><br><code>ELBDM</code></td>
-      <td rowspan=2>Physical models, where <code>ELBDM</code> is for &psi;DM</td>
-      <td rowspan=2>Must be set in any cases; <code>ELBDM</code> is not released yet</td>
-   </tr>
-   <tr>
-      <td align=center><a name="MODEL"></a><code>MODEL</code></td>
-   </tr>
-</table>
-
 ### Physical Modules
 | Option | GAMER Name | Value | Description | Restriction |
 |:---:|:---:|:---:|---|---|
