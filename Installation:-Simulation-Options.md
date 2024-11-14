@@ -86,7 +86,7 @@ disabled). See the "Restriction" of each option carefully.
       <td colspan=2>Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td>
    </tr>
    <tr>
-      <td colspan=2></td>
+      <td colspan=2>-</td>
    </tr>
    <tr>
       <td align=center rowspan=3>`--rng`</td>
