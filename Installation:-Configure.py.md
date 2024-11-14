@@ -33,8 +33,8 @@ based on `gamer/configs/pleiades.config`, uses `FFTW2`, and enables both gravity
 python configure.py --machine=pleiades --fftw=FFTW2 --gravity=true --gpu=true
 ```
 
-An example script `generate_make.sh` can be found in each test problem folder
-(e.g., `example/test_problem/Hydro/AcousticWave/generate_make.sh`).
+An example script `generate_make.sh` can be found in each test problem folder,
+e.g., `example/test_problem/Hydro/AcousticWave/generate_make.sh`.
 
 ***
 
