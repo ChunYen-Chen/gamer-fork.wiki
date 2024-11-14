@@ -1,7 +1,7 @@
 ## Compile GAMER
 1. Setup machine configuration file
    
-   Please see [[Setup machine configuration file | Installation:-Configure.py#setup-machine-configuration-file]].
+   Please see [[Machine Configuration File | Installation:-Machine-Configuration-File]].
 
 2. Go to the source directory:
 
