@@ -2,7 +2,7 @@
 
 All compile-time simulation options are listed below. They are
 classified into the following categories:
-* [Configure.py Only](#configure.py-only)
+* [Configure.py Only](#configurepy-only)
 * [Physical Modules](#physical-modules)
 * [Hydro](#hydro-options)
 * [Gravity](#gravity-options)
