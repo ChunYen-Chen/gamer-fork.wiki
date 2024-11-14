@@ -1,7 +1,6 @@
 This page shows how to use the Python script `configure.py` to tailor the `Makefile`
 for your simulation and machine. The script supports both Python2 and Python3.
 - [User Guide](#user-guide)
-  - [Setup machine configuration file](#setup-machine-configuration-file)
   - [Simulation options](#simulation-options)
   - [Running the script](#running-the-script)
 - [Developer Guide](#developer-guide)
@@ -11,8 +10,6 @@ for your simulation and machine. The script supports both Python2 and Python3.
   - [Rules of Makefile_base](#rules-of-makefile_base)
 
 # User Guide
-## Setup machine configuration file
-
 ## Simulation options
 The following commands list all available [[simulation options|Installation:-Simulation-Options]].
 ```bash
