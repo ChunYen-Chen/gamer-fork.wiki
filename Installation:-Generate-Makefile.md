@@ -378,19 +378,12 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>--double</code> by default.</td></tr>
    <tr><td>-</td></tr>
    <tr>
-      <td align=center rowspan=4>-</td>
-      <td><a name="SERIAL"></a> <code>SERIAL</code></td>
-   </tr>
-   <tr><td>-</td></tr>
-   <tr><td>Run GAMER in a serial mode (i.e., no MPI; but OpenMP is still supported)</td></tr>
-   <tr><td>Must disable LOAD_BALANCE</td></tr>
-   <tr>
       <td align=center rowspan=4><code>--mpi</code></td>
-      <td><a name="LOAD_BALANCE"></a> <code>LOAD_BALANCE</code></td>
+      <td><a name="LOAD_BALANCE"></a> <code>LOAD_BALANCE=HILBERT</code>, <a name="SERIAL"></a> <code>SERIAL</code></td>
    </tr>
-   <tr><td><code>HILBERT</code></td></tr>
-   <tr><td>Enable load balancing using a space-filling curve (see [[MPI and OpenMP]])</td></tr>
-   <tr><td>Must disable <code>SERIAL</code>; may need to set [[MPI_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td><code>true</code>: Enable load balancing using a space-filling curve (see [[MPI and OpenMP]]); <code>false</code>: Run GAMER in a serial mode, but OpenMP is still supported</td></tr>
+   <tr><td>May need to set [[MPI_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--openmp</code></td>
       <td><a name="OPENMP"></a> <code>OPENMP</code></td>
