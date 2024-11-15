@@ -72,9 +72,9 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4>`--rng`</td>
       <td align=center>RNG_GNU_EXT<br>RNG_CPP11</td>
    </tr>
-   <tr><td align=center>RANDOM_NUMBER</td></tr>
-   <tr><td>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td></tr>
-   <tr><td>Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]])</td></tr>
+   <tr><td colspan=2 align=center>RANDOM_NUMBER</td></tr>
+   <tr><td colspan=2>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td></tr>
+   <tr><td colspan=2>Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]])</td></tr>
 </table>
 
 
