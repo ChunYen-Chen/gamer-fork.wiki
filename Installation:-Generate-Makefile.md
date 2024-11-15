@@ -64,21 +64,21 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--gravity</code></td>
       <td><a name="GRAVITY"></a> <code>GRAVITY</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[gravity | Gravity]]</td></tr>
    <tr><td>Must enable <code>--fftw</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--particle</code></td>
       <td><a name="PARTICLE"></a> <code>PARTICLE</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[particles | Particles]]</td></tr>
    <tr><td>Must enable <code>--gravity</code> or <code>--tracer</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--grackle</code></td>
       <td><a name="SUPPORT_GRACKLE"></a> <code>SUPPORT_GRACKLE</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
    <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does NOT support <code>--comoving</code></td></tr>
 </table>
@@ -133,28 +133,28 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--mhd</code></td>
       <td><a name="MHD"></a> <code>MHD</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Magnetohydrodynamics</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--srhd</code></td>
       <td><a name="SRHD"></a> <code>SRHD</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Special relativistic hydrodynamics</td></tr>
    <tr><td>Must adopt <code>--eos=TAUBMATHEWS</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--cosmic_ray</code></td>
       <td><a name="COSMIC_RAY"></a> <code>COSMIC_RAY</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Cosmic rays</td></tr>
    <tr><td>Must adopt <code>--eos=COSMIC_RAY</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--cr_diffusion</code></td>
       <td><a name="CR_DIFFUSION"></a> <code>CR_DIFFUSION</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Cosmic-ray diffusion</td></tr>
    <tr><td>Must enable both <code>--cosmic_ray</code> and <code>--mhd</code></td></tr>
    <tr>
@@ -168,7 +168,7 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--barotropic</code></td>
       <td><a name="BAROTROPIC_EOS"></a> <code>BAROTROPIC_EOS</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Is [[EOS | Installation:-Generate-Makefile#EOS]] barotropic?</td></tr>
    <tr><td>Must be disabled for <code>--eos=GAMMA</code> and enabled for <code>--eos=ISOTHERMAL</code></td></tr>
 </table>
@@ -195,21 +195,21 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--store_pot_ghost</code></td>
       <td><a name="STORE_POT_GHOST"></a> <code>STORE_POT_GHOST</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Store the ghost-zone potential (recommended when <code>PARTICLE</code> is enabled)</td></tr>
    <tr><td>Must be enabled when both <code>--star_formation</code> and <code>--store_par_acc</code> are adopted</td></tr>
    <tr>
       <td align=center rowspan=4><code>--unsplit_gravity</code></td>
       <td><a name="UNSPLIT_GRAVITY"></a> <code>UNSPLIT_GRAVITY</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Use operator-unsplit method to couple gravity to the adopted physical model (recommended)</td></tr>
    <tr><td>Not supported for <code>--model=ELBDM</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--comoving</code></td>
       <td><a name="COMOVING"></a> <code>COMOVING</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Cosmological simulation</td></tr>
    <tr><td>-</td></tr>
 </table>
@@ -229,28 +229,28 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--tracer</code></td>
       <td><a name="TRACER"></a> <code>TRACER</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable tracer particles</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--store_par_acc</code></td>
       <td><a name="STORE_PAR_ACC"></a> <code>STORE_PAR_ACC</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Store particle acceleration (recommended)</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--star_formation</code></td>
       <td><a name="STAR_FORMATION"></a> <code>STAR_FORMATION</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable star formation</td></tr>
    <tr><td>Must enable <code>--store_pot_ghost</code> when using <code>--store_par_acc</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--feedback</code></td>
       <td><a name="FEEDBACK"></a> <code>FEEDBACK</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable feedback from particles to grids (and vice versa)</td></tr>
    <tr><td>see [[here | Feedback]] for details</td></tr>
    <tr>
@@ -277,21 +277,21 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--libyt</code></td>
       <td><a name="SUPPORT_LIBYT"></a> <code>SUPPORT_LIBYT</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable libyt for in situ Python analysis</td></tr>
    <tr><td>May need to set [[LIBYT_PATH | Installation: External Libraries#libyt]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--libyt_use_patch_group</code></td>
       <td><a name="LIBYT_USE_PATCH_GROUP"></a> <code>LIBYT_USE_PATCH_GROUP</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Use patch groups instead of patches as the grid unit for better performance (recommended)</td></tr>
    <tr><td>Must enable <code>--libyt</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--libyt_interactive</code></td>
       <td><a name="LIBYT_INTERACTIVE"></a> <code>LIBYT_INTERACTIVE</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Activate interactive Python prompt in in situ analysis</td></tr>
    <tr><td>Must enable <code>--libyt</code> and compile libyt in interactive mode</td></tr>
 </table>
@@ -332,49 +332,49 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--gpu</code></td>
       <td><a name="GPU"></a> <code>GPU</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable GPU acceleration</td></tr>
    <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set [[CUDA_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--debug</code></td>
       <td><a name="GAMER_DEBUG"></a> <code>GAMER_DEBUG</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Run GAMER in a debug mode</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--bitwise_reproducibility</code></td>
       <td><a name="BITWISE_REPRODUCIBILITY"></a> <code>BITWISE_REPRODUCIBILITY</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[bitwise reproducibility | Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--timing</code></td>
       <td><a name="TIMING"></a> <code>TIMING</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Record the wall time of various GAMER routines in the file [[Record__Timing | Simulation-Logs:-Record__Timing]] (recommended)</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--timing_solver</code></td>
       <td><a name="TIMING_SOLVER"></a> <code>TIMING_SOLVER</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Record the wall time of individual GPU solvers in the file [[Record__Timing | Simulation-Logs:-Record__Timing]]. It will disable the CPU/GPU overlapping and thus deteriorate performance notably.</td></tr>
    <tr><td>Must enable <code>TIMING</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--double</code></td>
       <td><a name="FLOAT8"></a> <code>FLOAT8</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable double-precision floating-point accuracy for grid fields. Note that it could have a serious impact on GPU performance.</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4><code>--double_par</code></td>
       <td><a name="FLOAT8_PAR"></a> <code>FLOAT8_PAR</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>--double</code> by default.</td></tr>
    <tr><td>-</td></tr>
    <tr>
@@ -395,21 +395,21 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--openmp</code></td>
       <td><a name="OPENMP"></a> <code>OPENMP</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
    <tr><td>Must set the compilation flag [[OPENMPFLAG | Installation: Compiler and Flags]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--hdf5</code></td>
       <td><a name="SUPPORT_HDF5"></a> <code>SUPPORT_HDF5</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable HDF5 output (see [[Outputs]])</td></tr>
    <tr><td>May need to set [[HDF5_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--gsl</code></td>
       <td><a name="SUPPORT_GSL"></a> <code>SUPPORT_GSL</code></td>
    </tr>
-   <tr><td>-</td></tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable GNU scientific library</td></tr>
    <tr><td>May need to set [[GSL_PATH | Installation: External Libraries]]</td></tr>
    <tr>
