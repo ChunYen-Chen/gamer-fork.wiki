@@ -390,7 +390,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
-   <tr><td>Must set the compilation flag [[OPENMPFLAG | Installation: Compiler and Flags]]</td></tr>
+   <tr><td>Must set the compilation flag <code>OPENMPFLAG</code> in [[ Compilation flags | Installation:-Machine-Configuration-File#3-Compilation-flags]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--hdf5</code></td>
       <td><a name="SUPPORT_HDF5"></a> <code>SUPPORT_HDF5</code></td>
