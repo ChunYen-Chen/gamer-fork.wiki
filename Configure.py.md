@@ -1,3 +1,8 @@
+- [Developer Guide](#developer-guide)
+  - [Adding new source files](#adding-new-source-files)
+  - [Adding new library paths](#adding-new-library-paths)
+  - [Adding new compiler flag types](#adding-new-compiler-flag-types)
+  - [Rules of Makefile_base](#rules-of-makefile_base)
 # Developer Guide
 This script consists of five parts: `Packages`, `Global variables`, `Classes`, `Functions`, and `Main execution`.
 
