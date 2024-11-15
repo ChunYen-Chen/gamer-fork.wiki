@@ -39,8 +39,8 @@ disabled). See the "Restriction" of each option carefully.
 
 | Option | Value | Description |
 |:---:|:---:|---|
-| `-h` | - | Show a short help message. |
-| `-lh` | - | Show a detailed help message. |
+| `-h`        | -               | Show a short help message. |
+| `-lh`       | -               | Show a detailed help message. |
 | `--machine` | Filename string | Select the `*.config` file under `configs` directory. |
 
 ## Physical Modules
@@ -50,7 +50,7 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4 width=130px><b>Option</b></td>
       <td align=center><b>GAMER Name</b></td>
    </tr>
-   <tr><td align=center><b>Value</b></td></tr>
+   <tr><td><b>Value</b></td></tr>
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
@@ -64,21 +64,21 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--gravity</code></td>
       <td align=center><a name="GRAVITY"></a> <code>GRAVITY</code></td>
    </tr>
-   <tr><td align=center>-</td></tr>
+   <tr><td>-</td></tr>
    <tr><td>Enable [[gravity | Gravity]]</td></tr>
    <tr><td>Must enable <code>SUPPORT_FFTW</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--particle</code></td>
       <td align=center><a name="PARTICLE"></a> <code>PARTICLE</code></td>
    </tr>
-   <tr><td align=center>-</td></tr>
+   <tr><td>-</td></tr>
    <tr><td>Enable [[particles | Particles]]</td></tr>
    <tr><td>Must enable <code>GRAVITY</code> or <code>TRACER</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--grackle</code></td>
       <td align=center><a name="SUPPORT_GRACKLE"></a> <code>SUPPORT_GRACKLE</code></td>
    </tr>
-   <tr><td align=center>-</td></tr>
+   <tr><td>-</td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
    <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>EOS=EOS_GAMMA/EOS_COSMIC_RAY</code>; does NOT support <code>COMOVING</code></td></tr>
 </table>
@@ -95,38 +95,30 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
+      <td align=center rowspan=4><code>--flu_scheme</code></td>
+      <td align=center><a name="FLU_SCHEME"></a> <code>FLU_SCHEME</code></td>
+   </tr>
+   <tr><td><code>RTVD</code>, <code>MHM</code>, <code>MHM_RP</code>, <code>CTU</code></td></tr>
+   <tr><td>Hydro schemes. <code>RTVD</code>: relaxing TVD; <code>MHM</code>: MUSCL-Hancock; <code>MHM_RP</code>: VL scheme; <code>CTU</code>: corner transport upwind</td></tr>
+   <tr><td><code>MHD</code> only supports <code>MHM</code>, <code>MHM_RP</code>, and <code>CTU</code>; <code>SRHD</code> only supports <code>MHM</code> and <code>MHM_RP</code>; <code>COSMIC_RAY</code> only supports <code>MHM_RP</code></td></tr>
+   <tr>
       <td align=center rowspan=4><code></code></td>
       <td align=center><a name=""></a> <code></code></td>
    </tr>
-   <tr><td align=center></td></tr>
+   <tr><td></td></tr>
    <tr><td></td></tr>
    <tr><td></td></tr>
    <tr>
       <td align=center rowspan=4><code></code></td>
       <td align=center><a name=""></a> <code></code></td>
    </tr>
-   <tr><td align=center></td></tr>
    <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr>
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
-   </tr>
-   <tr><td align=center></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr>
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
-   </tr>
-   <tr><td align=center></td></tr>
    <tr><td></td></tr>
    <tr><td></td></tr>
 </table>
 
 | Option | GAMER Name | Value | Description | Restriction |
 |:---:|:---:|:---:|---|---|
-| `--flu_scheme` | <a name="FLU_SCHEME"></a> FLU_SCHEME | RTVD<br>MHM<br>MHM_RP<br>CTU | Hydro schemes. RTVD: relaxing TVD; MHM: MUSCL-Hancock; MHM_RP: VL scheme; CTU: corner transport upwind | `MHD` only supports `MHM`, `MHM_RP`, and `CTU`; `SRHD` only supports `MHM` and `MHM_RP`; `COSMIC_RAY` only supports `MHM_RP` |
 | `--slope` | <a name="LR_SCHEME"></a> LR_SCHEME | PLM<br>PPM | Spatial reconstruction. PLM: piecewise linear; PPM: piecewise parabolic | Useless for FLU_SCHEME=RTVD |
 | `--flux` | <a name="RSOLVER"></a> RSOLVER | EXACT<br>ROE<br>HLLE<br>HLLC<br>HLLD | Riemann solvers | Useless for `FLU_SCHEME=RTVD`; `EXACT` is experimental; pure hydrodynamics supports `EXACT/ROE/HLLE/HLLC`; `MHD` supports `ROE/HLLE/HLLD`; `SRHD` and `COSMIC_RAY` support `HLLE/HLLC` |
 | `--dual` | <a name="DUAL_ENERGY"></a> DUAL_ENERGY | DE_ENPY | Enable dual energy formalism | Not supported for FLU_SCHEME=RTVD |
