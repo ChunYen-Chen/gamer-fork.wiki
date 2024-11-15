@@ -66,7 +66,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[gravity | Gravity]]</td></tr>
-   <tr><td>Must enable <code>--fftw</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>Must enable <code>--fftw</code>; may need to set <code>FFTW2/3_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--particle</code></td>
       <td><a name="PARTICLE"></a> <code>PARTICLE</code></td>
@@ -80,7 +80,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
-   <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does NOT support <code>--comoving</code></td></tr>
+   <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does NOT support <code>--comoving</code></td></tr>
 </table>
 
 ### Hydro Options
@@ -279,7 +279,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable libyt for in situ Python analysis</td></tr>
-   <tr><td>May need to set [[LIBYT_PATH | Installation: External Libraries#libyt]]</td></tr>
+   <tr><td>May need to set <code>LIBYT_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--libyt_use_patch_group</code></td>
       <td><a name="LIBYT_USE_PATCH_GROUP"></a> <code>LIBYT_USE_PATCH_GROUP</code></td>
@@ -334,7 +334,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable GPU acceleration</td></tr>
-   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set [[CUDA_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set <code>CUDA_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--debug</code></td>
       <td><a name="GAMER_DEBUG"></a> <code>GAMER_DEBUG</code></td>
@@ -383,42 +383,42 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td><code>true</code>: Enable load balancing using a space-filling curve (see [[MPI and OpenMP]]); <code>false</code>: Run GAMER in a serial mode, but OpenMP is still supported</td></tr>
-   <tr><td>May need to set [[MPI_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>May need to set <code>MPI_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--openmp</code></td>
       <td><a name="OPENMP"></a> <code>OPENMP</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
-   <tr><td>Must set the compilation flag <code>OPENMPFLAG</code> in [[ Compilation flags | Installation:-Machine-Configuration-File#3-Compilation-flags]]</td></tr>
+   <tr><td>Must set the compilation flag <code>OPENMPFLAG</code> in [[configuration file | Installation:-Machine-Configuration-File#3-Compilation-flags]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--hdf5</code></td>
       <td><a name="SUPPORT_HDF5"></a> <code>SUPPORT_HDF5</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable HDF5 output (see [[Outputs]])</td></tr>
-   <tr><td>May need to set [[HDF5_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>May need to set <code>HDF5_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--gsl</code></td>
       <td><a name="SUPPORT_GSL"></a> <code>SUPPORT_GSL</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable GNU scientific library</td></tr>
-   <tr><td>May need to set [[GSL_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>May need to set <code>GSL_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--fftw</code></td>
       <td><a name="SUPPORT_FFTW"></a> <code>SUPPORT_FFTW</code></td>
    </tr>
    <tr><td><code>FFTW2</code>, <code>FFTW3</code></td></tr>
    <tr><td>Enable FFTW</td></tr>
-   <tr><td>May need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>May need to set <code>FFTW2/3_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--rng</code></td>
       <td><a name="RANDOM_NUMBER"></a> <code>RANDOM_NUMBER</code></td>
    </tr>
    <tr><td><code>RNG_GNU_EXT</code>, <code>RNG_CPP11</code></td></tr>
    <tr><td>Random number generators. <code>RNG_GNU_EXT</code>: GNU extension <code>drand48_r</code>; <code>RNG_CPP11</code>: c++11 <code>&lt;random&gt;</code></td></tr>
-   <tr><td>Use <code>RNG_GNU_EXT</code> for compilers supporting GNU extensions (<b>they may not be supported on macOS</b>); use <code>RNG_CPP11</code> for compilers supporting c++11 (<b>one may need to add <code>-std=c++11</code> to <code>CXXFLAG</code></b> &#8594; see [[Compiler and Flags |Installation:-Compiler-and-Flags]])</td></tr>
+   <tr><td>Use <code>RNG_GNU_EXT</code> for compilers supporting GNU extensions (<b>they may not be supported on macOS</b>); use <code>RNG_CPP11</code> for compilers supporting c++11 (<b>one may need to add <code>-std=c++11</code> to <code>CXXFLAG</code></b> &#8594; see [[compilation flags | Installation:-Machine-Configuration-File#3-Compilation-flags]])</td></tr>
 </table>
 
 > [!CAUTION]
@@ -429,6 +429,6 @@ disabled). See the "Restriction" of each option carefully.
 <br>
 
 # Links
-* [[Makefile configuration -- Compiler and Flags | Installation: Compiler and Flags]]
-* [[Makefile configuration -- External Libraries | Installation: External Libraries]]
+* [[Configuration file | Installation:-Machine-Configuration-File]]
+* [[External Libraries | Installation: External Libraries]]
 * [[Back to the main page of Installation | Installation]]
