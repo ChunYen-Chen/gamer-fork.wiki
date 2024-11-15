@@ -3,17 +3,17 @@
    
    Please see [[Machine Configuration File | Installation:-Machine-Configuration-File]].
 
-2. Go to the source directory:
+2. Go to the source directory
 
    ```bash
    cd src
    ```
 
-3. Generate `Makefile` using the Python script `configure.py`:
-   Please check out [[Generate Makefile | Installation:-Generate-Makefile]].
-   Please replace `YOUR_MACHINE` and `[--your_arguments]` with the machine configuration you got at step 1. and your simulation requirements respectively.
+3. Generate `Makefile` using the Python script `configure.py`
 
-4. Compile the code:
+   Please check out [[Generate Makefile | Installation:-Generate-Makefile]].
+
+4. Compile the code
 
    ```bash
    make clean
