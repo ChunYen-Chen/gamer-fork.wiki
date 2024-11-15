@@ -36,76 +36,93 @@ Compile-time simulation options are classified into the following categories:
 disabled). See the "Restriction" of each option carefully.
 
 ## `configure.py` Only
+
 | Option | Value | Description |
 |:---:|:---:|---|
 | `-h` | - | Show a short help message. |
 | `-lh` | - | Show a detailed help message. |
 | `--machine` | Filename string | Select the `*.config` file under `configs` directory. |
 
-| Option | GAMER Name | Value | Description | Restriction |
-|:---:|:---:|:---:|---|---|
-| `--gpu` | <a name="GPU"></a> GPU | | Enable GPU acceleration | Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH\|Installation: External Libraries]] |
-| | <a name="GPU_COMPUTE_CAPABILITY"></a> GPU_COMPUTE_CAPABILITY | Three digits | [GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090) | Must enable GPU |
-| `--debug` | <a name="GAMER_DEBUG"></a> GAMER_DEBUG | | Run GAMER in a debug mode | |
-| `--bitwise_reproducibility` | <a name="BITWISE_REPRODUCIBILITY"></a> BITWISE_REPRODUCIBILITY | | Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles. | |
-| `--rng` | <a name="RANDOM_NUMBER"></a> RANDOM_NUMBER | RNG_GNU_EXT<br>RNG_CPP11 | Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>` | Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]]) |
+## Physical Modules
 
 <table>
    <tr>
-      <td align=center rowspan=3><b>Option</b></td>
-      <td align=center><b>Value</b></td>
+      <td align=center rowspan=4><b>Option</b></td>
       <td align=center><b>GAMER Name</b></td>
    </tr>
-   <tr><td colspan=2><b>Description</b></td></tr>
-   <tr><td colspan=2><b>Restriction</b></td></tr>
+   <tr><td align=center><b>Value</b></td></tr>
+   <tr><td><b>Description</b></td></tr>
+   <tr><td><b>Restriction</b></td></tr>
    <tr>
-      <td align=center rowspan=3>`--gpu`</td>
-      <td align=center>-</td>
-      <td align=center>GPU</td>
+      <td align=center rowspan=4><code>--model</code></td>
+      <td align=center><a name="MODEL"></a> <code>MODEL</code></td>
    </tr>
-   <tr><td colspan=2>Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH|Installation: External Libraries]]</td></tr>
-   <tr><td colspan=2>Enable GPU acceleration</td></tr>
+   <tr><td align=center><code>HYDRO</code>, <code>ELBDM</code></td></tr>
+   <tr><td>Physical models, where <code>ELBDM</code> is for &psi;DM</td></tr>
+   <tr><td>Must be set in any cases; <code>ELBDM</code> is not released yet</td></tr>
    <tr>
-      <td align=center rowspan=3>-</td>
-      <td align=center>Three digits</td>
-      <td align=center>GPU_COMPUTE_CAPABILITY</td>
+      <td align=center rowspan=4><code>--gravity</code></td>
+      <td align=center><a name="GRAVITY"></a> <code>GRAVITY</code></td>
    </tr>
-   <tr><td colspan=2>[GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090)</td></tr>
-   <tr><td colspan=2>Must enable GPU</td></tr>
+   <tr><td align=center>-</td></tr>
+   <tr><td>Enable [[gravity | Gravity]]</td></tr>
+   <tr><td>Must enable <code>SUPPORT_FFTW</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-      <td align=center rowspan=3>`--debug`</td>
-      <td align=center>-</td>
-      <td align=center>GAMER_DEBUG</td>
+      <td align=center rowspan=4><code>--particle</code></td>
+      <td align=center><a name="PARTICLE"></a> <code>PARTICLE</code></td>
    </tr>
-   <tr><td colspan=2>Run GAMER in a debug mode</td></tr>
-   <tr><td colspan=2>-</td></tr>
+   <tr><td align=center>-</td></tr>
+   <tr><td>Enable [[particles | Particles]]</td></tr>
+   <tr><td>Must enable <code>GRAVITY</code> or <code>TRACER</code></td></tr>
    <tr>
-      <td align=center rowspan=3>`--bitwise_reproducibility`</td>
-      <td align=center>-</td>
-      <td align=center>BITWISE_REPRODUCIBILITY</td>
+      <td align=center rowspan=4><code>--grackle</code></td>
+      <td align=center><a name="SUPPORT_GRACKLE"></a> <code>SUPPORT_GRACKLE</code></td>
    </tr>
-   <tr><td colspan=2>Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td></tr>
-   <tr><td colspan=2>-</td></tr>
-   <tr>
-      <td align=center rowspan=4>`--rng`</td>
-      <td colspan=2 align=center>RNG_GNU_EXT<br>RNG_CPP11</td>
-   </tr>
-   <tr><td colspan=2 align=center>RANDOM_NUMBER</td></tr>
-   <tr><td colspan=2>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td></tr>
-   <tr><td colspan=2>Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]])</td></tr>
+   <tr><td align=center>-</td></tr>
+   <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
+   <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>EOS=EOS_GAMMA/EOS_COSMIC_RAY</code>; does NOT support <code>COMOVING</code></td></tr>
 </table>
-
-
-## Physical Modules
-| Option | GAMER Name | Value | Description | Restriction |
-|:---:|:---:|:---:|---|---|
-| `--model` | <a name="MODEL"></a> `MODEL`  | `HYDRO`<br>`ELBDM` | Physical models, where `ELBDM` is for &psi;DM | Must be set in any cases; `ELBDM` is not released yet |
-| `--gravity` | <a name="GRAVITY"></a> `GRAVITY` | | Enable [[gravity\|Gravity]] | Must enable `SUPPORT_FFTW`; may need to set [[FFTW2/3_PATH\|Installation: External Libraries]] |
-| `--particle` | <a name="PARTICLE"></a> `PARTICLE` | | Enable [[particles\|Particles]] | Must enable `GRAVITY` or `TRACER` |
-| `--grackle` | <a name="SUPPORT_GRACKLE"></a> `SUPPORT_GRACKLE` | | Enable [[GRACKLE\|Chemistry and Radiation]] | May need to set [[GRACKLE_PATH\|Installation: External Libraries]]; only support `EOS=EOS_GAMMA/EOS_COSMIC_RAY`; doesn't support `COMOVING` |
 
 ### Hydro Options
 -- see [[Hydro]] for the related runtime parameters and other settings
+
+<table>
+   <tr>
+      <td align=center rowspan=4><b>Option</b></td>
+      <td align=center><b>GAMER Name</b></td>
+   </tr>
+   <tr><td align=center><b>Value</b></td></tr>
+   <tr><td><b>Description</b></td></tr>
+   <tr><td><b>Restriction</b></td></tr>
+   <tr>
+      <td align=center rowspan=4><code></code></td>
+      <td align=center><a name=""></a> <code></code></td>
+   </tr>
+   <tr><td align=center></td></tr>
+   <tr><td></td></tr>
+   <tr><td></td></tr>
+   <tr>
+      <td align=center rowspan=4><code></code></td>
+      <td align=center><a name=""></a> <code></code></td>
+   </tr>
+   <tr><td align=center></td></tr>
+   <tr><td></td></tr>
+   <tr><td></td></tr>
+   <tr>
+      <td align=center rowspan=4><code></code></td>
+      <td align=center><a name=""></a> <code></code></td>
+   </tr>
+   <tr><td align=center></td></tr>
+   <tr><td></td></tr>
+   <tr><td></td></tr>
+   <tr>
+      <td align=center rowspan=4><code></code></td>
+      <td align=center><a name=""></a> <code></code></td>
+   </tr>
+   <tr><td align=center></td></tr>
+   <tr><td></td></tr>
+   <tr><td></td></tr>
+</table>
 
 | Option | GAMER Name | Value | Description | Restriction |
 |:---:|:---:|:---:|---|---|
