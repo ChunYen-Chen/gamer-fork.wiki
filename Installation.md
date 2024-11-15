@@ -12,9 +12,10 @@
 3. Generate `Makefile` using the Python script [[configure.py | Installation:-Configure.py]]:
 
    ``` bash
-   python configure.py [--your_arguments]
+   python configure.py --machine=YOUR_MACHINE [--your_arguments]
    ```
-   Please replace `[--your_arguments]` with your simulation requirement and the machine configuration. All the options can be found in [[Simulation Options | Installation:-Simulation-Options]].
+   Please replace `YOUR_MACHINE` and `[--your_arguments]` with the machine configuration you got at step 1. and your simulation requirements respectively.
+   All the available options can be found in [[Simulation Options | Installation:-Simulation-Options]].
 
 4. Compile the code:
 
