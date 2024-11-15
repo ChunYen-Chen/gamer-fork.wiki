@@ -9,7 +9,8 @@
    cd src
    ```
 
-3. Generate `Makefile` using the Python script [[configure.py | Installation:-Configure.py]]:
+3. Generate `Makefile` using the Python script `configure.py`:
+   Please check out [[configure.py | Installation:-Generate-Makefile]].
 
    ``` bash
    python configure.py --machine=YOUR_MACHINE [--your_arguments]
