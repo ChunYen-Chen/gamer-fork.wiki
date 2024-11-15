@@ -301,7 +301,7 @@ disabled). See the "Restriction" of each option carefully.
 
 <table>
    <tr>
-      <td align=center rowspan=4><b>Option</b></td>
+      <td align=center rowspan=4 width=250px><b>Option</b></td>
       <td align=center><b>GAMER Name</b></td>
    </tr>
    <tr><td align=center><b>Value</b></td></tr>
@@ -427,7 +427,7 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Enable FFTW</td></tr>
    <tr><td>May need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-      <td align=center rowspan=4><code>--rng`</code></td>
+      <td align=center rowspan=4><code>--rng</code></td>
       <td align=center><a name="RANDOM_NUMBER"></a> <code>RANDOM_NUMBER</code></td>
    </tr>
    <tr><td><code>RNG_GNU_EXT</code>, <code>RNG_CPP11</code></td></tr>
