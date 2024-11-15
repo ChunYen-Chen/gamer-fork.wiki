@@ -7,7 +7,7 @@ python configure.py --machine=your_configuration_file [--your_arguments]
 
 `your_configuration_file` is the configuration file you got from [[Machine Configuration File | Installation:-Machine-Configuration-File]], and `[--your_arguments]` should match your simulation requirements. Please check out [Option List](#option-list) for all the available options.
 
-For example, the following command uses `configs/pleiades.config` machine configuration, sets the FFT method to `FFTW2`, and enables gravity and GPU.
+For example, the following command uses `configs/pleiades.config` machine configuration, sets the FFTW method to `FFTW2`, and enables gravity and GPU.
 
 ``` bash
 python configure.py --machine=pleiades --fftw=FFTW2 --gravity=true --gpu=true
@@ -66,21 +66,21 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Enable [[gravity | Gravity]]</td></tr>
-   <tr><td>Must enable <code>SUPPORT_FFTW</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
+   <tr><td>Must enable <code>--fftw</code>; may need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--particle</code></td>
       <td><a name="PARTICLE"></a> <code>PARTICLE</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Enable [[particles | Particles]]</td></tr>
-   <tr><td>Must enable <code>GRAVITY</code> or <code>TRACER</code></td></tr>
+   <tr><td>Must enable <code>--gravity</code> or <code>--tracer</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--grackle</code></td>
       <td><a name="SUPPORT_GRACKLE"></a> <code>SUPPORT_GRACKLE</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
-   <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>EOS=EOS_GAMMA/EOS_COSMIC_RAY</code>; does NOT support <code>COMOVING</code></td></tr>
+   <tr><td>May need to set [[GRACKLE_PATH | Installation: External Libraries]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does NOT support <code>--comoving</code></td></tr>
 </table>
 
 ### Hydro Options
@@ -100,35 +100,35 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>RTVD</code>, <code>MHM</code>, <code>MHM_RP</code>, <code>CTU</code></td></tr>
    <tr><td>Hydro schemes. <code>RTVD</code>: relaxing TVD; <code>MHM</code>: MUSCL-Hancock; <code>MHM_RP</code>: VL scheme; <code>CTU</code>: corner transport upwind</td></tr>
-   <tr><td><code>MHD</code> only supports <code>MHM</code>, <code>MHM_RP</code>, and <code>CTU</code>; <code>SRHD</code> only supports <code>MHM</code> and <code>MHM_RP</code>; <code>COSMIC_RAY</code> only supports <code>MHM_RP</code></td></tr>
+   <tr><td><code>--mhd</code> only supports <code>MHM</code>, <code>MHM_RP</code>, and <code>CTU</code>; <code>--srhd</code> only supports <code>MHM</code> and <code>MHM_RP</code>; <code>--cosmic_ray</code> only supports <code>MHM_RP</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--slope</code></td>
       <td><a name="LR_SCHEME"></a> <code>LR_SCHEME</code></td>
    </tr>
    <tr><td><code>PLM</code>, <code>PPM</code></td></tr>
    <tr><td>Spatial reconstruction. <code>PLM</code>: piecewise linear; <code>PPM</code>: piecewise parabolic</td></tr>
-   <tr><td>Useless for <code>FLU_SCHEME=RTVD</code></td></tr>
+   <tr><td>Useless for <code>--flu_scheme=RTVD</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--flux</code></td>
       <td><a name="RSOLVER"></a> <code>RSOLVER</code></td>
    </tr>
    <tr><td><code>EXACT</code>, <code>ROE</code>, <code>HLLE</code>, <code>HLLC</code>, <code>HLLD</code></td></tr>
    <tr><td>Riemann solvers</td></tr>
-   <tr><td>Useless for <code>FLU_SCHEME=RTVD</code>; <code>EXACT</code> is experimental; pure hydrodynamics supports <code>EXACT/ROE/HLLE/HLLC</code>; <code>MHD</code> supports <code>ROE/HLLE/HLLD</code>; <code>SRHD</code> and <code>COSMIC_RAY</code> support <code>HLLE/HLLC</code></td></tr>
+   <tr><td>Useless for <code>--flu_scheme=RTVD</code>; <code>EXACT</code> is experimental; pure hydrodynamics supports <code>EXACT/ROE/HLLE/HLLC</code>; <code>--mhd</code> supports <code>ROE/HLLE/HLLD</code>; <code>--srhd</code> and <code>--cosmic_ray</code> support <code>HLLE/HLLC</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--dual</code></td>
       <td><a name="DUAL_ENERGY"></a> <code>DUAL_ENERGY</code></td>
    </tr>
    <tr><td><code>DE_ENPY</code></td></tr>
    <tr><td>Enable dual energy formalism</td></tr>
-   <tr><td>Not supported for <code>FLU_SCHEME=RTVD</code></td></tr>
+   <tr><td>Not supported for <code>--flu_scheme=RTVD</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--passive</code></td>
       <td><a name="NCOMP_PASSIVE_USER"></a> <code>NCOMP_PASSIVE_USER</code></td>
    </tr>
    <tr><td>&#8805; 0</td></tr>
    <tr><td>Number of user-defined passive scalars</td></tr>
-   <tr><td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>FLU_SCHEME=RTVD</code></td></tr>
+   <tr><td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>--flu_scheme=RTVD</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--mhd</code></td>
       <td><a name="MHD"></a> <code>MHD</code></td>
@@ -142,35 +142,35 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Special relativistic hydrodynamics</td></tr>
-   <tr><td>Must adopt <code>EOS=EOS_TAUBMATHEWS</code></td></tr>
+   <tr><td>Must adopt <code>--eos=TAUBMATHEWS</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--cosmic_ray</code></td>
       <td><a name="COSMIC_RAY"></a> <code>COSMIC_RAY</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Cosmic rays</td></tr>
-   <tr><td>Must adopt <code>EOS=EOS_COSMIC_RAY</code></td></tr>
+   <tr><td>Must adopt <code>--eos=COSMIC_RAY</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--cr_diffusion</code></td>
       <td><a name="CR_DIFFUSION"></a> <code>CR_DIFFUSION</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Cosmic-ray diffusion</td></tr>
-   <tr><td>Must enable both <code>COSMIC_RAY</code> and <code>MHD</code></td></tr>
+   <tr><td>Must enable both <code>--cosmic_ray</code> and <code>--mhd</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--eos</code></td>
       <td><a name="EOS"></a> <code>EOS</code></td>
    </tr>
-   <tr><td><code>EOS_GAMMA</code>, <code>EOS_ISOTHERMAL</code>, <code>EOS_COSMIC_RAY</code>, <code>EOS_TAUBMATHEWS</code>, <code>EOS_USER</code></td></tr>
-   <tr><td>[[Equation of state |equation-of-state]]</td></tr>
-   <tr><td>The following options only support <code>EOS_GAMMA</code>: <code>FLU_SCHEME=RTVD/CTU</code>, <code>RSOLVER=EXACT/ROE</code>, <code>COMOVING</code>, <code>DUAL_ENERGY</code>; see also [[BAROTROPIC_EOS | Installation:-Generate-Makefile#BAROTROPIC_EOS]]</td></tr>
+   <tr><td><code>GAMMA</code>, <code>ISOTHERMAL</code>, <code>COSMIC_RAY</code>, <code>TAUBMATHEWS</code>, <code>USER</code></td></tr>
+   <tr><td>[[Equation of state | equation-of-state]]</td></tr>
+   <tr><td>The following options only support <code>GAMMA</code>: <code>--flu_scheme=RTVD/CTU</code>, <code>--flux=EXACT/ROE</code>, <code>--comoving</code>, <code>--dual</code>; see also [[BAROTROPIC_EOS | Installation:-Generate-Makefile#BAROTROPIC_EOS]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--barotropic</code></td>
       <td><a name="BAROTROPIC_EOS"></a> <code>BAROTROPIC_EOS</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Is [[EOS | Installation:-Generate-Makefile#EOS]] barotropic?</td></tr>
-   <tr><td>Must be disabled for <code>EOS_GAMMA</code> and enabled for <code>EOS_ISOTHERMAL</code></td></tr>
+   <tr><td>Must be disabled for <code>--eos=GAMMA</code> and enabled for <code>--eos=ISOTHERMAL</code></td></tr>
 </table>
 
 ## Gravity Options
@@ -190,21 +190,21 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>SOR</code>, <code>MG</code></td></tr>
    <tr><td>Poisson solver. <code>SOR</code>: successive-overrelaxation (recommended); <code>MG</code>: multigrid</td></tr>
-   <tr><td>Must be set when <code>GRAVITY</code> is enabled</td></tr>
+   <tr><td>Must be set when <code>--gravity</code> is enabled</td></tr>
    <tr>
       <td align=center rowspan=4><code>--store_pot_ghost</code></td>
       <td><a name="STORE_POT_GHOST"></a> <code>STORE_POT_GHOST</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Store the ghost-zone potential (recommended when <code>PARTICLE</code> is enabled)</td></tr>
-   <tr><td>Must be enabled when both <code>STAR_FORMATION</code> and <code>STORE_PAR_ACC</code> are adopted</td></tr>
+   <tr><td>Must be enabled when both <code>--star_formation</code> and <code>--store_par_acc</code> are adopted</td></tr>
    <tr>
       <td align=center rowspan=4><code>--unsplit_gravity</code></td>
       <td><a name="UNSPLIT_GRAVITY"></a> <code>UNSPLIT_GRAVITY</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Use operator-unsplit method to couple gravity to the adopted physical model (recommended)</td></tr>
-   <tr><td>Not supported for <code>MODEL=ELBDM</code></td></tr>
+   <tr><td>Not supported for <code>--model=ELBDM</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--comoving</code></td>
       <td><a name="COMOVING"></a> <code>COMOVING</code></td>
@@ -245,7 +245,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Enable star formation</td></tr>
-   <tr><td>Must enable <code>STORE_POT_GHOST</code> when using <code>STORE_PAR_ACC</code></td></tr>
+   <tr><td>Must enable <code>--store_pot_ghost</code> when using <code>--store_par_acc</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--feedback</code></td>
       <td><a name="FEEDBACK"></a> <code>FEEDBACK</code></td>
@@ -286,14 +286,14 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Use patch groups instead of patches as the grid unit for better performance (recommended)</td></tr>
-   <tr><td>Must enable <code>SUPPORT_LIBYT</code></td></tr>
+   <tr><td>Must enable <code>--libyt</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--libyt_interactive</code></td>
       <td><a name="LIBYT_INTERACTIVE"></a> <code>LIBYT_INTERACTIVE</code></td>
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Activate interactive Python prompt in in situ analysis</td></tr>
-   <tr><td>Must enable <code>SUPPORT_LIBYT</code> and compile libyt in interactive mode</td></tr>
+   <tr><td>Must enable <code>--libyt</code> and compile libyt in interactive mode</td></tr>
 </table>
 
 ## Miscellaneous Options
@@ -334,14 +334,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td>-</td></tr>
    <tr><td>Enable GPU acceleration</td></tr>
-   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> as well; may need to set [[CUDA_PATH | Installation: External Libraries]]</td></tr>
-   <tr>
-      <td align=center rowspan=4>-</td>
-      <td><a name="GPU_COMPUTE_CAPABILITY"></a> <code>GPU_COMPUTE_CAPABILITY</code></td>
-   </tr>
-   <tr><td>Three digits</td></tr>
-   <tr><td><a href="https://developer.nvidia.com/cuda-gpus">GPU Compute Capability</a> (e.g., <code>890</code> for GeForce RTX 4090)</td></tr>
-   <tr><td>Must enable GPU</td></tr>
+   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set [[CUDA_PATH | Installation: External Libraries]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--debug</code></td>
       <td><a name="GAMER_DEBUG"></a> <code>GAMER_DEBUG</code></td>
@@ -382,7 +375,7 @@ disabled). See the "Restriction" of each option carefully.
       <td><a name="FLOAT8_PAR"></a> <code>FLOAT8_PAR</code></td>
    </tr>
    <tr><td>-</td></tr>
-   <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>FLOAT8</code> by default.</td></tr>
+   <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>--double</code> by default.</td></tr>
    <tr><td>-</td></tr>
    <tr>
       <td align=center rowspan=4>-</td>
@@ -438,7 +431,7 @@ disabled). See the "Restriction" of each option carefully.
 > [!CAUTION]
 > On macOS, we recommend using the GNU compiler and set
 [[RANDOM_NUMBER | Installation:-Simulation-Options#RANDOM_NUMBER]] to `RNG_CPP11`
-in the `Makefile` (or via `--rng=RNG_CPP11` in `configure.py`).
+(`--rng=RNG_CPP11`).
 
 <br>
 
