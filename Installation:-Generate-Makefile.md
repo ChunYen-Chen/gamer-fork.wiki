@@ -163,13 +163,13 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>EOS_GAMMA</code>, <code>EOS_ISOTHERMAL</code>, <code>EOS_COSMIC_RAY</code>, <code>EOS_TAUBMATHEWS</code>, <code>EOS_USER</code></td></tr>
    <tr><td>[[Equation of state |equation-of-state]]</td></tr>
-   <tr><td>The following options only support <code>EOS_GAMMA</code>: <code>FLU_SCHEME=RTVD/CTU</code>, <code>RSOLVER=EXACT/ROE</code>, <code>COMOVING</code>, <code>DUAL_ENERGY</code>; see also [BAROTROPIC_EOS](#BAROTROPIC_EOS)</td></tr>
+   <tr><td>The following options only support <code>EOS_GAMMA</code>: <code>FLU_SCHEME=RTVD/CTU</code>, <code>RSOLVER=EXACT/ROE</code>, <code>COMOVING</code>, <code>DUAL_ENERGY</code>; see also [[BAROTROPIC_EOS | Installation:-Generate-Makefile#BAROTROPIC_EOS]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--barotropic</code></td>
       <td align=center><a name="BAROTROPIC_EOS"></a> <code>BAROTROPIC_EOS</code></td>
    </tr>
    <tr><td>-</td></tr>
-   <tr><td>Is [EOS](#EOS) barotropic?</td></tr>
+   <tr><td>Is [[EOS | Installation:-Generate-Makefile#EOS]] barotropic?</td></tr>
    <tr><td>Must be disabled for <code>EOS_GAMMA</code> and enabled for <code>EOS_ISOTHERMAL</code></td></tr>
 </table>
 
@@ -199,21 +199,19 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Store the ghost-zone potential (recommended when <code>PARTICLE</code> is enabled)</td></tr>
    <tr><td>Must be enabled when both <code>STAR_FORMATION</code> and <code>STORE_PAR_ACC</code> are adopted</td></tr>
    <tr>
-| `--unsplit_gravity` | <a name="UNSPLIT_GRAVITY"></a> UNSPLIT_GRAVITY | | Use operator-unsplit method to couple gravity to the adopted physical model (recommended) | Not supported for MODEL=ELBDM |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--unsplit_gravity</code></td>
+      <td align=center><a name="UNSPLIT_GRAVITY"></a> <code>UNSPLIT_GRAVITY</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Use operator-unsplit method to couple gravity to the adopted physical model (recommended)</td></tr>
+   <tr><td>Not supported for <code>MODEL=ELBDM</code></td></tr>
    <tr>
-| `--comoving` | <a name="COMOVING"></a> COMOVING | | Cosmological simulations | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--comoving</code></td>
+      <td align=center><a name="COMOVING"></a> <code>COMOVING</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Cosmological simulation</td></tr>
+   <tr><td>-</td></tr>
 </table>
 
 ## Particle Options
@@ -228,45 +226,40 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
-| `--tracer` | <a name="TRACER"></a> TRACER | | Enable tracer particles | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--tracer</code></td>
+      <td align=center><a name="TRACER"></a> <code>TRACER</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable tracer particles</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--store_par_acc` | <a name="STORE_PAR_ACC"></a> STORE_PAR_ACC | | Store particle acceleration (recommended) | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--store_par_acc</code></td>
+      <td align=center><a name="STORE_PAR_ACC"></a> <code>STORE_PAR_ACC</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Store particle acceleration (recommended)</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--star_formation` | <a name="STAR_FORMATION"></a> STAR_FORMATION | | Enable star formation | Must enable STORE_POT_GHOST when using STORE_PAR_ACC |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--star_formation</code></td>
+      <td align=center><a name="STAR_FORMATION"></a> <code>STAR_FORMATION</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable star formation</td></tr>
+   <tr><td>Must enable <code>STORE_POT_GHOST</code> when using <code>STORE_PAR_ACC</code></td></tr>
    <tr>
-| `--feedback` | <a name="FEEDBACK"></a> FEEDBACK | | Enable feedback from particles to grids (and vice versa) | see [[here\|Feedback]] for details |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--feedback</code></td>
+      <td align=center><a name="FEEDBACK"></a> <code>FEEDBACK</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable feedback from particles to grids (and vice versa)</td></tr>
+   <tr><td>see [[here | Feedback]] for details</td></tr>
    <tr>
-| `--pat_attribute` | <a name="PAR_NATT_USER"></a> PAR_NATT_USER | &#8805; 0 | Number of user-defined particle attributes | See [[here\|Adding-New-Simulations#particle-attributes]] for details |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--par_attribute</code></td>
+      <td align=center><a name="PAR_NATT_USER"></a> <code>PAR_NATT_USER</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>&#8805; 0</td></tr>
+   <tr><td>Number of user-defined particle attributes</td></tr>
+   <tr><td>See [[here | Adding-New-Simulations#particle-attributes]] for details</td></tr>
 </table>
 
 ## In Situ Python Analysis Options
@@ -281,29 +274,26 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
-| `--libyt` | <a name="SUPPORT_LIBYT"></a> SUPPORT_LIBYT | | Enable libyt for in situ Python analysis | May need to set [[LIBYT_PATH\|Installation: External Libraries#libyt]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--libyt</code></td>
+      <td align=center><a name="SUPPORT_LIBYT"></a> <code>SUPPORT_LIBYT</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable libyt for in situ Python analysis</td></tr>
+   <tr><td>May need to set [[LIBYT_PATH | Installation: External Libraries#libyt]]</td></tr>
    <tr>
-| `--libyt_use_patch_group` | <a name="LIBYT_USE_PATCH_GROUP"></a> LIBYT_USE_PATCH_GROUP | | Use patch groups instead of patches as the grid unit for better performance (recommended) | Must enable `SUPPORT_LIBYT` |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--libyt_use_patch_group</code></td>
+      <td align=center><a name="LIBYT_USE_PATCH_GROUP"></a> <code>LIBYT_USE_PATCH_GROUP</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Use patch groups instead of patches as the grid unit for better performance (recommended)</td></tr>
+   <tr><td>Must enable <code>SUPPORT_LIBYT</code></td></tr>
    <tr>
-| `--libyt_interactive` | <a name="LIBYT_INTERACTIVE"></a> LIBYT_INTERACTIVE | | Activate interactive Python prompt in in situ analysis | Must enable `SUPPORT_LIBYT` and compile libyt in interactive mode |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--libyt_interactive</code></td>
+      <td align=center><a name="LIBYT_INTERACTIVE"></a> <code>LIBYT_INTERACTIVE</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Activate interactive Python prompt in in situ analysis</td></tr>
+   <tr><td>Must enable <code>SUPPORT_LIBYT</code> and compile libyt in interactive mode</td></tr>
 </table>
 
 ## Miscellaneous Options
@@ -318,149 +308,131 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
-| `--nlevel` | <a name="NLEVEL"></a> NLEVEL | &#8805; 1 | Maximum number of AMR levels including the root level. Do not confuse with the [[MAX_LEVEL \| Runtime Parameters:-Refinement#MAX_LEVEL]] runtime parameter. | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--nlevel</code></td>
+      <td align=center><a name="NLEVEL"></a> <code>NLEVEL</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>&#8805; 1</td></tr>
+   <tr><td>Maximum number of AMR levels including the root level. Do not confuse with the [[MAX_LEVEL | Runtime Parameters:-Refinement#MAX_LEVEL]] runtime parameter.</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--max_patch` | <a name="MAX_PATCH"></a> MAX_PATCH | &#8805; 8 | Maximum number of patches that can be allocated on each AMR level (recommended value: 1000000 or even larger since it is not memory-consuming) | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--max_patch</code></td>
+      <td align=center><a name="MAX_PATCH"></a> <code>MAX_PATCH</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>&#8805; 8</td></tr>
+   <tr><td>Maximum number of patches that can be allocated on each AMR level (recommended value: 1000000 or even larger since it is not memory-consuming)</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--patch_size` | <a name="PATCH_SIZE"></a> PATCH_SIZE | &#8805; 8 | Number of cells along each direction in a single patch | Must be an even number |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--patch_size</code></td>
+      <td align=center><a name="PATCH_SIZE"></a> <code>PATCH_SIZE</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>&#8805; 8</td></tr>
+   <tr><td>Number of cells along each direction in a single patch</td></tr>
+   <tr><td>Must be an even number</td></tr>
    <tr>
-| `--gpu` | <a name="GPU"></a> GPU | | Enable GPU acceleration | Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH\|Installation: External Libraries]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--gpu</code></td>
+      <td align=center><a name="GPU"></a> <code>GPU</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable GPU acceleration</td></tr>
+   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> as well; may need to set [[CUDA_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-| | <a name="GPU_COMPUTE_CAPABILITY"></a> GPU_COMPUTE_CAPABILITY | Three digits | [GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090) | Must enable GPU |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4>-</td>
+      <td align=center><a name="GPU_COMPUTE_CAPABILITY"></a> <code>GPU_COMPUTE_CAPABILITY</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>Three digits</td></tr>
+   <tr><td><a href="https://developer.nvidia.com/cuda-gpus">GPU Compute Capability</a> (e.g., <code>890</code> for GeForce RTX 4090)</td></tr>
+   <tr><td>Must enable GPU</td></tr>
    <tr>
-| `--debug` | <a name="GAMER_DEBUG"></a> GAMER_DEBUG | | Run GAMER in a debug mode | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--debug</code></td>
+      <td align=center><a name="GAMER_DEBUG"></a> <code>GAMER_DEBUG</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Run GAMER in a debug mode</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--bitwise_reproducibility` | <a name="BITWISE_REPRODUCIBILITY"></a> BITWISE_REPRODUCIBILITY | | Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles. | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--bitwise_reproducibility</code></td>
+      <td align=center><a name="BITWISE_REPRODUCIBILITY"></a> <code>BITWISE_REPRODUCIBILITY</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable [[bitwise reproducibility | Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--timing` | <a name="TIMING"></a> TIMING | | Record the wall time of various GAMER routines in the file [[Record__Timing \| Simulation-Logs:-Record__Timing]] (recommended) |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--timing</code></td>
+      <td align=center><a name="TIMING"></a> <code>TIMING</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Record the wall time of various GAMER routines in the file [[Record__Timing | Simulation-Logs:-Record__Timing]] (recommended)</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--timing_solver` | <a name="TIMING_SOLVER"></a> TIMING_SOLVER | | Record the wall time of individual GPU solvers in the file [[Record__Timing \| Simulation-Logs:-Record__Timing]]. It will disable the CPU/GPU overlapping and thus deteriorate performance notably. | Must enable TIMING |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--timing_solver</code></td>
+      <td align=center><a name="TIMING_SOLVER"></a> <code>TIMING_SOLVER</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Record the wall time of individual GPU solvers in the file [[Record__Timing | Simulation-Logs:-Record__Timing]]. It will disable the CPU/GPU overlapping and thus deteriorate performance notably.</td></tr>
+   <tr><td>Must enable <code>TIMING</code></td></tr>
    <tr>
-| `--double` | <a name="FLOAT8"></a> FLOAT8 | | Enable double precision floating-point accuracy for grid fields. Note that it could have a serious impact on GPU performance. | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--double</code></td>
+      <td align=center><a name="FLOAT8"></a> <code>FLOAT8</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable double-precision floating-point accuracy for grid fields. Note that it could have a serious impact on GPU performance.</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| `--double_par` | <a name="FLOAT8_PAR"></a> FLOAT8_PAR | | Enable double precision floating-point accuracy for particles. It will be set to `FLOAT8` by default. | |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--double_par</code></td>
+      <td align=center><a name="FLOAT8_PAR"></a> <code>FLOAT8_PAR</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>FLOAT8</code> by default.</td></tr>
+   <tr><td>-</td></tr>
    <tr>
-| | <a name="SERIAL"></a> SERIAL | | Run GAMER in a serial mode (i.e., no MPI; but OpenMP is still supported) | Must disable LOAD_BALANCE |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4>-</td>
+      <td align=center><a name="SERIAL"></a> <code>SERIAL</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Run GAMER in a serial mode (i.e., no MPI; but OpenMP is still supported)</td></tr>
+   <tr><td>Must disable LOAD_BALANCE</td></tr>
    <tr>
-| `--mpi` | <a name="LOAD_BALANCE"></a> LOAD_BALANCE | HILBERT | Enable load balancing using a space-filling curve (see [[MPI and OpenMP]]) | Must disable SERIAL; may need to set [[MPI_PATH\|Installation: External Libraries]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--mpi</code></td>
+      <td align=center><a name="LOAD_BALANCE"></a> <code>LOAD_BALANCE</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td><code>HILBERT</code></td></tr>
+   <tr><td>Enable load balancing using a space-filling curve (see [[MPI and OpenMP]])</td></tr>
+   <tr><td>Must disable <code>SERIAL</code>; may need to set [[MPI_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-| `--openmp` | <a name="OPENMP"></a> OPENMP | | Enable OpenMP (see [[MPI and OpenMP]]) | Must set the compilation flag [[OPENMPFLAG\|Installation: Compiler and Flags]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--openmp</code></td>
+      <td align=center><a name="OPENMP"></a> <code>OPENMP</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
+   <tr><td>Must set the compilation flag [[OPENMPFLAG | Installation: Compiler and Flags]]</td></tr>
    <tr>
-| `--hdf5` | <a name="SUPPORT_HDF5"></a> SUPPORT_HDF5 | | Enable HDF5 output (see [[Outputs]]) | May need to set [[HDF5_PATH\|Installation: External Libraries]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--hdf5</code></td>
+      <td align=center><a name="SUPPORT_HDF5"></a> <code>SUPPORT_HDF5</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable HDF5 output (see [[Outputs]])</td></tr>
+   <tr><td>May need to set [[HDF5_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-| `--gsl` | <a name="SUPPORT_GSL"></a> SUPPORT_GSL | | Enable GNU scientific library | May need to set [[GSL_PATH\|Installation: External Libraries]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--gsl</code></td>
+      <td align=center><a name="SUPPORT_GSL"></a> <code>SUPPORT_GSL</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td>-</td></tr>
+   <tr><td>Enable GNU scientific library</td></tr>
+   <tr><td>May need to set [[GSL_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-| `--fftw` | <a name="SUPPORT_FFTW"></a> SUPPORT_FFTW | FFTW2<br>FFTW3 | Enable FFTW | May need to set [[FFTW2/3_PATH\|Installation: External Libraries]] |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--fftw</code></td>
+      <td align=center><a name="SUPPORT_FFTW"></a> <code>SUPPORT_FFTW</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td><code>FFTW2</code>, <code>FFTW3</code></td></tr>
+   <tr><td>Enable FFTW</td></tr>
+   <tr><td>May need to set [[FFTW2/3_PATH | Installation: External Libraries]]</td></tr>
    <tr>
-| `--rng` | <a name="RANDOM_NUMBER"></a> RANDOM_NUMBER | RNG_GNU_EXT<br>RNG_CPP11 | Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>` | Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]]) |
-      <td align=center rowspan=4><code></code></td>
-      <td align=center><a name=""></a> <code></code></td>
+      <td align=center rowspan=4><code>--rng`</code></td>
+      <td align=center><a name="RANDOM_NUMBER"></a> <code>RANDOM_NUMBER</code></td>
    </tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
-   <tr><td></td></tr>
+   <tr><td><code>RNG_GNU_EXT</code>, <code>RNG_CPP11</code></td></tr>
+   <tr><td>Random number generators. <code>RNG_GNU_EXT</code>: GNU extension <code>drand48_r</code>; <code>RNG_CPP11</code>: c++11 <code>&lt;random&gt;</code></td></tr>
+   <tr><td>Use <code>RNG_GNU_EXT</code> for compilers supporting GNU extensions (<b>they may not be supported on macOS</b>); use <code>RNG_CPP11</code> for compilers supporting c++11 (<b>one may need to add <code>-std=c++11</code> to <code>CXXFLAG</code></b> &#8594; see [[Compiler and Flags |Installation:-Compiler-and-Flags]])</td></tr>
 </table>
 
 > [!CAUTION]
