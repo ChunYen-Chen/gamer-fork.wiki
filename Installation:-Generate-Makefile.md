@@ -57,7 +57,7 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center rowspan=4><code>--model</code></td>
       <td align=center><a name="MODEL"></a> <code>MODEL</code></td>
    </tr>
-   <tr><td align=center><code>HYDRO</code>, <code>ELBDM</code></td></tr>
+   <tr><td><code>HYDRO</code>, <code>ELBDM</code></td></tr>
    <tr><td>Physical models, where <code>ELBDM</code> is for &psi;DM</td></tr>
    <tr><td>Must be set in any cases; <code>ELBDM</code> is not released yet</td></tr>
    <tr>
