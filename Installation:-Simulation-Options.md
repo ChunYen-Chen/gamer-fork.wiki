@@ -70,7 +70,7 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td colspan=2>-</td></tr>
    <tr>
       <td align=center rowspan=4>`--rng`</td>
-      <td align=center>RNG_GNU_EXT<br>RNG_CPP11</td>
+      <td colspan=2 align=center>RNG_GNU_EXT<br>RNG_CPP11</td>
    </tr>
    <tr><td colspan=2 align=center>RANDOM_NUMBER</td></tr>
    <tr><td colspan=2>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td></tr>
