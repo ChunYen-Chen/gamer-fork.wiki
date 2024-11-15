@@ -88,7 +88,7 @@ disabled). See the "Restriction" of each option carefully.
 
 <table>
    <tr>
-      <td align=center rowspan=4><b>Option</b></td>
+      <td align=center rowspan=4 width=160px><b>Option</b></td>
       <td align=center><b>GAMER Name</b></td>
    </tr>
    <tr><td align=center><b>Value</b></td></tr>
