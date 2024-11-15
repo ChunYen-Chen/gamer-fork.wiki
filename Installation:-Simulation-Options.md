@@ -38,67 +38,43 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center><b>Value</b></td>
       <td align=center><b>GAMER Name</b></td>
    </tr>
-   <tr>
-      <td colspan=2><b>Description</b></td>
-   </tr>
-   <tr>
-      <td colspan=2><b>Restriction</b></td>
-   </tr>
+   <tr><td colspan=2><b>Description</b></td></tr>
+   <tr><td colspan=2><b>Restriction</b></td></tr>
    <tr>
       <td align=center rowspan=3>`--gpu`</td>
       <td align=center>-</td>
       <td align=center>GPU</td>
    </tr>
-   <tr>
-      <td colspan=2>Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH|Installation: External Libraries]]</td>
-   </tr>
-   <tr>
-      <td colspan=2>Enable GPU acceleration</td>
-   </tr>
+   <tr><td colspan=2>Must specify `GPU_COMPUTE_CAPABILITY` as well; may need to set [[CUDA_PATH|Installation: External Libraries]]</td></tr>
+   <tr><td colspan=2>Enable GPU acceleration</td></tr>
    <tr>
       <td align=center rowspan=3>-</td>
       <td align=center>Three digits</td>
       <td align=center>GPU_COMPUTE_CAPABILITY</td>
    </tr>
-   <tr>
-      <td colspan=2>[GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090)</td>
-   </tr>
-   <tr>
-      <td colspan=2>Must enable GPU</td>
-   </tr>
+   <tr><td colspan=2>[GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) (e.g., `890` for GeForce RTX 4090)</td></tr>
+   <tr><td colspan=2>Must enable GPU</td></tr>
    <tr>
       <td align=center rowspan=3>`--debug`</td>
       <td align=center>-</td>
       <td align=center>GAMER_DEBUG</td>
    </tr>
-   <tr>
-      <td colspan=2>Run GAMER in a debug mode</td>
-   </tr>
-   <tr>
-      <td colspan=2>-</td>
-   </tr>
+   <tr><td colspan=2>Run GAMER in a debug mode</td></tr>
+   <tr><td colspan=2>-</td></tr>
    <tr>
       <td align=center rowspan=3>`--bitwise_reproducibility`</td>
       <td align=center>-</td>
       <td align=center>BITWISE_REPRODUCIBILITY</td>
    </tr>
-   <tr>
-      <td colspan=2>Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td>
-   </tr>
-   <tr>
-      <td colspan=2>-</td>
-   </tr>
+   <tr><td colspan=2>Enable [[bitwise reproducibility\|Bitwise Reproducibility]]. It may deteriorate performance, especially for runs with a large number of particles.</td></tr>
+   <tr><td colspan=2>-</td></tr>
    <tr>
       <td align=center rowspan=3>`--rng`</td>
       <td align=center>RNG_GNU_EXT<br>RNG_CPP11</td>
       <td align=center>RANDOM_NUMBER</td>
    </tr>
-   <tr>
-      <td colspan=2>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td>
-   </tr>
-   <tr>
-      <td colspan=2>Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]])</td>
-   </tr>
+   <tr><td colspan=2>Random number generators. RNG_GNU_EXT: GNU extension `drand48_r`; RNG_CPP11: c++11 `<random>`</td></tr>
+   <tr><td colspan=2>Use RNG_GNU_EXT for compilers supporting GNU extensions (**they may not be supported on macOS**); use RNG_CPP11 for compilers supporting c++11 (**one may need to add `-std=c++11` to `CXXFLAG`** &#8594; see [[Compiler and Flags\|Installation:-Compiler-and-Flags]])</td></tr>
 </table>
 
 
