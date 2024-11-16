@@ -31,7 +31,7 @@ Compile-time simulation options are classified into the following categories:
 
 > [!CAUTION]
 > Some combinations are mandatory (e.g., `RSOLVER` must be set when
---flu_scheme=CTU`), while some combinations are prohibited
+`--flu_scheme=CTU`), while some combinations are prohibited
 (e.g., `--particle` is not supported when both `--gravity` and `--tracer` are
 disabled). See the "Restriction" of each option carefully.
 
