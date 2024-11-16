@@ -84,6 +84,13 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
    <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does not support <code>--comoving</code></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--passive</code></td>
+      <td><a name="--passive"></a> <code>NCOMP_PASSIVE_USER</code></td>
+   </tr>
+   <tr><td>&#8805; 0</td></tr>
+   <tr><td>Number of user-defined passive scalars</td></tr>
+   <tr><td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>--flu_scheme=RTVD</code></td></tr>
 </table>
 
 ## Hydro Options
@@ -125,13 +132,6 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><code>DE_ENPY</code></td></tr>
    <tr><td>Enable dual energy formalism</td></tr>
    <tr><td>Not supported for <code>--flu_scheme=RTVD</code></td></tr>
-   <tr>
-      <td align=center rowspan=4><code>--passive</code></td>
-      <td><a name="--passive"></a> <code>NCOMP_PASSIVE_USER</code></td>
-   </tr>
-   <tr><td>&#8805; 0</td></tr>
-   <tr><td>Number of user-defined passive scalars</td></tr>
-   <tr><td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>--flu_scheme=RTVD</code></td></tr>
    <tr>
       <td align=center rowspan=4><code>--mhd</code></td>
       <td><a name="--mhd"></a> <code>MHD</code></td>
