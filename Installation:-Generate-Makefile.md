@@ -80,7 +80,7 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
-   <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does NOT support <code>--comoving</code></td></tr>
+   <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does not support <code>--comoving</code></td></tr>
 </table>
 
 ### Hydro Options
