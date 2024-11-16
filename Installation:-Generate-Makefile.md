@@ -24,9 +24,12 @@ All available options in `configure.py` including compile-time simulation option
 Compile-time simulation options are classified into the following categories:
 * [Physical Modules](#physical-modules)
 * [Hydro](#hydro-options)
+* [ELBDM](#elbdm-options)
 * [Gravity](#gravity-options)
 * [Particles](#particle-options)
+* [Microphysics](#microphysics-options)
 * [In Situ Python Analysis](#in-situ-python-analysis-options)
+* [Parallelization](#parallelization-options)
 * [Miscellaneous](#miscellaneous-options)
 
 > [!CAUTION]
@@ -83,7 +86,7 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does not support <code>--comoving</code></td></tr>
 </table>
 
-### Hydro Options
+## Hydro Options
 -- see [[Hydro]] for the related runtime parameters and other settings
 
 <table>
@@ -151,13 +154,6 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Cosmic rays</td></tr>
    <tr><td>Must adopt <code>--eos=COSMIC_RAY</code></td></tr>
    <tr>
-      <td align=center rowspan=4><code>--cr_diffusion</code></td>
-      <td><a name="--cr_diffusion"></a> <code>CR_DIFFUSION</code></td>
-   </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Cosmic-ray diffusion</td></tr>
-   <tr><td>Must enable both <code>--cosmic_ray</code> and <code>--mhd</code></td></tr>
-   <tr>
       <td align=center rowspan=4><code>--eos</code></td>
       <td><a name="--eos"></a> <code>EOS</code></td>
    </tr>
@@ -171,6 +167,40 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Is [[--eos | Installation:-Generate-Makefile#--eos]] barotropic?</td></tr>
    <tr><td>Must be disabled for <code>--eos=GAMMA</code> and enabled for <code>--eos=ISOTHERMAL</code></td></tr>
+</table>
+
+## ELBDM Options
+-- ELBDM is not supported yet!
+
+<table>
+   <tr>
+      <td align=center rowspan=4><b>Option</b></td>
+      <td><b>GAMER Name</b></td>
+   </tr>
+   <tr><td><b>Value</b></td></tr>
+   <tr><td><b>Description</b></td></tr>
+   <tr><td><b>Restriction</b></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--conserve_mass</code></td>
+      <td><a name="--conserve_mass"></a> <code>CONSERVE_MASS</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enforce the mass conservation</tr>
+   <tr><td>Must set <code>--model=ELBDM</code></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--laplacian_four</code></td>
+      <td><a name="--laplacian_four"></a> <code>LAPLACIAN_4TH</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enable the fourth-order Laplacian</td></tr>
+   <tr><td>Must set <code>--model=ELBDM</code></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--self_interaction</code></td>
+      <td><a name="--self_interaction"></a> <code>QUARTIC_SELF_INTERACTION</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Include the quartic self-interaction potential</td></tr>
+   <tr><td>Must set <code>--model=ELBDM</code> and enable <code>--gravity</code>. Does not support <code>--comoving</code></td></tr>
 </table>
 
 ## Gravity Options
@@ -260,6 +290,31 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>&#8805; 0</td></tr>
    <tr><td>Number of user-defined particle attributes</td></tr>
    <tr><td>See [[here | Adding-New-Simulations#particle-attributes]] for details</td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--double_par</code></td>
+      <td><a name="--double_par"></a> <code>FLOAT8_PAR</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>--double</code> by default.</td></tr>
+   <tr><td>-</td></tr>
+</table>
+
+## Microphysics Options
+<table>
+   <tr>
+      <td align=center rowspan=4><b>Option</b></td>
+      <td><b>GAMER Name</b></td>
+   </tr>
+   <tr><td><b>Value</b></td></tr>
+   <tr><td><b>Description</b></td></tr>
+   <tr><td><b>Restriction</b></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--cr_diffusion</code></td>
+      <td><a name="--cr_diffusion"></a> <code>CR_DIFFUSION</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Cosmic-ray diffusion</td></tr>
+   <tr><td>Must enable both <code>--cosmic_ray</code> and <code>--mhd</code></td></tr>
 </table>
 
 ## In Situ Python Analysis Options
@@ -267,7 +322,7 @@ disabled). See the "Restriction" of each option carefully.
 
 <table>
    <tr>
-      <td align=center rowspan=4><b>Option</b></td>
+      <td align=center rowspan=4 width=180px><b>Option</b></td>
       <td><b>GAMER Name</b></td>
    </tr>
    <tr><td><b>Value</b></td></tr>
@@ -281,8 +336,8 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Enable libyt for in situ Python analysis</td></tr>
    <tr><td>May need to set <code>LIBYT_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
-      <td align=center rowspan=4><code>--libyt_use_patch_group</code></td>
-      <td><a name="--libyt_use_patch_group"></a> <code>LIBYT_USE_PATCH_GROUP</code></td>
+      <td align=center rowspan=4><code>--libyt_patchgroup</code></td>
+      <td><a name="--libyt_patchgroup"></a> <code>LIBYT_USE_PATCH_GROUP</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Use patch groups instead of patches as the grid unit for better performance (recommended)</td></tr>
@@ -293,11 +348,65 @@ disabled). See the "Restriction" of each option carefully.
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
    <tr><td>Activate interactive Python prompt in in situ analysis</td></tr>
-   <tr><td>Must enable <code>--libyt</code> and compile libyt in interactive mode</td></tr>
+   <tr><td>Must enable <code>--libyt</code> and compile libyt with <code>INTERACTIVE_MODE</code></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--libyt_reload</code></td>
+      <td><a name="--libyt_reload"></a> <code>LIBYT_RELOAD</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enable the interactive mode of libyt. This activates Python prompt and does not shut down a simulation when there are errors in an inline Python script.</td></tr>
+   <tr><td>Must enable <code>--libyt</code> and compile libyt with <code>INTERACTIVE_MODE</code></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--libyt_jupyter</code></td>
+      <td><a name="--libyt_jupyter"></a> <code>LIBYT_JUPYTER</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Allow for in situ analysis using Jupyter Notebook / JupyterLab through libyt.</td></tr>
+   <tr><td>Must enable <code>--libyt</code> and compile libyt with <code>JUPYTER_KERNEL</code>.</td></tr>
+</table>
+
+## Parallelization Options
+
+<table>
+   <tr>
+      <td align=center rowspan=4 width=230px><b>Option</b></td>
+      <td><b>GAMER Name</b></td>
+   </tr>
+   <tr><td><b>Value</b></td></tr>
+   <tr><td><b>Description</b></td></tr>
+   <tr><td><b>Restriction</b></td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--openmp</code></td>
+      <td><a name="--openmp"></a> <code>OPENMP</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
+   <tr><td>Must set the compilation flag <code>OPENMPFLAG</code> in [[configuration file | Installation:-Machine-Configuration-File#3-Compilation-flags]]</td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--mpi</code></td>
+      <td><a name="--mpi"></a> <code>LOAD_BALANCE=HILBERT</code>, <a name="SERIAL"></a> <code>SERIAL</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td><code>true</code>: Enable load balancing using a space-filling curve (see [[MPI and OpenMP]]); <code>false</code>: Run GAMER in a serial mode, but OpenMP is still supported</td></tr>
+   <tr><td>May need to set <code>MPI_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--overlap_mpi</code></td>
+      <td><a name="--overlap_mpi"></a> <code>OVERLAP_MPI</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Overlap MPI communication with computation.</td></tr>
+   <tr><td>Does not support yet!!! Must enable `--mpi`.</td></tr>
+   <tr>
+      <td align=center rowspan=4><code>--gpu</code></td>
+      <td><a name="--gpu"></a> <code>GPU</code></td>
+   </tr>
+   <tr><td><code>true</code>, <code>false</code></td></tr>
+   <tr><td>Enable GPU acceleration</td></tr>
+   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set <code>CUDA_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
 </table>
 
 ## Miscellaneous Options
--- AMR, GPU, parallelization, optimizations, ...
+-- AMR, optimizations, ...
 
 <table>
    <tr>
@@ -328,13 +437,6 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>&#8805; 8</td></tr>
    <tr><td>Number of cells along each direction in a single patch</td></tr>
    <tr><td>Must be an even number</td></tr>
-   <tr>
-      <td align=center rowspan=4><code>--gpu</code></td>
-      <td><a name="--gpu"></a> <code>GPU</code></td>
-   </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable GPU acceleration</td></tr>
-   <tr><td>Must specify <code>GPU_COMPUTE_CAPABILITY</code> in configuration file as well; may need to set <code>CUDA_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--debug</code></td>
       <td><a name="--debug"></a> <code>GAMER_DEBUG</code></td>
@@ -371,26 +473,12 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td>Enable double-precision floating-point accuracy for grid fields. Note that it could have a serious impact on GPU performance.</td></tr>
    <tr><td>-</td></tr>
    <tr>
-      <td align=center rowspan=4><code>--double_par</code></td>
-      <td><a name="--double_par"></a> <code>FLOAT8_PAR</code></td>
+      <td align=center rowspan=4><code>--laohu</code></td>
+      <td><a name="--laohu"></a> <code>LAOHU</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable double-precision floating-point accuracy for particles. It will be set to <code>--double</code> by default.</td></tr>
+   <tr><td>Work on the NAOC Laohu GPU cluster.</td></tr>
    <tr><td>-</td></tr>
-   <tr>
-      <td align=center rowspan=4><code>--mpi</code></td>
-      <td><a name="--mpi"></a> <code>LOAD_BALANCE=HILBERT</code>, <a name="SERIAL"></a> <code>SERIAL</code></td>
-   </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td><code>true</code>: Enable load balancing using a space-filling curve (see [[MPI and OpenMP]]); <code>false</code>: Run GAMER in a serial mode, but OpenMP is still supported</td></tr>
-   <tr><td>May need to set <code>MPI_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
-   <tr>
-      <td align=center rowspan=4><code>--openmp</code></td>
-      <td><a name="--openmp"></a> <code>OPENMP</code></td>
-   </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable OpenMP (see [[MPI and OpenMP]])</td></tr>
-   <tr><td>Must set the compilation flag <code>OPENMPFLAG</code> in [[configuration file | Installation:-Machine-Configuration-File#3-Compilation-flags]]</td></tr>
    <tr>
       <td align=center rowspan=4><code>--hdf5</code></td>
       <td><a name="--hdf5"></a> <code>SUPPORT_HDF5</code></td>
