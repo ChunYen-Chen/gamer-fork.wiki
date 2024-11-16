@@ -196,7 +196,7 @@ disabled). See the "Restriction" of each option carefully.
       <td><a name="STORE_POT_GHOST"></a> <code>STORE_POT_GHOST</code></td>
    </tr>
    <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Store the ghost-zone potential (recommended when <code>PARTICLE</code> is enabled)</td></tr>
+   <tr><td>Store the ghost-zone potential (recommended when <code>--particle</code> is enabled)</td></tr>
    <tr><td>Must be enabled when both <code>--star_formation</code> and <code>--store_par_acc</code> are adopted</td></tr>
    <tr>
       <td align=center rowspan=4><code>--unsplit_gravity</code></td>
