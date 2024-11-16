@@ -54,8 +54,8 @@ disabled). See the "Restriction" of each option carefully.
    <tr><td><b>Description</b></td></tr>
    <tr><td><b>Restriction</b></td></tr>
    <tr>
-      <td align=center rowspan=4><code>--model</code></td>
-      <td><a name="MODEL"></a> <code>MODEL</code></td>
+      <td align=center rowspan=4><a name="--model"></a> <code>--model</code></td>
+      <td><code>MODEL</code></td>
    </tr>
    <tr><td><code>HYDRO</code>, <code>ELBDM</code></td></tr>
    <tr><td>Physical models, where <code>ELBDM</code> is for &psi;DM</td></tr>
