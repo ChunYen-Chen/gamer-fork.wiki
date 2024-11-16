@@ -31,8 +31,8 @@ Compile-time simulation options are classified into the following categories:
 
 > [!CAUTION]
 > Some combinations are mandatory (e.g., `RSOLVER` must be set when
-`FLU_SCHEME=CTU`), while some combinations are prohibited
-(e.g., `PARTICLE` is not supported when both `GRAVITY` and `TRACER` are
+--flu_scheme=CTU`), while some combinations are prohibited
+(e.g., `--particle` is not supported when both `--gravity` and `--tracer` are
 disabled). See the "Restriction" of each option carefully.
 
 ## `configure.py` Only
