@@ -1,5 +1,3 @@
-This script consists of five parts: `Packages`, `Global variables`, `Classes`, `Functions`, and `Main execution`.
-
 This page includes:
   - [Adding new source files](#adding-new-source-files)
   - [Adding new library paths](#adding-new-library-paths)
@@ -7,7 +5,7 @@ This page includes:
   - [Rules of Makefile_base](#rules-of-makefile_base)
 
 ## Adding new source files
-Edit `Makefile_base` to add new source files.
+Edit the section "source files" in the `Makefile_base` to add new source files.
 
 ## Adding new simulation options
 1. Add a Python argument reader for the new simulation option under `load_arguments()`. Here is a simple example of the argument reader:
@@ -88,7 +86,7 @@ Edit `Makefile_base` to add new source files.
    ```
 
 ## Adding new library paths
-1. Add `NEW_PATH := @@@NEW_PATH@@@` in `Makefile_base` under `# library paths`.
+1. Add `NEW_PATH := @@@NEW_PATH@@@` at `library paths` section in `Makefile_base`.
 
    ```makefile
    # library paths
@@ -108,7 +106,7 @@ Edit `Makefile_base` to add new source files.
    ```
 
 ## Adding new compiler flag types
-1. Add `NEW_FLAG := @@@NEW_FLAG@@@` in `Makefile_base` under `# compilers and flags`.
+1. Add `NEW_FLAG := @@@NEW_FLAG@@@` at `compilers and flags` section in `Makefile_base`.
 
    ```makefile
    # compilers and flags
@@ -133,7 +131,7 @@ Edit `Makefile_base` to add new source files.
 > [!IMPORTANT]
 > All flags must be set in `flags`; otherwise, they will be interpreted as library paths.
 
-3. Add `NEW_FLAG -new_flag` in your machine configuration file `configs/YOUR.config`.
+3. Add `NEW_FLAG -new_flag` in your [[machine configuration file | Installation:-Machine-Configuration-File]] `configs/YOUR.config`.
 
    ```
    # 2. Compiler flags
