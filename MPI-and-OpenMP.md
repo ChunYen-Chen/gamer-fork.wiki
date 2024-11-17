@@ -119,7 +119,7 @@ especially for simulations with particles.
     * **Restriction:**
 For simulations with particles, one must enable the compilation option
 [[--store_pot_ghost | Installation:-Generate-Makefile#--store_pot_ghost]] and
-set [[PAR_IMPROVE_ACC | Particles#PAR_IMPROVE_ACC]]=1.
+set [[PAR_IMPROVE_ACC=1 | Particles#PAR_IMPROVE_ACC]].
 [[OPT__TIMING_BALANCE | Runtime Parameters:-Miscellaneous#OPT__TIMING_BALANCE]]
 must be disabled. In addition, it is currently recommended to disable
 [[AUTO_REDUCE_DT | Runtime Parameters:-Timestep#AUTO_REDUCE_DT]].
