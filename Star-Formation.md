@@ -3,6 +3,7 @@ TBF.
 ## Compilation Options
 
 Related options:
+[[--particle | Installation:-Generate-Makefile#--particle]] &nbsp;
 [[--star_formation | Installation:-Generate-Makefile#--star_formation]] &nbsp;
 
 
