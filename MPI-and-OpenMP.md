@@ -6,7 +6,7 @@ To enable MPI support, follow the steps below:
     1. Set `CXX` to an MPI compiler (e.g., `mpicxx`) in the [[configuration file | Installation:-Machine-Configuration-File]]
     2. Set `MPI_PATH` to you MPI installation path in the [[configuration file | Installation:-Machine-Configuration-File]]
     3. Generate Makefile with the following options:
-       * [[--mpi=true | Installation:-Generate-Makefile#--mpi]]
+       * [[--mpi | Installation:-Generate-Makefile#--mpi]]=true
     4. Recompile the code by `make clean; make`
 
 2. Launch the code with MPI (consult your system documentation),
