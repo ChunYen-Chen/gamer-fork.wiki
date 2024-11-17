@@ -3,6 +3,7 @@ TBF.
 ## Compilation Options
 
 Related options:
+[[--star_formation | Installation:-Generate-Makefile#--star_formation]] &nbsp;
 
 
 ## Runtime Parameters
