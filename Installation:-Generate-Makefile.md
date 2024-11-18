@@ -55,7 +55,7 @@ disabled). See the "Restriction" of each option carefully.
       <td align=center width=130px><b>Default</b></td>
       <td align=center width=300px><b>Description</b></td>
       <td align=center width=300px><b>Restriction</b></td>
-      <td align=center width=130px><b>Corresponding symbolic constant</b></td>
+      <td align=center><b>Corresponding symbolic constant</b></td>
    </tr>
    <tr>
       <td align=center><code>--model</code></td>
