@@ -66,33 +66,37 @@ disabled). See the "Restriction" of each option carefully.
       <td><a name="--model"></a> <code>MODEL</code></td>
    </tr>
    <tr>
-      <td align=center rowspan=4><code>--gravity</code></td>
+      <td align=center><code>--gravity</code></td>
+      <td><code>true</code>, <code>false</code></td>
+      <td><code>false</code></td>
+      <td>Enable [[gravity | Gravity]]</td>
+      <td>Must enable <code>--fftw</code>; may need to set <code>FFTW2/3_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td>
       <td><a name="--gravity"></a> <code>GRAVITY</code></td>
    </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable [[gravity | Gravity]]</td></tr>
-   <tr><td>Must enable <code>--fftw</code>; may need to set <code>FFTW2/3_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]</td></tr>
    <tr>
-      <td align=center rowspan=4><code>--particle</code></td>
+      <td align=center><code>--particle</code></td>
+      <td><code>true</code>, <code>false</code></td>
+      <td><code>false</code></td>
+      <td>Enable [[particles | Particles]]</td>
+      <td>Must enable <code>--gravity</code> or <code>--tracer</code></td>
       <td><a name="--particle"></a> <code>PARTICLE</code></td>
    </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable [[particles | Particles]]</td></tr>
-   <tr><td>Must enable <code>--gravity</code> or <code>--tracer</code></td></tr>
    <tr>
-      <td align=center rowspan=4><code>--grackle</code></td>
+      <td align=center><code>--grackle</code></td>
+      <td><code>true</code>, <code>false</code></td>
+      <td><code>false</code></td>
+      <td>Enable [[GRACKLE | Chemistry and Radiation]]</td>
+      <td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does not support <code>--comoving</code></td>
       <td><a name="--grackle"></a> <code>SUPPORT_GRACKLE</code></td>
    </tr>
-   <tr><td><code>true</code>, <code>false</code></td></tr>
-   <tr><td>Enable [[GRACKLE | Chemistry and Radiation]]</td></tr>
-   <tr><td>May need to set <code>GRACKLE_PATH</code> in [[configuration file | Installation:-Machine-Configuration-File#1-Library-paths]]; only support <code>--eos=GAMMA/COSMIC_RAY</code>; does not support <code>--comoving</code></td></tr>
    <tr>
-      <td align=center rowspan=4><code>--passive</code></td>
+      <td align=center><code>--passive</code></td>
+      <td>&#8805; 0</td>
+      <td>0</td>
+      <td>Number of user-defined passive scalars</td>
+      <td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>--flu_scheme=RTVD</code></td>
       <td><a name="--passive"></a> <code>NCOMP_PASSIVE_USER</code></td>
    </tr>
-   <tr><td>&#8805; 0</td></tr>
-   <tr><td>Number of user-defined passive scalars</td></tr>
-   <tr><td>See [[here | Adding-New-Simulations#v-add-problem-specific-grid-fields-and-particle-attributes]] for details; not supported for <code>--flu_scheme=RTVD</code></td></tr>
 </table>
 
 ## Hydro Options
