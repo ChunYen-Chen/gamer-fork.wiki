@@ -50,19 +50,19 @@ disabled). See the "Restriction" of each option carefully.
 
 <table>
    <tr>
-      <td align=center rowspan=4 width=130px><b>Option</b></td>
-      <td><b>GAMER Name</b></td>
+      <td align=center width=130px><b>Option</b></td>
+      <td><b>Value</b></td>
+      <td><b>Description</b></td>
+      <td><b>Restriction</b></td>
+      <td><b>Corresponding symbolic constant</b></td>
    </tr>
-   <tr><td><b>Value</b></td></tr>
-   <tr><td><b>Description</b></td></tr>
-   <tr><td><b>Restriction</b></td></tr>
    <tr>
       <td align=center rowspan=4><code>--model</code></td>
-      <td><a name="--model"></a> <code>MODEL</code></td>
+
+      <td>Physical models, where <code>ELBDM</code> is for &psi;DM</td>
+      <td>Must be set in any cases; <code>ELBDM</code> is not released yet</td>
+      <td><code>HYDRO</code>, <code>ELBDM</code></td>
    </tr>
-   <tr><td><code>HYDRO</code>, <code>ELBDM</code></td></tr>
-   <tr><td>Physical models, where <code>ELBDM</code> is for &psi;DM</td></tr>
-   <tr><td>Must be set in any cases; <code>ELBDM</code> is not released yet</td></tr>
    <tr>
       <td align=center rowspan=4><code>--gravity</code></td>
       <td><a name="--gravity"></a> <code>GRAVITY</code></td>
