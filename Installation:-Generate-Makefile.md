@@ -52,16 +52,18 @@ disabled). See the "Restriction" of each option carefully.
    <tr>
       <td align=center width=130px><b>Option</b></td>
       <td><b>Value</b></td>
+      <td><b>Default</b></td>
       <td><b>Description</b></td>
       <td><b>Restriction</b></td>
       <td><b>Corresponding symbolic constant</b></td>
    </tr>
    <tr>
-      <td align=center rowspan=4><code>--model</code></td>
-
+      <td align=center><code>--model</code></td>
+      <td><code>HYDRO</code>, <code>ELBDM</code></td>
+      <td><code>HYDRO</code></td>
       <td>Physical models, where <code>ELBDM</code> is for &psi;DM</td>
       <td>Must be set in any cases; <code>ELBDM</code> is not released yet</td>
-      <td><code>HYDRO</code>, <code>ELBDM</code></td>
+      <td><a name="--model"></a> <code>MODEL</code></td>
    </tr>
    <tr>
       <td align=center rowspan=4><code>--gravity</code></td>
