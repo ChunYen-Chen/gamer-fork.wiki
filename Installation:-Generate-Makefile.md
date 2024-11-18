@@ -51,11 +51,11 @@ disabled). See the "Restriction" of each option carefully.
 <table>
    <tr>
       <td align=center width=130px><b>Option</b></td>
-      <td><b>Value</b></td>
-      <td><b>Default</b></td>
-      <td><b>Description</b></td>
-      <td><b>Restriction</b></td>
-      <td><b>Corresponding symbolic constant</b></td>
+      <td align=center width=130px><b>Value</b></td>
+      <td align=center width=130px><b>Default</b></td>
+      <td align=center width=300px><b>Description</b></td>
+      <td align=center width=300px><b>Restriction</b></td>
+      <td align=center width=130px><b>Corresponding symbolic constant</b></td>
    </tr>
    <tr>
       <td align=center><code>--model</code></td>
