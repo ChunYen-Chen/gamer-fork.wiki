@@ -1,23 +1,3 @@
-# Generate Makefile
-To get the `Makefile`, please execute the following command:
-
-```bash
-python configure.py --machine=your_configuration_file [--your_arguments]
-```
-
-`your_configuration_file` is the configuration file you got from [[Machine Configuration File | Installation:-Machine-Configuration-File]], and `[--your_arguments]` should match your simulation requirements. Please check out [Option List](#option-list) for all the available options.
-
-For example, the following command uses `configs/pleiades.config` machine configuration, sets the FFTW method to `FFTW2`, and enables gravity and GPU.
-
-``` bash
-python configure.py --machine=pleiades --fftw=FFTW2 --gravity=true --gpu=true
-```
-
-> [!TIP]
-> An example script `generate_make.sh` to generate Makefile can be found in each test problem folder,
-e.g., `example/test_problem/Hydro/AcousticWave/generate_make.sh`.
-
-# Option List
 All available options in `configure.py` including compile-time simulation options and `configure.py` only options are listed below.
 * [Configure.py Only](#configurepy-only)
 
