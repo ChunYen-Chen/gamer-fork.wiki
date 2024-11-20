@@ -1,5 +1,5 @@
 All available options in `configure.py` including compile-time simulation options and `configure.py` only options are listed below.
-* [Configure.py Only](#configurepy-only)
+* [configure.py Only](#configurepy-only)
 
 Compile-time simulation options are classified into the following categories:
 * [Physical Modules](#physical-modules)
