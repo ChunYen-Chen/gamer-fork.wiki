@@ -21,7 +21,7 @@ ERROR : CUDA ERROR : out of memory !!
 <pre>
 "DIAGNOSIS" : &lt;MHD_Aux_Check_InterfaceB&gt; FAILED, Time = 2.8550051e-03, Step = 16!!
 </pre>
-* **Solution**:
+* **Solutions**:
    1. Set `MINMOD_MAX_ITER` to `0` in `Input__Parameter`
    1. Enable `OPT__SAME_INTERFACE_B` in `Input__Parameter`
 
