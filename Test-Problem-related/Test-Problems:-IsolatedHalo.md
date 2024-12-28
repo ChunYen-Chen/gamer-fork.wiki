@@ -8,19 +8,19 @@
 
 # Compilation flags
 - Must enable
-   - [[MODEL=ELBDM | Installation: Simulation-Options#MODEL]]
-   - [[GRAVITY | Installation: Simulation-Options#GRAVITY]]
+   - [[--model=ELBDM | Installation:-Option-List#--modle]]
+   - [[--gravity | Installation:-Option-List#--gravity]]
 - Must disable
-   - [[COMOVING | Installation: Simulation-Options#COMOVING]]
+   - [[--comoving | Installation:-Option-List#--comoving]]
 - Available options
-   - [[Miscellaneous Options | Installation: Simulation-Options#miscellaneous-options]]
+   - [[Miscellaneous Options | Installation:-Option-List#miscellaneous-options]]
 
 
 # Default setup
 1. Code units
-   (1) UNIT_L = Mpc/h, where h=0.6955 is the present dimensionless Hubble parameter
-   (2) UNIT_V = 100 km/s
-   (3) UNIT_D = rho_bg (background matter density at z=0)
+   1. `UNIT_L` = Mpc/h, where h=0.6955 is the present dimensionless Hubble parameter
+   2. `UNIT_V` = 100 km/s
+   3. `UNIT_D` = rho_bg (background matter density at z=0)
        --> Mass density and wavefunction are normalized to rho_bg
 
 2. ELBDM

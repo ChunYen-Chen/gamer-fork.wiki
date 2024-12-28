@@ -8,14 +8,14 @@
 
 # Compilation flags
 - Must enable
-   - [[MODEL=ELBDM | Installation: Simulation-Options#MODEL]]
-   - [[ELBDM_SCHEME=ELBDM_HYBRID | Installation: Simulation-Options#ELBDM_SCHEME]]
-   - [[GRAVITY | Installation: Simulation-Options#GRAVITY]]
-   - [[COMOVING | Installation: Simulation-Options#COMOVING]]
+   - [[--model=ELBDM | Installation:-Option-List#--modle]]
+   - [[--elbdm_scheme=elbdm_hybrid | Installation:-Option-List#--elbdm_scheme]]
+   - [[--gravity | Installation:-Option-List#--gravity]]
+   - [[--comoving | Installation:-Option-List#--comoving]]
 - Must disable
-   - [[PARTICLE | Installation: Simulation-Options#PARTICLE]]
+   - [[--particle | Installation:-Option-List#--particle]]
 - Available options
-   - [[Miscellaneous Options | Installation: Simulation-Options#miscellaneous-options]]
+   - [[Miscellaneous Options | Installation:-Option-List#miscellaneous-options]]
 
 
 # Default setup
@@ -47,13 +47,13 @@ Note:
 
 2. Quickstart:
    1. Download the IC file
-   ```bash
-   sh download_light_halo_ic.sh
-   ```
-   or
-   ```bash
-   sh download_heavy_halo_ic.sh
-   ```
+      ```bash
+      sh download_light_halo_ic.sh
+      ```
+      or
+      ```bash
+      sh download_heavy_halo_ic.sh
+      ```
    2. For spectral interpolation:
       -  Download spectral interpolation tables
          ```bash
@@ -80,7 +80,7 @@ Note:
       ```bash
       python elbdm_rescale_periodic_ic.py -n_in 256 -n_out 64 -input UM_IC_high_resolution -output UM_IC_low_resolution
       ```
-      and supports up- and downscaling periodic wave and hybrid IC. Optionally, it accepts the keyword -float8 for double precision input data.
+      and supports up- and downscaling periodic wave and hybrid IC. Optionally, it accepts the keyword `-float8` for double precision input data.
    2. Interpolation tables
 
       The tables can be recreated by calling
