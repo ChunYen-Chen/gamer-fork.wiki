@@ -4,7 +4,7 @@ Before getting started, it’s recommended that you familiarize yourself with th
 
 The followings are the outline of this document:
 * [Introduction](#Introduction)
-* [Setup](#Setup)
+* [Initialize Wiki and Enable Action](#Initialize-Wiki-and-Enable-Action)
 * [Edit Wiki](#Edit-Wiki)
 * [Pull request](#Pull-request)
 * [Reference](#Reference)
@@ -56,7 +56,7 @@ sequenceDiagram
     doc->>GAMER public version: Pull request
 ```
 
-## Setup
+## Initialize Wiki and Enable Action
 **_This setup only needs to be done once (the first time) !!!_**
 
 1. **Check GAMER version**
@@ -84,12 +84,12 @@ sequenceDiagram
 
    [[images/CreateSecret.png]]
 
-   * Click `New repository secret`, and then you will see the following. Please replace `<your_personal_access_token>` with the token generated in the previous step under `Secret` and make sure the `Name` of the secret is `TOKEN_FOR_WIKI`.
+   * Click `New repository secret`, and then you will see the following. Please replace `<your_personal_access_token>` with the token generated in the previous step under `Secret` and make sure the `Name` of the secret is `TOKEN_FOR_WIKI`. Click `Add secret`.
 
    [[images/SetToken.png]]
 
    * Click `New repository secret`. Please replace `<your_email_address>` with your account's email address under `Secret` and make sure the `Name` of the secret is `MY_EMAIL`. Click `Add secret`.
-      - NOTE: Your email address will remain private since it only exists in your repository. This step is only for recording your contribution by the action.
+      - NOTE: Your email address will remain private since it only exists in your repository. This step is only for recording your contribution by the action. 
 
    [[images/SetMail.png]]
 
