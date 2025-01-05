@@ -5,6 +5,7 @@
 * [[ Quick Start | Quick-Start ]]
 
 **User Guide**
+
 * <details open>
   <summary>[[ Installation | Installation ]]</summary>
 
@@ -44,6 +45,7 @@
   * [[ Particles | Particles ]]
   * [[ Star Formation | Star-Formation ]]
   </details>
+
 * [[ Outputs | Outputs ]]
 * [[ Simulation Logs | Simulation-Logs ]]
 * [[ Data Analysis | Data-Analysis ]]
