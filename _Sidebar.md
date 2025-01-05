@@ -5,7 +5,7 @@
 * [[ Quick Start | Quick-Start ]]
 
 **User Guide**
-
+* [[ Quick Start | Quick-Start ]]
 * <details open>
   <summary>[[ Installation | Installation ]]</summary>
 
