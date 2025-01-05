@@ -12,9 +12,12 @@
   * [[ External Libraries | Installation:-External-Libraries ]]
   * [[ Option List | Installation:-Option-List ]]
   </details>
+
 * [[ Running the Code | Running-the-Code ]]
+
 * [[ Adding New Simulations | Adding-New-Simulations ]]
    * [[ Initial Conditions | Initial-Conditions]]
+
 * <details>
   <summary>[[ Runtime Parameters | Runtime-Parameters ]]</summary>
 
@@ -25,8 +28,11 @@
   * [[Input__MemoryPool | Runtime-Parameters:-Input__MemoryPool]]
   * [[Input__Note | Running-the-Code#taking-notes]]
   </details>
+
 * [[ MPI and OpenMP | MPI-and-OpenMP ]]
+
 * [[ GPU | GPU ]]
+
 * <details open>
   <summary>[[ Physics Modules | Physics-Modules ]]</summary>
 
