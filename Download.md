@@ -40,3 +40,5 @@ used by GAMER, try
 >
 > Try updating `git` if you get incorrect results. Adding either `--config core.symlinks=true`
 or `--config core.symlinks=false` to your `git clone` command may also help.
+
+   [[/images/CreateToken.png]]
