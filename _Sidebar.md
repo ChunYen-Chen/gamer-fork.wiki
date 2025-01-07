@@ -31,17 +31,17 @@
 * [[ MPI and OpenMP | MPI-and-OpenMP ]]
 * [[ GPU | GPU ]]
 
-* <details open>
-  <summary>[[ Physics Modules | Physics-Modules ]]</summary>
+<details open>
+<summary>[[ Physics Modules | Physics-Modules ]]</summary>
 
-  * [[ Chemistry and Radiation | Chemistry-and-Radiation ]]
-  * [[ Equation of State | Equation-of-State ]]
-  * [[ Feedback | Feedback ]]
-  * [[ Gravity | Gravity ]]
-  * [[ Hydro | Hydro ]]
-  * [[ Particles | Particles ]]
-  * [[ Star Formation | Star-Formation ]]
-  </details>
+* [[ Chemistry and Radiation | Chemistry-and-Radiation ]]
+* [[ Equation of State | Equation-of-State ]]
+* [[ Feedback | Feedback ]]
+* [[ Gravity | Gravity ]]
+* [[ Hydro | Hydro ]]
+* [[ Particles | Particles ]]
+* [[ Star Formation | Star-Formation ]]
+</details>
 
 * [[ Outputs | Outputs ]]
 * [[ Simulation Logs | Simulation-Logs ]]
