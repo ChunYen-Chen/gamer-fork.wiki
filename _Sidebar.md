@@ -5,17 +5,17 @@
 * [[ Quick Start | Quick-Start ]]
 
 **User Guide**
-* <details open>
+<details open>
   <summary>[[ Installation | Installation ]]</summary>
 
   * [[ Machine Configuration File | Installation:-Machine-Configuration-File ]]
   * [[ External Libraries | Installation:-External-Libraries ]]
   * [[ Option List | Installation:-Option-List ]]
-  </details>
+</details>
 * [[ Running the Code | Running-the-Code ]]
 * [[ Adding New Simulations | Adding-New-Simulations ]]
    * [[ Initial Conditions | Initial-Conditions]]
-* <details>
+<details>
   <summary>[[ Runtime Parameters | Runtime-Parameters ]]</summary>
 
   * [[Input__Parameter | Runtime-Parameters:-Input__Parameter]]
@@ -24,7 +24,7 @@
   * [[Input__DumpTable | Runtime-Parameters:-Input__DumpTable]]
   * [[Input__MemoryPool | Runtime-Parameters:-Input__MemoryPool]]
   * [[Input__Note | Running-the-Code#taking-notes]]
-  </details>
+</details>
 * [[ MPI and OpenMP | MPI-and-OpenMP ]]
 * [[ GPU | GPU ]]
 * <details open>
