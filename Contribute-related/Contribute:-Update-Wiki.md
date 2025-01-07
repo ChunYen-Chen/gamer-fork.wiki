@@ -75,7 +75,7 @@ sequenceDiagram
    * You might want to set the `Expiration` to `No expiration`.
    * Click the green `Generate token` at the bottom.
 
-   [[images/CreateToken.png]]
+   [[/images/CreateToken.png]]
 
    * Remember to save the token since it will only be shown once!
 
