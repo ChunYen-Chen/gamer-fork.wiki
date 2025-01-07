@@ -65,7 +65,7 @@ sequenceDiagram
 1. **Create the first page**
    * Click the Wiki page and create the first page.
 
-   [[images/CreateWiki.png]]
+   [[/images/CreateWiki.png]]
 
 1. **Create a token for the action**
    * Go to `Settings` of your account > `Developer settings` > `Personal access tokens` > `Generate new token (classic)`.
