@@ -54,14 +54,16 @@ make install
 GAMER uses GRACKLE for the chemistry and radiative processes.
 Follow the installation instructions in the
 [GRACKLE website](http://grackle.readthedocs.io/en/latest/index.html).
+Note that it must be configured with a
+consistent floating-point accuracy as GAMER using
 
-Grackle and GAMER can be compiled with different floating-point precisions.
-It is [recommended](https://grackle.readthedocs.io/en/latest/Installation.html#compiler-settings)
-to compile Grackle in double precision:
+    > make precision-{32,64}
 
-    > make precision-64
+Specifically, configure GRACKLE with `make precision-64/32` when
+compiling GAMER with/without the option
+[[--double | Installation:-Option-List#--double]], respectively.
 
-When enabling OpenMP in GAMER (i.e., with the
+In addition, when enabling OpenMP in GAMER (i.e., with the
 compile-time option [[--openmp | Installation:-Option-List#--openmp]]),
 GRACKLE must be configured with OpenMP
 support as well using

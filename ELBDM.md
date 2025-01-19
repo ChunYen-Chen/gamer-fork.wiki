@@ -13,10 +13,14 @@ Related options:
 
 
 ## Runtime Parameters
-[[Runtime parameters: ELBDM | Runtime-Parameters:-ELBDM]]
+
+Parameters described on this page:
+TBF.
 
 Other related parameters:
 TBF.
+
+Parameters below are shown in the format: &ensp; **`Name` &ensp; (Valid Values) &ensp; [Default Value]**
 
 
 ## Remarks
@@ -25,5 +29,4 @@ TBF.
 <br>
 
 ## Links
-* [[Main page of Physics Modules | Physics-Modules]]
 * [[Main page of Runtime Parameters | Runtime Parameters]]
