@@ -41,6 +41,30 @@ Furthermore, you can override the default setting by passing the [[--machine | I
 > An example script `generate_make.sh` to generate Makefile can be found in each test problem folder,
 e.g., `example/test_problem/Hydro/AcousticWave/generate_make.sh`.
 
+5. Compile the code
+
+   ```bash
+   make clean
+   make
+   ```
+
+> [!TIP]
+> To reduce the compilation time, you can perform a parallel
+compilation by `make -j N`, where `N` is the number of compilation
+jobs to run in parallel. For example, the following command will
+invoke 4 compilation jobs simultaneously:
+> ```bash
+> make -j 4
+> ```
+> However, please consult the documentation of your system to avoid
+violating the usage policy.
+
+If the compilation succeeds, you will see the following message
+<pre>
+Compiling GAMER --> Successful!
+</pre>
+and get an executable `gamer`, which will be automatically copied to `../bin/gamer`.
+
 > [!TIP]
 > Since there are too many options in GAMER, we introduce the autocomplete feature of `configure.py`. You can set the feature by the following steps:
 > 1. Update the [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) of `configure.py` if needed
@@ -79,27 +103,3 @@ e.g., `example/test_problem/Hydro/AcousticWave/generate_make.sh`.
 >    ```
 >
 > Now, try to type `./configure.py` then press `<tab>` multiple times!
-
-5. Compile the code
-
-   ```bash
-   make clean
-   make
-   ```
-
-> [!TIP]
-> To reduce the compilation time, you can perform a parallel
-compilation by `make -j N`, where `N` is the number of compilation
-jobs to run in parallel. For example, the following command will
-invoke 4 compilation jobs simultaneously:
-> ```bash
-> make -j 4
-> ```
-> However, please consult the documentation of your system to avoid
-violating the usage policy.
-
-If the compilation succeeds, you will see the following message
-<pre>
-Compiling GAMER --> Successful!
-</pre>
-and get an executable `gamer`, which will be automatically copied to `../bin/gamer`.
