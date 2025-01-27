@@ -6,7 +6,7 @@
 > The workflow is triggered by push changes to any of `example/test_problem/*/*/README.md` and `tool/wiki/sync_test_problem_pages.py`.
 
 
-# `configure.py` options:
+# `configure.py` options
 - Must enable
    - [[--model | Installation:-Option-List#--model]]=`HYDRO`
    - [[--particle | Installation:-Option-List#--particle]]
@@ -49,7 +49,7 @@
 
    2. Highest resolution ~ 20 pc (root grid 128^3; [[MAX_LEVEL | Runtime-Parameters:-Refinement#MAX_LEVEL]]=`9`)
 
-   3. This setup reproduces the AGORA high-resolution run presented in the GAMER-2 paper (Schive et al. 2018)
+   3. This setup reproduces the AGORA high-resolution run presented in the GAMER-2 paper [Schive et al. 2018](https://academic.oup.com/mnras/article/481/4/4815/5106358)
 
 
 # Note
@@ -68,7 +68,7 @@
    - [CloudyData_UVB table](https://github.com/grackle-project/grackle_data_files/tree/main/input)
 
 - The low-resolution initial condition files from `sh download_ic_low_res.sh` are the same initial conditions used
-   in the `AgoraGalaxy` test problem of Enzo
+  in the `AgoraGalaxy` test problem of Enzo
 
 - Some handy yt analysis scripts are put at `yt_script`
 
@@ -77,6 +77,6 @@
 
 Please refer to the README file at `./example/grackle/`
 
-## Links
+# Links
 [[Main page of Test Problems | Test-Problems]]
 
