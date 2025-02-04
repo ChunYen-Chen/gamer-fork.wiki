@@ -20,7 +20,7 @@
 # Default setup
 - Cosmological constants
   | Parameter name | Value       | Note |
-  |---             |---          |--- |
+  |---             |---          |--------|
   | ELBDM_MASS     | 8.0e-23     | eV/c^2 |
   | A_INIT         | 3.124024e-4 |  |
   | OMEGA_M0       | 0.2835      |  |
