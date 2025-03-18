@@ -3,7 +3,7 @@ In this example, we release version `gamer-2.3.0`, and the previous version is `
 
 1. Create a new branch `v2.3.x`
 2. Bump `VERSION` to `gamer-2.4.dev` in `include/Macro.h` at the `main` branch
-3. Bump `VERSION` to `gamer-2.3.0` in `include/Macro.h` at the `v2.3.x` branch 
+3. Bump `VERSION` to `gamer-2.3.0` in `include/Macro.h` at the `v2.3.x` branch
 4. Go to Release
 [[/images/Release.png | alt=Release]]
 5. Click `Draft a new release`
@@ -14,6 +14,7 @@ In this example, we release version `gamer-2.3.0`, and the previous version is `
 [[/images/GenerateReleaseNote_Major_Minor.png | alt=GenerateReleaseNote_Major_Minor]]
 8. Add the release title `GAMER 2.3.0`
 9. Click `Publish release`
+[[/images/PublishRelease.png | alt=PublishRelease]]
 
 
 ## Maintenance release
@@ -31,3 +32,4 @@ In this example, we release version `gamer-2.2.2`, and the previous version is `
 [[/images/GenerateReleaseNote_Maintenance.png | alt=GenerateReleaseNote_Maintenance]]
 7. Add the release title `GAMER 2.2.2`
 8. Click `Publish release`
+[[/images/PublishRelease.png | alt=PublishRelease]]
