@@ -118,7 +118,7 @@ where <var>h</var>=[[HUBBLE0 | Runtime-Parameters:-Cosmology#HUBBLE0]] is the di
 - [UNIT_D](#UNIT_D) = <var>&rho;</var><sub>m0</sub> =
 <var>3&Omega;</var><sub>m0</sub><var>H</var><sub>0</sub><sup>2</sup> / <var>8&pi;G</var>,
 where <var>&rho;</var><sub>m0</sub> is the present matter density,
-<var>&Omega;</var><sub>m0</sub>=[[OMEGA_M0 | Runtime-Parameters:-Cosmology#OMEGA_M0]]
+<var>&Omega;</var><sub>m0</sub>=[[OMEGA_M0 | [Runtime-Parameters]-Cosmology#OMEGA_M0]]
 is the present matter density parameter, and
 <var>G</var> is the gravitational constant.
 
