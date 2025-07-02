@@ -40,7 +40,7 @@ Only applicable when enabling the compilation option
 Weighted load imbalancing (WLI) threshold. Patches on all levels will
 be redistributed among different MPI processes when the WLI factor is
 estimated to be higher than a given threshold. See
-[[[Performance Optimizations] Load Balancing | [Performance-Optimizations]-Load-Balancing]]
+[[\[Performance Optimizations] Load Balancing | [Performance-Optimizations]-Load-Balancing]]
 for details.
     * **Restriction:**
 Only applicable when enabling the compilation option
