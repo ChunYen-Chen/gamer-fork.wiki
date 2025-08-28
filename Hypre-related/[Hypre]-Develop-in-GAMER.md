@@ -132,7 +132,7 @@ To setup your hypre solver, you have to modify the followings:
 
 ## GPU
 Thanks to hypre implementation, we do not need to modify the code a lot to use the GPU source.
-The only thing you need to worried about in GAMER is the array you passed to hypre API must be allocated on GPU. For example, the code in `Hypre_UpdateArrays_Poisson()`:
+The only thing you need to worried about in GAMER is that the array you passed to hypre API must be allocated on GPU device. For example, the code in `Hypre_UpdateArrays_Poisson()`:
 ```c++
 void Hypre_UpdateArrays_Poisson( const int lv, const int SaveSg_Pot )
 {
