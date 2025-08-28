@@ -8,39 +8,47 @@ git clone https://github.com/hypre-space/hypre.git
 ## Installation
 1. `./configure`
    1. Go to hypre directory
-   ``` bash
-   cd hypre/src
-   ```
-   2. Configure (add arguments at behind if needed)
-   ``` bash
-   ./configure
-   ```
+      ``` bash
+      cd hypre/src
+      ```
+
+   2. Configure (add options at behind if needed)
+      ``` bash
+      ./configure
+      ```
+      [Available options](https://hypre.readthedocs.io/en/latest/ch-misc.html#build-system-options)
+
    3. Compile
-   ```
-   make clean; make -j; make install
-   ```
+      ```
+      make clean; make -j; make install
+      ```
 
 2. `cmake`
    1. Go to hypre directory
-   ```
-   cd hypre
-   ```
-   2. 
-   ```
-   mkdir build; cd build
-   ```
-   3. 
-   ```
-   cmake ../src
-   ```
-   4. 
-   ```
-   cmake --build ./
-   ```
-   5. 
-   ```
-   cmake --install ./
-   ```
+      ```
+      cd hypre
+      ```
+
+   2. Create a separate directory and go there
+      ```
+      mkdir build; cd build
+      ```
+
+   3. Configure (add options at behind if needed)
+      ```
+      cmake ../src
+      ```
+      [Available options](https://hypre.readthedocs.io/en/latest/ch-misc.html#build-system-options)
+
+   4. Build
+      ```
+      cmake --build ./
+      ```
+
+   5. Install
+      ```
+      cmake --install ./
+      ```
 
 ## References
 1. [Hypre GitHub](https://github.com/hypre-space/hypre)
