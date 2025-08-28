@@ -128,7 +128,9 @@ To setup your hypre solver, you have to modify the followings:
    </details>
 
 1. `Hypre_Aux_Record()`
+
    The last thing you need to do is to record the solve information.
+
    <details>
 
    <summary><u><i>Example: <code>src/Hypre/Hypre_Aux_Record.cpp</code></i></u></summary>
@@ -156,7 +158,7 @@ To setup your hypre solver, you have to modify the followings:
    </details>
 
 > [!IMPORTANT]
-> Thanks to hypre implementation, we do not need to modify the code a lot to use the GPU source.
+> Thanks to hypre implementation, we do not need to modify the code a lot to use GPU resources.
 > When using GAMER with hypre, all data arrays interacting with the hypre matrix/vector (`Hypre_A`, `Hypre_b`, and `Hypre_x`) must be allocated on the GPU device.
 > <details>
 >
