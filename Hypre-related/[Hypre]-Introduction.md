@@ -1,6 +1,5 @@
 ## Introduction
-
-* [[ How to install hypre | [Hypre]-Installation ]]
+TBF
 
 ## Configuration options
 Related options: [[ --hypre | Installation:-Option-List#--hypre ]]
