@@ -49,6 +49,7 @@ git clone https://github.com/hypre-space/hypre.git
       ```
       cmake --install ./
       ```
+The default hypre library can be found under `hypre/src/hypre`.
 
 ## References
 1. [Hypre GitHub](https://github.com/hypre-space/hypre)
