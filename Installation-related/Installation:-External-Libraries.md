@@ -93,10 +93,10 @@ Set `LIBYT_PATH` to the folder that contains subfolders `include` and `lib`.
 
 
 ## HYPRE (`HYPRE_PATH`) <a name="HYPRE"></a>
-GAMER support to use [hypre](https://github.com/hypre-space/hypre) to Poisson equation.
-See [[ Hypre in GAMER | [Hypre]-Introduction ]] for details.
+GAMER supports to use [hypre](https://github.com/hypre-space/hypre) to Poisson equation.
+Follow the installation instructions in the [hypre: General Information](https://hypre.readthedocs.io/en/latest/ch-misc.html).
 
-Please refer to [hypre: General Information](https://hypre.readthedocs.io/en/latest/ch-misc.html).
+Hypre and GAMER can be compiled with different floating-point precisions. See [[ Hypre in GAMER | [Hypre]-Introduction ]] for details.
 
 Set `HYPRE_PATH` to the folder that contains subfolders `include` and `lib`.
 
