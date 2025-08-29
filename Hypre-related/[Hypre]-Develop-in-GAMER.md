@@ -1,4 +1,4 @@
-The hypre related files are under `src/Hypre`. The machine precision of hypre is controlled by `real_hypre`, so hypre can have different precision from GAMER.
+The hypre related files are under `src/Hypre`. The machine precision of hypre is controlled by `real_hypre`, so hypre can have different machine precision from GAMER.
 
 ## Add a new hypre solver
 To setup your hypre solver, you have to modify the followings:
