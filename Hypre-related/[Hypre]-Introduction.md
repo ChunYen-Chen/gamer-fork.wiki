@@ -1,14 +1,17 @@
 ## Introduction
 
-## Installation example
+* [[ How to install hypre | [Hypre]-Installation ]]
+* [[ Development in GAMER | [Hypre]-Develop-in-GAMER ]]
 
-## How to setup in GAMER
-
-### Compilation options
+## Configuration options
+Related options: [[ --hypre | Installation:-Option-List#--hypre ]]
 
 ### Runtime parameters
+[[ [Runtime-Parameters]-Hypre ]]
 
-## Examples
+Other related parameters: none
+
+## Remarks
 
 ## Future works
 Please contact us if you would like to contribute any of the features.
