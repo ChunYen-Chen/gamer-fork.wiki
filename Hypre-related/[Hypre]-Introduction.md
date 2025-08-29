@@ -14,4 +14,4 @@ Other related parameters: none
 ## Remarks
 
 ## Future works
-Please contact us if you would like to contribute any of the features.
+Please [[contact us | Home#Need-Helps ]] if you would like to contribute any of the features.
