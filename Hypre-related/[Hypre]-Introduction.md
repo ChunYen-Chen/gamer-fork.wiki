@@ -1,5 +1,5 @@
 ## Introduction
-TBF
+[HYPRE](http://www.llnl.gov/casc/hypre/) is a library of high performance preconditioners and solvers featuring multigrid methods for the solution of large, sparse linear systems of equations on massively parallel computers.
 
 ## Configuration options
 Related options: [[ --hypre | Installation:-Option-List#--hypre ]]
