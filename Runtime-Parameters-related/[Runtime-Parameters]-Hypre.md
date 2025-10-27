@@ -71,4 +71,4 @@ Set the convergence absolute tolerance of the Hypre solver. (Not working for now
 
 ## Links
 * [[ Main page of Runtime Parameters | Runtime Parameters ]]
-* [[ Main page of Hypre | [Hypre]-Intorduction ]]
+* [[ Main page of Hypre | [Hypre]-Introduction ]]
