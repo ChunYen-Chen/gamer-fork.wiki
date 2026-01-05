@@ -45,7 +45,6 @@
 * [[Adding Parameters | Adding-Parameters]]
 * [[AMR Structure | AMR-Structure]]
 * [[configure.py | configure.py]]
-* [[ Hypre | [Hypre]-Introduction ]]
 * [[ELBDM Hybrid Scheme | ELBDM-Hybrid-Scheme]]
 * [[ELBDM Spectral Solver | ELBDM-Spectral-Solver]]
 * [[ELBDM Spectral Interpolation | ELBDM-Spectral-Interpolation]]

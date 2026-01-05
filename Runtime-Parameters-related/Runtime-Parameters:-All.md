@@ -139,15 +139,6 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
 | :---                                                                                                 |            :--- |            :--- |            :--- | :--- |
 | [[ HUBBLE0 \| Runtime-Parameters:-Cosmology#HUBBLE0 ]]                                               |            -1.0 | 2.22507386e-308 |             1.0 | dimensionless Hubble parameter (currently only for converting ELBDM_MASS to code units) |
-| [[ HYPRE_ABS_TOL \| [Runtime-Parameters]-Hypre#HYPRE_ABS_TOL ]]                                      |            -1.0 |            None |            None |  |
-| [[ HYPRE_ENABLE_LOGGING \| [Runtime-Parameters]-Hypre#HYPRE_ENABLE_LOGGING ]]                        |               1 |               0 |               1 |  |
-| [[ HYPRE_INIT_GUESS \| [Runtime-Parameters]-Hypre#HYPRE_INIT_GUESS ]]                                |               1 |            None |            None |  |
-| [[ HYPRE_MAX_ITER \| [Runtime-Parameters]-Hypre#HYPRE_MAX_ITER ]]                                    |              -1 |            None |            None |  |
-| HYPRE_NPOST_RELAX                                                                                    |               1 |            None |            None |  |
-| HYPRE_NPRE_RELAX                                                                                     |               1 |            None |            None |  |
-| [[ HYPRE_PRINT_LEVEL \| [Runtime-Parameters]-Hypre#HYPRE_PRINT_LEVEL ]]                              |               2 |               0 |            None |  |
-| [[ HYPRE_REL_TOL \| [Runtime-Parameters]-Hypre#HYPRE_REL_TOL ]]                                      |            -1.0 |            None |            None |  |
-| [[ HYPRE_SOLVER \| [Runtime-Parameters]-Hypre#HYPRE_SOLVER ]]                                        |               1 |               1 |               2 |  |
 
 # I
 | Name                                                                                                 |         Default |             Min |             Max | Short description |
@@ -316,6 +307,7 @@ For variables with `Default/Min/Max` labeled as `Depend`, click the parameter na
 | [[ OPT__OUTPUT_USER_FIELD \| Runtime-Parameters:-Outputs#OPT__OUTPUT_USER_FIELD ]]                   |               0 |            None |            None | output user-defined derived fields [0] -> edit "Flu_DerivedField_User.cpp" |
 | OPT__OVERLAP_MPI                                                                                     |               0 |            None |            None | overlap MPI communication with CPU/GPU computations [0] ##NOT SUPPORTED YET## |
 | [[ OPT__PARTICLE_COUNT \| Runtime-Parameters:-Refinement#OPT__PARTICLE_COUNT ]]                      |               1 |               0 |               2 | record the # of particles at each level: (0=off, 1=every step, 2=every sub-step) [1] |
+| [[ OPT__PAR_INIT_CHECK \| Runtime-Parameters:-Particles#OPT__PAR_INIT_CHECK ]]                       |               1 |            None |            None | check particle initialization (only works for PAR_INIT != 2) [1] |
 | [[ OPT__PATCH_COUNT \| Runtime-Parameters:-Refinement#OPT__PATCH_COUNT ]]                            |               1 |               0 |               2 | record the # of patches at each level: (0=off, 1=every step, 2=every sub-step) [1] |
 | [[ OPT__POT_INT_SCHEME \| Runtime-Parameters:-Interpolation#OPT__POT_INT_SCHEME ]]                   |       INT_CQUAD |               4 |               5 | ghost-zone potential for the Poisson solver (only supports 4 & 5) [4] |
 | [[ OPT__RECORD_CENTER \| Runtime-Parameters:-Miscellaneous#OPT__RECORD_CENTER ]]                     |               0 |            None |            None | record the position of maximum density, minimum potential, and center of mass [0] |

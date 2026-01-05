@@ -2,7 +2,6 @@
 * [GRACKLE](#GRACKLE)
 * [HDF5](#HDF5)
 * [LIBYT](#LIBYT)
-* [HYPRE](#HYPRE)
 
 ## FFTW
 GAMER supports both FFTW2 and FFTW3 for various calculations (e.g., the root-level Poisson solver).
@@ -91,14 +90,6 @@ Please refer to [libyt -- How to Install](https://libyt.readthedocs.io/en/latest
 
 Set `LIBYT_PATH` to the folder that contains subfolders `include` and `lib`.
 
-
-## HYPRE (`HYPRE_PATH`) <a name="HYPRE"></a>
-GAMER supports to use [hypre](https://github.com/hypre-space/hypre) to Poisson equation.
-Follow the installation instructions in the [hypre: General Information](https://hypre.readthedocs.io/en/latest/ch-misc.html).
-
-Hypre and GAMER can be compiled with different floating-point precisions. See [[ Hypre in GAMER | [Hypre]-Introduction ]] for details.
-
-Set `HYPRE_PATH` to the folder that contains subfolders `include` and `lib`.
 
 <br>
 
